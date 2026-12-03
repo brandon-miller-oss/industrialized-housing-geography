@@ -51,7 +51,7 @@ NOT_NAMES = {"Inside", "Vice", "General", "Sales", "Survey", "Wrong", "Director"
 EXTRA_PRIVATE_NAMES = ["Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
                        "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar",
                        "Vaughan Buckley", "Paul Marban", "Kevin Light", "Libby",
-                       "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman"]
+                       "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman", "Paul Comino", "Jason Hannah", "Christian Evans", "Mauricio Garza", "Juan Astorga", "Mahmoud Amrouch", "Adam Cobane", "Sarah Holmes", "Kenny Holmes", "Cecil Phillips", "Alan Solon", "Abraham Taub", "Jim Papa", "Mordechai Klein", "Dylan French", "Thomas M. Saltsgiver", "Curtis Saltsgiver", "Rich Bird", "Kenneth George", "Bob Cramer"]
 PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact"]
 OUTREACH_COLS = ["Outreach_Status", "Outreach_Date", "Survey_Contact / Contact", "Outreach_Notes (latest)"]
 
