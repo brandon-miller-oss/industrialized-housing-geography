@@ -83,7 +83,7 @@ def rows(fname, kind):
             "active": "Closed" if closed else {"YES": "Active", "UNKNOWN": "Unknown"}.get(r.get("Active", ""), "Unknown"),
             "review": r.get("Row_Status", ""),
             # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
-            "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" else ""),
+            "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
             "source": r.get("Source", ""),
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
