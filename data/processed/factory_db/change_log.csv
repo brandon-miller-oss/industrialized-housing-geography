@@ -2499,3 +2499,83 @@ L2503,Candidates_to_Verify,V140,Immersive Structural Technologies,Build_Method,,
 L2504,Candidates_to_Verify,W140,Immersive Structural Technologies,Outreach_Status,[private],[private],12/03/2026: immersivestructural.com website check
 L2505,Candidates_to_Verify,O140,Immersive Structural Technologies,Flag_for_Review,YES,NO,12/03/2026: immersivestructural.com website check
 L2506,Candidates_to_Verify,N140,Immersive Structural Technologies,Verification_Notes,(appended),"12/03/2026 website check (immersivestructural.com): ""Panelized Fabrication for High-Performance Commercial Builds""; factory-built cold-formed metal framing (CFMF) wall/floor/roof panels and prefab roof cornice assemblies, inspected in the factory and erected on site. Markets include apartments/multi",12/03/2026: immersivestructural.com website check
+L2507,Candidates_to_Verify,C125,Keystone Structures Inc,Street Address,,705 Terminal Way,12/03/2026: keystonestructures.com website check
+L2508,Candidates_to_Verify,F125,Keystone Structures Inc,Zip,,19348,12/03/2026: keystonestructures.com website check
+L2509,Candidates_to_Verify,H125,Keystone Structures Inc,Website,,https://keystonestructures.com/,12/03/2026: keystonestructures.com website check
+L2510,Candidates_to_Verify,L125,Keystone Structures Inc,Residential_Type,,Commercial-Only,12/03/2026: keystonestructures.com website check
+L2511,Candidates_to_Verify,M125,Keystone Structures Inc,Active,,YES,12/03/2026: keystonestructures.com website check
+L2512,Candidates_to_Verify,W125,Keystone Structures Inc,Outreach_Status,[private],[private],12/03/2026: keystonestructures.com website check
+L2513,Candidates_to_Verify,O125,Keystone Structures Inc,Flag_for_Review,YES,NO,12/03/2026: keystonestructures.com website check
+L2514,Candidates_to_Verify,N125,Keystone Structures Inc,Verification_Notes,(appended),"12/03/2026 website check (keystonestructures.com): since 1975, maker of custom steel and aluminum pre-assembled booths, guardhouses, shelters, restrooms, convenience stores and in-plant offices (8,500+ delivered) for petroleum, parking, industrial, security, transit and sanitation. 30,000 sf product",12/03/2026: keystonestructures.com website check
+L2515,Candidates_to_Verify,N128,Leisure Health Systems LLC - Little Housing Systems,Verification_Notes,(appended),"12/03/2026 web search: no website, directory listing or news found for ""Leisure Health Systems LLC"" or ""Little Housing Systems"" (searched both names and the phone number; littlehousingsystems.com returns 404). Only evidence is the Michigan LARA approval #575. Phone (734) 748-9883 is an Ann Arbor-are",12/03/2026: web search for Leisure Health Systems / Little Housing Systems
+L2516,Candidates_to_Verify,N13,Modments Mfg. Co.,Verification_Notes,(appended),"12/03/2026 check: modments.com does not load (SSL ""unrecognized name"" error on https; http also fails), though search engines still index it. No directory listing, news, or Georgia DCA industrialized-building listing found for Modments. Address on file (3070 Windward Plaza Ste F-329, Alpharetta) loo",12/03/2026: modments.com check + web search
+L2517,Candidates_to_Verify,N13,Modments Mfg. Co.,Verification_Notes,(appended),12/03/2026 (Brandon): Modments is no longer in business. Marked CLOSED and copied to Excluded row 68.,12/03/2026: Brandon confirmed Modments is no longer in business
+L2518,Candidates_to_Verify,M13,Modments Mfg. Co.,Active,,NO,12/03/2026: Brandon confirmed Modments is no longer in business
+L2519,Candidates_to_Verify,W13,Modments Mfg. Co.,Outreach_Status,[private],[private],12/03/2026: Brandon confirmed Modments is no longer in business
+L2520,Candidates_to_Verify,O13,Modments Mfg. Co.,Flag_for_Review,YES,NO,12/03/2026: Brandon confirmed Modments is no longer in business
+L2521,Candidates_to_Verify,A13,Modments Mfg. Co. (CLOSED),Company Name,Modments Mfg. Co.,Modments Mfg. Co. (CLOSED),12/03/2026: Brandon confirmed Modments is no longer in business
+L2522,Excluded,A68,Modments Mfg. Co. (CLOSED),New row,,Copied from Candidates_to_Verify row 13 (closed).,12/03/2026: Brandon confirmed Modments is no longer in business
+L2523,Manufacturers,A185,Mustard Seed Tiny Homes LLC,New row,,"Promoted from Candidates_to_Verify row 129 (state-code modular tiny homes on permanent foundations, Buford, GA).",12/03/2026: mustardseedtinyhomes.com + Prefab Review check
+L2524,Candidates_to_Verify,N129,Mustard Seed Tiny Homes LLC,Verification_Notes,(appended),"12/03/2026: confirmed modular tiny homes on permanent foundations (legal full-time residences, IRC) built in their Buford shop; park models/THOWs are a separate, out-of-scope line. Added to Manufacturers row 185.",12/03/2026: mustardseedtinyhomes.com + Prefab Review check
+L2525,Candidates_to_Verify,H129,Mustard Seed Tiny Homes LLC,Website,,https://mustardseedtinyhomes.com/,12/03/2026: mustardseedtinyhomes.com + Prefab Review check
+L2526,Candidates_to_Verify,T129,Mustard Seed Tiny Homes LLC,Possible_Match_In_Database,,Added to Manufacturers row 185 (12/03/2026),12/03/2026: mustardseedtinyhomes.com + Prefab Review check
+L2527,Candidates_to_Verify,O129,Mustard Seed Tiny Homes LLC,Flag_for_Review,YES,NO,12/03/2026: mustardseedtinyhomes.com + Prefab Review check
+L2528,Candidates_to_Verify,M95,Patriot Homes of Colorado,Active,,YES,12/03/2026: Brandon: mark Active and Not eligible (panelized only)
+L2529,Candidates_to_Verify,M131,Briarwood Bldg Co,Active,,YES,12/03/2026: Brandon: mark Active and Not eligible (panelized only)
+L2530,Candidates_to_Verify,M140,Immersive Structural Technologies,Active,,YES,12/03/2026: Brandon: mark Active and Not eligible (panelized only)
+L2531,Manufacturers,A186,Azure Printed Homes,New row,,Added Azure Printed Homes - Gardena (HQ/factory) (not previously in database).,12/03/2026: Brandon flagged Azure Printed Homes (HUD Innovative Housing Showcase); added from web research
+L2532,Manufacturers,A187,Azure Printed Homes,New row,,Added Azure Printed Homes - Denver (Montbello) (not previously in database).,12/03/2026: Brandon flagged Azure Printed Homes (HUD Innovative Housing Showcase); added from web research
+L2533,Candidates_to_Verify,O38,Blokable (CLOSED),Flag_for_Review,,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2534,Candidates_to_Verify,T38,Blokable (CLOSED),Possible_Match_In_Database,Out of business - see Excluded tab,CLOSED - moved to Excluded row 62; not eligible,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2535,Candidates_to_Verify,O88,Heibar (CLOSED),Flag_for_Review,YES,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2536,Candidates_to_Verify,T88,Heibar (CLOSED),Possible_Match_In_Database,,CLOSED - moved to Excluded row 63; not eligible,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2537,Candidates_to_Verify,M101,Crystal Lake Wood Products (CLOSED),Active,,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2538,Candidates_to_Verify,O101,Crystal Lake Wood Products (CLOSED),Flag_for_Review,YES,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2539,Candidates_to_Verify,T101,Crystal Lake Wood Products (CLOSED),Possible_Match_In_Database,,CLOSED - moved to Excluded row 67; not eligible,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2540,Candidates_to_Verify,A34,Ma Modular (CLOSED),Company Name,Ma Modular,Ma Modular (CLOSED),12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2541,Candidates_to_Verify,W34,Ma Modular (CLOSED),Outreach_Status,[private],[private],12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2542,Candidates_to_Verify,O34,Ma Modular (CLOSED),Flag_for_Review,YES,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2543,Excluded,A69,Ma Modular (CLOSED),New row,,Copied from Candidates_to_Verify row 34 (closed).,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2544,Candidates_to_Verify,T34,Ma Modular (CLOSED),Possible_Match_In_Database,,CLOSED - moved to Excluded row 69; not eligible,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2545,Candidates_to_Verify,A55,Volumetric Building Companies (Hamlet plant) (CLOSED),Company Name,Volumetric Building Companies (Hamlet plant),Volumetric Building Companies (Hamlet plant) (CLOSED),12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2546,Candidates_to_Verify,W55,Volumetric Building Companies (Hamlet plant) (CLOSED),Outreach_Status,[private],[private],12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2547,Candidates_to_Verify,O55,Volumetric Building Companies (Hamlet plant) (CLOSED),Flag_for_Review,YES,NO,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2548,Excluded,A70,Volumetric Building Companies (Hamlet plant) (CLOSED),New row,,Copied from Candidates_to_Verify row 55 (closed).,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2549,Candidates_to_Verify,T55,Volumetric Building Companies (Hamlet plant) (CLOSED),Possible_Match_In_Database,Same company as Manufacturers rows 162–163 (VBC Manufacturing); possible additional plant,CLOSED - moved to Excluded row 70; not eligible,12/03/2026: Brandon: closed companies are Not eligible; remove from candidate list (moved to Excluded)
+L2550,Manufacturers,A188,Northstar Systembuilt LLC,New row,,Promoted from Candidates_to_Verify row 21 (Eligible).,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2551,Candidates_to_Verify,T21,Northstar Systembuilt LLC,Possible_Match_In_Database,"Same company as candidate row 90 (Watertown, SD plant) and RFP entry 'NorthStar' (row 20)",Added to Manufacturers row 188 (12/03/2026),12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2552,Candidates_to_Verify,O21,Northstar Systembuilt LLC,Flag_for_Review,YES,NO,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2553,Manufacturers,A189,Northstar Systembuilt LLC,New row,,Promoted from Candidates_to_Verify row 90 (Eligible).,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2554,Candidates_to_Verify,T90,Northstar Systembuilt LLC,Possible_Match_In_Database,"Second plant of Northstar Systembuilt LLC (candidate row 21, Redwood Falls, MN)",Added to Manufacturers row 189 (12/03/2026),12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2555,Candidates_to_Verify,O90,Northstar Systembuilt LLC,Flag_for_Review,YES,NO,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2556,Manufacturers,A190,Red Feather Industries Lca,New row,,Promoted from Candidates_to_Verify row 80 (Eligible).,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2557,Candidates_to_Verify,T80,Red Feather Industries Lca,Possible_Match_In_Database,,Added to Manufacturers row 190 (12/03/2026),12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2558,Candidates_to_Verify,O80,Red Feather Industries Lca,Flag_for_Review,YES,NO,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2559,Manufacturers,Y134,Southern Heritage Homes,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2560,Manufacturers,T134,Southern Heritage Homes,Build_Method,Unknown,Volumetric + Panelized,11/24/2026 Brandon phone call (call sheet notes)
+L2561,Manufacturers,L134,Southern Heritage Homes,Residential_Type,SF-Only,SF-and-MF,11/24/2026 Brandon phone call (call sheet notes)
+L2562,Manufacturers,V134,Southern Heritage Homes,Outreach_Status,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2563,Manufacturers,W134,Southern Heritage Homes,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2564,Manufacturers,N134,Southern Heritage Homes,Verification_Notes,(appended),"11/24/2026 call: own factory in Rocky Mount, VA; SF and light MF; both panelized and volumetric.",11/24/2026 Brandon phone call (call sheet notes)
+L2565,Manufacturers,Y137,SteelHomes,Outreach_Notes (latest),[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2566,Manufacturers,T137,SteelHomes,Build_Method,Likely Panelized - verify,Panelized-Only,12/03/2026 Brandon phone call (call sheet notes)
+L2567,Manufacturers,V137,SteelHomes,Outreach_Status,[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2568,Manufacturers,W137,SteelHomes,Outreach_Date,[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2569,Manufacturers,N137,SteelHomes,Verification_Notes,(appended),"12/03/2026 call: steel-frame panelized factory in Opa-Locka, FL. Panelized-only: Not eligible.",12/03/2026 Brandon phone call (call sheet notes)
+L2570,Manufacturers,Y115,PLAD Homes & Suofeiya USA,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2571,Manufacturers,T115,PLAD Homes & Suofeiya USA,Build_Method,Likely Panelized - verify,Panelized-Only,11/24/2026 Brandon phone call (call sheet notes)
+L2572,Manufacturers,J115,PLAD Homes & Suofeiya USA,US_Based,YES,NO,11/24/2026 Brandon phone call (call sheet notes)
+L2573,Manufacturers,V115,PLAD Homes & Suofeiya USA,Outreach_Status,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2574,Manufacturers,W115,PLAD Homes & Suofeiya USA,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2575,Manufacturers,N115,PLAD Homes & Suofeiya USA,Verification_Notes,(appended),11/24/2026 call: factory is outside the US and builds panelized steel structures (SF and MF). US_Based set to NO and Panelized-Only: Not eligible.,11/24/2026 Brandon phone call (call sheet notes)
+L2576,Manufacturers,Y114,Place Properties,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2577,Manufacturers,W114,Place Properties,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2578,Manufacturers,Y121,Reframe Systems Inc,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2579,Manufacturers,W121,Reframe Systems Inc,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2580,Manufacturers,Y128,Schiavi Homes,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2581,Manufacturers,W128,Schiavi Homes,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2582,Manufacturers,Y136,"Steel River Building Systems, Inc.",Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2583,Manufacturers,W136,"Steel River Building Systems, Inc.",Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2584,Manufacturers,A12,ATCO Structures (NOT A FACTORY - Spring mailing office; plant is row 13),Company Name,ATCO Structures,ATCO Structures (NOT A FACTORY - Spring mailing office; plant is row 13),12/03/2026: Texas TDLR shows Spring is a mailing office; plant is Diboll (row 13)
+L2585,Manufacturers,M172,Z Modular a div of Zekelman Industries,Active,,YES,12/03/2026: Feb 2026 article describes the Chandler plant building multifamily housing
+L2586,Manufacturers,M159,Unibilt Custom Homes,Active,UNKNOWN,YES,12/03/2026: JDM Structures (11/09) confirms Unibilt currently manufactures its modular homes

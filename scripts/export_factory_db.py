@@ -45,6 +45,13 @@ TABS = {
     "Change_Log": (None, "L", "change_log.csv"),
 }
 # Columns that hold personal contact details; they go to data/private only.
+# first words that look like names but are not people (company/place words)
+NOT_NAMES = {"Inside", "Vice", "General", "Sales", "Survey", "Wrong", "Director", "Chief", "Main", "Office", "Not", "Company", "Plant"}
+# contacts named only in notes (not in a contact column)
+EXTRA_PRIVATE_NAMES = ["Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
+                       "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar",
+                       "Vaughan Buckley", "Paul Marban", "Kevin Light", "Libby",
+                       "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman"]
 PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact"]
 OUTREACH_COLS = ["Outreach_Status", "Outreach_Date", "Survey_Contact / Contact", "Outreach_Notes (latest)"]
 
@@ -86,13 +93,34 @@ def main(path):
     path = Path(path)
     OUT.mkdir(parents=True, exist_ok=True)
     PRIVATE.mkdir(parents=True, exist_ok=True)
-    frames = {}
+    frames = {name: read_tab(path, name, hdr, prefix) for name, (hdr, prefix, fname) in TABS.items()}
+    # people named as contacts stay private: collect their names so notes can be scrubbed
+    NAME = re.compile(r"\b([A-Z][a-z]+(?:\s[A-Z]\.)?\s(?:[A-Z][a-z]+(?:-[A-Z][a-z]+)?|[A-Z]{2,}[a-z]*))\b")
+    names = set()
+    for df in frames.values():
+        for col in ("Survey_Contact / Contact", "Contact"):
+            if col in df.columns:
+                for v in df[col].dropna().astype(str):
+                    names.update(m.group(1) for m in NAME.finditer(v))
+    names |= set(EXTRA_PRIVATE_NAMES)
+    BIZ = re.compile(r"(?i)\b(build|system|home|custom|modular|structure|manufactur|construct|group|company|industr|"
+                     r"inc|llc|corp|sales|office|plant|factory|develop|design|housing|cabin|steel|precision|"
+                     r"sagebrush|northwest|dakota|impresa|professional|homes|services|solutions|enterprise|"
+                     r"engineer|operation|executive|president|manager|director|project|marketing|estimat|state|county|city)")
+    names = {n for n in names if n.split()[0] not in NOT_NAMES and not BIZ.search(n)}
+    name_re = re.compile(r"\b(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")\b") if names else None
+
+    def scrub_names(text):
+        return name_re.sub("[contact]", text) if name_re is not None else text
     for name, (hdr, prefix, fname) in TABS.items():
-        df = read_tab(path, name, hdr, prefix)
-        frames[name] = df
+        df = frames[name]
         public = df.drop(columns=[c for c in PRIVATE_COLS if c in df.columns])
         # notes can quote email addresses; keep those out of the committed CSVs
         public = public.apply(lambda col: col.str.replace(EMAIL, "[email]", regex=True))
+        if name_re is not None:
+            for col in public.columns:
+                if re.search(r"note|reason|old value|new value", col, re.I):
+                    public[col] = public[col].str.replace(name_re, "[contact]", regex=True)
         if name == "Change_Log" and "Column" in public.columns:
             # contact and outreach edits stay private: keep the row, hide the values
             mask = public["Column"].isin(PRIVATE_COLS + ["Contact", "Outreach_Status", "Outreach_Date"])
@@ -157,7 +185,7 @@ def main(path):
                 "in_survey_frame": "1" if (r.get("Survey_Eligible") or "") == "Eligible" else "0",
                 "outreach_status": r.get("Outreach_Status") or "",
                 "found_via": r.get("Source") or "",
-                "notes": EMAIL.sub("[email]", r.get("Verification_Notes") or ""),
+                "notes": scrub_names(EMAIL.sub("[email]", r.get("Verification_Notes") or "")),
                 "source_tab": name,
                 "export_date": f"{dt.date.today():%Y-%m-%d}",
             })

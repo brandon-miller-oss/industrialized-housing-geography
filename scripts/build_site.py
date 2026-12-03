@@ -69,7 +69,8 @@ def rows(fname, kind):
             continue
         closed = "(CLOSED)" in name.upper() or r.get("Active", "") == "NO"
         out.append({
-            "id": r["row_id"], "kind": kind,
+            # closed candidates are not "to verify" any more: list them as Closed
+            "id": r["row_id"], "kind": "Closed" if (closed and kind == "Candidate") else kind,
             "name": name.replace(" (CLOSED)", ""),
             "aka": r.get("Factory Name / Formerly Known As", ""),
             "street": r.get("Street Address", ""), "city": r.get("City", ""),
@@ -80,7 +81,8 @@ def rows(fname, kind):
             "code": CODE.get(r.get("Regulatory_Basis", ""), r.get("Regulatory_Basis", "")),
             "active": "Closed" if closed else {"YES": "Active", "UNKNOWN": "Unknown"}.get(r.get("Active", ""), "Unknown"),
             "review": r.get("Row_Status", ""),
-            "eligible": r.get("Survey_Eligible", ""),
+            # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
+            "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" else ""),
             "source": r.get("Source", ""),
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
@@ -106,7 +108,11 @@ def main():
 
     # map.html: survey-eligible, active factories only, with SF / MF layers
     usmap = json.loads(MAP.read_text())
-    eligible = [d for d in data if d["kind"] == "Factory" and d["eligible"] == "Eligible" and d["active"] != "Closed"]
+    # rows held off the map (eligible, but no plant address yet); see data/reference/map_hold.csv
+    hold_f = MAP.parent / "map_hold.csv"
+    hold = set(pd.read_csv(hold_f, dtype=str)["row_id"]) if hold_f.exists() else set()
+    eligible = [d for d in data if d["kind"] == "Factory" and d["eligible"] == "Eligible"
+                and d["active"] != "Closed" and d["id"] not in hold]
     (dest / "map.html").write_text(embed(MAP_TEMPLATE, {"rows": eligible, "meta": meta,
                                                         "map": {"land": usmap["land"], "borders": usmap["borders"]}}))
     print(f"map.html: {len(eligible)} eligible factories ({sum(1 for d in eligible if d['xy'])} placed)")
