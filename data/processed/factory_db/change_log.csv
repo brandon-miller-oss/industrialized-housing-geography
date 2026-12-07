@@ -2834,3 +2834,198 @@ L2838,Candidates_to_Verify,T3,Cassette,Possible_Match_In_Database,,"NOT A FACTOR
 L2839,Candidates_to_Verify,W3,Cassette,Outreach_Status,[private],[private],12/03/2026: candidate review (Brandon asked to move verified candidates to Factory/Builder)
 L2840,Candidates_to_Verify,O3,Cassette,Flag_for_Review,YES,NO,12/03/2026: candidate review (Brandon asked to move verified candidates to Factory/Builder)
 L2841,Candidates_to_Verify,A3,Cassette (NOT A FACTORY - dealer/installer),Company Name,Cassette,Cassette (NOT A FACTORY - dealer/installer),12/03/2026: candidate review (Brandon asked to move verified candidates to Factory/Builder)
+L2842,Candidates_to_Verify,K2,Z- Modular,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2843,Candidates_to_Verify,M2,Z- Modular,Active,,YES,12/07/2026: candidate website review
+L2844,Candidates_to_Verify,V2,Z- Modular,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2845,Candidates_to_Verify,L2,Z- Modular,Residential_Type,,MF-Only,12/07/2026: candidate website review
+L2846,Candidates_to_Verify,N2,Z- Modular,Verification_Notes,(appended),"Z Modular (Zekelman) lists Birmingham, AL among its plants (steel modules for hotels, student housing, multifamily); same company as Manufacturers row 172; confirm Birmingham is still producing.",12/07/2026: candidate website review
+L2847,Manufacturers,A206,Z- Modular,New row,,Promoted from Candidates_to_Verify row 2 (12/07/2026 website review).,12/07/2026: candidate website review
+L2848,Candidates_to_Verify,T2,Z- Modular,Possible_Match_In_Database,"Same company as Manufacturers row 172 (Z Modular, AZ); ZeeMap AL entry may be another plant",Added to Manufacturers row 206 (12/07/2026),12/07/2026: candidate website review
+L2849,Candidates_to_Verify,O2,Z- Modular,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2850,Candidates_to_Verify,K6,Factory_OS,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2851,Candidates_to_Verify,M6,Factory_OS,Active,,YES,12/07/2026: candidate website review
+L2852,Candidates_to_Verify,V6,Factory_OS,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2853,Candidates_to_Verify,L6,Factory_OS,Residential_Type,,MF-Only,12/07/2026: candidate website review
+L2854,Candidates_to_Verify,A6,Harbinger Homes (formerly Factory_OS),Company Name,Factory_OS,Harbinger Homes (formerly Factory_OS),12/07/2026: candidate website review
+L2855,Candidates_to_Verify,H6,Harbinger Homes (formerly Factory_OS),Website,https://factoryos.com/,https://harbinger.homes/,12/07/2026: candidate website review
+L2856,Candidates_to_Verify,N6,Harbinger Homes (formerly Factory_OS),Verification_Notes,(appended),"factoryos.com now redirects to Harbinger Homes (Vallejo, CA 94592): ""we produce homes in our manufacturing facility""; facility ""has already delivered 4,000 homes in California and Hawaii""; multifamily. Confirm Harbinger is the successor operator of the Mare Island plant.",12/07/2026: candidate website review
+L2857,Manufacturers,A207,Harbinger Homes (formerly Factory_OS),New row,,Promoted from Candidates_to_Verify row 6 (12/07/2026 website review).,12/07/2026: candidate website review
+L2858,Candidates_to_Verify,T6,Harbinger Homes (formerly Factory_OS),Possible_Match_In_Database,,Added to Manufacturers row 207 (12/07/2026),12/07/2026: candidate website review
+L2859,Candidates_to_Verify,O6,Harbinger Homes (formerly Factory_OS),Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2860,Candidates_to_Verify,K16,Nashua Builders,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2861,Candidates_to_Verify,M16,Nashua Builders,Active,,YES,12/07/2026: candidate website review
+L2862,Candidates_to_Verify,V16,Nashua Builders,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2863,Candidates_to_Verify,L16,Nashua Builders,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2864,Candidates_to_Verify,O16,Nashua Builders,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2865,Candidates_to_Verify,N16,Nashua Builders,Verification_Notes,(appended),"Off-site modular construction in Boise for 30+ years; modular buildings for affordable multifamily, apartments, hotels, resorts and townhomes.",12/07/2026: candidate website review
+L2866,Manufacturers,A208,Nashua Builders,New row,,Promoted from Candidates_to_Verify row 16 (12/07/2026 website review).,12/07/2026: candidate website review
+L2867,Candidates_to_Verify,T16,Nashua Builders,Possible_Match_In_Database,,Added to Manufacturers row 208 (12/07/2026),12/07/2026: candidate website review
+L2868,Candidates_to_Verify,K18,Dickinson Homes,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2869,Candidates_to_Verify,M18,Dickinson Homes,Active,,YES,12/07/2026: candidate website review
+L2870,Candidates_to_Verify,V18,Dickinson Homes,Build_Method,Likely Panelized - verify,Volumetric,12/07/2026: candidate website review
+L2871,Candidates_to_Verify,L18,Dickinson Homes,Residential_Type,,SF-Only,12/07/2026: candidate website review
+L2872,Candidates_to_Verify,O18,Dickinson Homes,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2873,Candidates_to_Verify,N18,Dickinson Homes,Verification_Notes,(appended),"Custom modular home designer/builder since 1970 with its own Kingsford, MI plant (expanded 5 times); serves MI, WI and eastern MN.",12/07/2026: candidate website review
+L2874,Manufacturers,A209,Dickinson Homes,New row,,Promoted from Candidates_to_Verify row 18 (12/07/2026 website review).,12/07/2026: candidate website review
+L2875,Candidates_to_Verify,T18,Dickinson Homes,Possible_Match_In_Database,,Added to Manufacturers row 209 (12/07/2026),12/07/2026: candidate website review
+L2876,Candidates_to_Verify,K27,MODSpdx,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2877,Candidates_to_Verify,M27,MODSpdx,Active,,YES,12/07/2026: candidate website review
+L2878,Candidates_to_Verify,V27,MODSpdx,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2879,Candidates_to_Verify,L27,MODSpdx,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2880,Candidates_to_Verify,N27,MODSpdx,Verification_Notes,(appended),"""The leading modular builder in the Pacific Northwest""; projects ""built in our Portland, Oregon facility""; single-family, multifamily, commercial and transitional/affordable housing. Confirm complete modules.",12/07/2026: candidate website review
+L2881,Manufacturers,A210,MODSpdx,New row,,Promoted from Candidates_to_Verify row 27 (12/07/2026 website review).,12/07/2026: candidate website review
+L2882,Candidates_to_Verify,T27,MODSpdx,Possible_Match_In_Database,,Added to Manufacturers row 210 (12/07/2026),12/07/2026: candidate website review
+L2883,Candidates_to_Verify,O27,MODSpdx,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2884,Candidates_to_Verify,K36,Polaris,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2885,Candidates_to_Verify,M36,Polaris,Active,,YES,12/07/2026: candidate website review
+L2886,Candidates_to_Verify,V36,Polaris,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2887,Candidates_to_Verify,L36,Polaris,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2888,Candidates_to_Verify,O36,Polaris,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2889,Candidates_to_Verify,N36,Polaris,Verification_Notes,(appended),"Modular structures ""manufactured indoors"" then delivered and assembled on site; single-family homes, townhomes, multifamily, hospitality cabins and commercial (West Jordan, UT).",12/07/2026: candidate website review
+L2890,Manufacturers,A211,Polaris,New row,,Promoted from Candidates_to_Verify row 36 (12/07/2026 website review).,12/07/2026: candidate website review
+L2891,Candidates_to_Verify,T36,Polaris,Possible_Match_In_Database,,Added to Manufacturers row 211 (12/07/2026),12/07/2026: candidate website review
+L2892,Candidates_to_Verify,K37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2893,Candidates_to_Verify,M37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Active,,YES,12/07/2026: candidate website review
+L2894,Candidates_to_Verify,V37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Build_Method,,Volumetric,12/07/2026: candidate website review
+L2895,Candidates_to_Verify,L37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Residential_Type,,SF-Only,12/07/2026: candidate website review
+L2896,Candidates_to_Verify,O37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2897,Candidates_to_Verify,C37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Street Address,525 Barnesville Highway,525 Barnesville Hwy,12/07/2026: candidate website review
+L2898,Candidates_to_Verify,P37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Email,[private],[private],12/07/2026: candidate website review
+L2899,Candidates_to_Verify,N37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Verification_Notes,(appended),"Cardinal Homes, 525 Barnesville Hwy, Wylliesburg, VA 23976 (434-735-8111); custom modular homes built to customer floor plans and sold through builders.",12/07/2026: candidate website review
+L2900,Manufacturers,A212,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",New row,,Promoted from Candidates_to_Verify row 37 (12/07/2026 website review).,12/07/2026: candidate website review
+L2901,Candidates_to_Verify,T37,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",Possible_Match_In_Database,,Added to Manufacturers row 212 (12/07/2026),12/07/2026: candidate website review
+L2902,Candidates_to_Verify,K39,Method Homes,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2903,Candidates_to_Verify,M39,Method Homes,Active,,YES,12/07/2026: candidate website review
+L2904,Candidates_to_Verify,V39,Method Homes,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2905,Candidates_to_Verify,L39,Method Homes,Residential_Type,,SF-Only,12/07/2026: candidate website review
+L2906,Candidates_to_Verify,O39,Method Homes,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2907,Candidates_to_Verify,D39,Method Homes,City,Seattle,Ferndale,12/07/2026: candidate website review
+L2908,Candidates_to_Verify,N39,Method Homes,Verification_Notes,(appended),"Homes constructed ""at our Ferndale Factory"" (near net-zero off-site facility), then trucked and craned onto the site. Plant is Ferndale, WA (Seattle is the office).",12/07/2026: candidate website review
+L2909,Manufacturers,A213,Method Homes,New row,,Promoted from Candidates_to_Verify row 39 (12/07/2026 website review).,12/07/2026: candidate website review
+L2910,Candidates_to_Verify,T39,Method Homes,Possible_Match_In_Database,,Added to Manufacturers row 213 (12/07/2026),12/07/2026: candidate website review
+L2911,Candidates_to_Verify,K54,"Full Stack Modular, LLC",Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2912,Candidates_to_Verify,M54,"Full Stack Modular, LLC",Active,,YES,12/07/2026: candidate website review
+L2913,Candidates_to_Verify,V54,"Full Stack Modular, LLC",Build_Method,,Volumetric,12/07/2026: candidate website review
+L2914,Candidates_to_Verify,L54,"Full Stack Modular, LLC",Residential_Type,,MF-Only,12/07/2026: candidate website review
+L2915,Candidates_to_Verify,C54,"Full Stack Modular, LLC",Street Address,"63 Flushing Ave, Unit 293",3025 East Dominguez,12/07/2026: candidate website review
+L2916,Candidates_to_Verify,D54,"Full Stack Modular, LLC",City,Brooklyn,Carson,12/07/2026: candidate website review
+L2917,Candidates_to_Verify,E54,"Full Stack Modular, LLC",State,NY,CA,12/07/2026: candidate website review
+L2918,Candidates_to_Verify,F54,"Full Stack Modular, LLC",Zip,11205,90810,12/07/2026: candidate website review
+L2919,Candidates_to_Verify,N54,"Full Stack Modular, LLC",Verification_Notes,(appended),"Site now lists its factory at 3025 East Dominguez, Carson, CA 90810 (moved from Brooklyn); modular multifamily via factory fabrication. Note CRATE Modular (candidate row 4) is also in Carson; check whether same plant.",12/07/2026: candidate website review
+L2920,Manufacturers,A214,"Full Stack Modular, LLC",New row,,Promoted from Candidates_to_Verify row 54 (12/07/2026 website review).,12/07/2026: candidate website review
+L2921,Candidates_to_Verify,T54,"Full Stack Modular, LLC",Possible_Match_In_Database,,Added to Manufacturers row 214 (12/07/2026),12/07/2026: candidate website review
+L2922,Candidates_to_Verify,O54,"Full Stack Modular, LLC",Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2923,Candidates_to_Verify,K57,"Southern Structures, Inc.",Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2924,Candidates_to_Verify,M57,"Southern Structures, Inc.",Active,,YES,12/07/2026: candidate website review
+L2925,Candidates_to_Verify,V57,"Southern Structures, Inc.",Build_Method,,Volumetric,12/07/2026: candidate website review
+L2926,Candidates_to_Verify,L57,"Southern Structures, Inc.",Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2927,Candidates_to_Verify,N57,"Southern Structures, Inc.",Verification_Notes,(appended),"""a vertically integrated modular building manufacturer, designing, manufacturing, and installing single family and multifamily residential structures and commercial buildings,"" code-complying; market area 800 miles of Ocala, FL. Listed address is a PMB; confirm plant address.",12/07/2026: candidate website review
+L2928,Manufacturers,A215,"Southern Structures, Inc.",New row,,Promoted from Candidates_to_Verify row 57 (12/07/2026 website review).,12/07/2026: candidate website review
+L2929,Candidates_to_Verify,T57,"Southern Structures, Inc.",Possible_Match_In_Database,,Added to Manufacturers row 215 (12/07/2026),12/07/2026: candidate website review
+L2930,Candidates_to_Verify,O57,"Southern Structures, Inc.",Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2931,Candidates_to_Verify,K71,Dreamwood Cabin Company,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2932,Candidates_to_Verify,M71,Dreamwood Cabin Company,Active,,YES,12/07/2026: candidate website review
+L2933,Candidates_to_Verify,V71,Dreamwood Cabin Company,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2934,Candidates_to_Verify,L71,Dreamwood Cabin Company,Residential_Type,,SF-Only,12/07/2026: candidate website review
+L2935,Candidates_to_Verify,O71,Dreamwood Cabin Company,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2936,Candidates_to_Verify,N71,Dreamwood Cabin Company,Verification_Notes,(appended),"Dreamwood Homes: ""factory-built modular homes"" built ""in our factory"" with turnkey GC services; factory tours offered (Penrose, CO).",12/07/2026: candidate website review
+L2937,Manufacturers,A216,Dreamwood Cabin Company,New row,,Promoted from Candidates_to_Verify row 71 (12/07/2026 website review).,12/07/2026: candidate website review
+L2938,Candidates_to_Verify,T71,Dreamwood Cabin Company,Possible_Match_In_Database,,Added to Manufacturers row 216 (12/07/2026),12/07/2026: candidate website review
+L2939,Candidates_to_Verify,K72,Ecomod LLC,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2940,Candidates_to_Verify,M72,Ecomod LLC,Active,,YES,12/07/2026: candidate website review
+L2941,Candidates_to_Verify,V72,Ecomod LLC,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2942,Candidates_to_Verify,L72,Ecomod LLC,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2943,Candidates_to_Verify,N72,Ecomod LLC,Verification_Notes,(appended),"Ecomod: factory-built ADUs, single-family/duplex and multifamily models ""exceeding... IRC/IBC 2024""; ""Our models and factory are located in the Denver, Colorado Metro area."" Confirm complete modules.",12/07/2026: candidate website review
+L2944,Manufacturers,A217,Ecomod LLC,New row,,Promoted from Candidates_to_Verify row 72 (12/07/2026 website review).,12/07/2026: candidate website review
+L2945,Candidates_to_Verify,T72,Ecomod LLC,Possible_Match_In_Database,Possibly related to EcoDwelling (RFP contact used an ecomodbuild.com email).,Added to Manufacturers row 217 (12/07/2026),12/07/2026: candidate website review
+L2946,Candidates_to_Verify,O72,Ecomod LLC,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2947,Candidates_to_Verify,K81,S2a Modular LLC,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2948,Candidates_to_Verify,M81,S2a Modular LLC,Active,,YES,12/07/2026: candidate website review
+L2949,Candidates_to_Verify,V81,S2a Modular LLC,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2950,Candidates_to_Verify,L81,S2a Modular LLC,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2951,Candidates_to_Verify,O81,S2a Modular LLC,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2952,Candidates_to_Verify,N81,S2a Modular LLC,Verification_Notes,(appended),"S2A Modular builds homes in modules at its Patterson, California ""MegaFactory"" (e.g., 4,800 sf home in eight modules); ADUs, single-family, multifamily and hotels.",12/07/2026: candidate website review
+L2953,Manufacturers,A218,S2a Modular LLC,New row,,Promoted from Candidates_to_Verify row 81 (12/07/2026 website review).,12/07/2026: candidate website review
+L2954,Candidates_to_Verify,T81,S2a Modular LLC,Possible_Match_In_Database,,Added to Manufacturers row 218 (12/07/2026),12/07/2026: candidate website review
+L2955,Candidates_to_Verify,K97,Stratford Building Corporation,Regulatory_Basis,,IRC-Modular,12/07/2026: candidate website review
+L2956,Candidates_to_Verify,V97,Stratford Building Corporation,Build_Method,,Volumetric,12/07/2026: candidate website review
+L2957,Candidates_to_Verify,L97,Stratford Building Corporation,Residential_Type,,SF-and-MF,12/07/2026: candidate website review
+L2958,Candidates_to_Verify,O97,Stratford Building Corporation,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2959,Candidates_to_Verify,N97,Stratford Building Corporation,Verification_Notes,(appended),"stratfordhomes.com: modular homes since 1973 ""with two locations, Central Wisconsin and Northern Idaho"" (Rathdrum is the Idaho plant; sister of Stratford Homes, row 197). Survey contact same as Stratford Homes.",12/07/2026: candidate website review
+L2960,Manufacturers,A219,Stratford Building Corporation,New row,,Promoted from Candidates_to_Verify row 97 (12/07/2026 website review).,12/07/2026: candidate website review
+L2961,Candidates_to_Verify,T97,Stratford Building Corporation,Possible_Match_In_Database,Sister facility of Stratford Homes LP (Candidates row 41),Added to Manufacturers row 219 (12/07/2026),12/07/2026: candidate website review
+L2962,Candidates_to_Verify,V51,Huron Components,Build_Method,Likely Panelized - verify,Panelized-Only,12/07/2026: candidate website review
+L2963,Candidates_to_Verify,N51,Huron Components,Verification_Notes,(appended),"Huron Components (DL Cohen subsidiary) is ""a component manufacture specializing in Wall Panels & Floor Truss"" at its Littleton, CO plant. Panelized: out of scope.",12/07/2026: candidate website review
+L2964,Candidates_to_Verify,W51,Huron Components,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2965,Candidates_to_Verify,O51,Huron Components,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2966,Excluded,A83,Huron Components,New row,,"Copied from Candidates_to_Verify row 51 (out of scope, 12/07/2026).",12/07/2026: candidate website review
+L2967,Candidates_to_Verify,T51,Huron Components,Possible_Match_In_Database,,OUT OF SCOPE - copied to Excluded row 83; not a survey candidate,12/07/2026: candidate website review
+L2968,Candidates_to_Verify,K87,Rocky Mountain Chalet,Regulatory_Basis,,HUD-Code,12/07/2026: candidate website review
+L2969,Candidates_to_Verify,L87,Rocky Mountain Chalet,Residential_Type,,MH-Only,12/07/2026: candidate website review
+L2970,Candidates_to_Verify,N87,Rocky Mountain Chalet,Verification_Notes,(appended),"Rocky Mountain Chalet calls itself ""a premier Manufactured Home Builder"" of custom cabins (""Not your traditional double wide""): HUD-code manufactured homes, out of scope.",12/07/2026: candidate website review
+L2971,Candidates_to_Verify,W87,Rocky Mountain Chalet,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2972,Candidates_to_Verify,O87,Rocky Mountain Chalet,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2973,Excluded,A84,Rocky Mountain Chalet,New row,,"Copied from Candidates_to_Verify row 87 (out of scope, 12/07/2026).",12/07/2026: candidate website review
+L2974,Candidates_to_Verify,T87,Rocky Mountain Chalet,Possible_Match_In_Database,,OUT OF SCOPE - copied to Excluded row 84; not a survey candidate,12/07/2026: candidate website review
+L2975,Candidates_to_Verify,L82,Trailer Made Custom Trailers LLC,Residential_Type,,Unknown,12/07/2026: candidate website review
+L2976,Candidates_to_Verify,N82,Trailer Made Custom Trailers LLC,Verification_Notes,(appended),"Site is a custom trailer manufacturer in Olathe, CO (equipment trailers and tiny-house chassis/foundations), not dwelling modules. Out of scope per 11/10 scope decision (chassis/on-wheels excluded).",12/07/2026: candidate website review
+L2977,Candidates_to_Verify,W82,Trailer Made Custom Trailers LLC,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2978,Candidates_to_Verify,O82,Trailer Made Custom Trailers LLC,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2979,Excluded,A85,Trailer Made Custom Trailers LLC,New row,,"Copied from Candidates_to_Verify row 82 (out of scope, 12/07/2026).",12/07/2026: candidate website review
+L2980,Candidates_to_Verify,T82,Trailer Made Custom Trailers LLC,Possible_Match_In_Database,,OUT OF SCOPE - copied to Excluded row 85; not a survey candidate,12/07/2026: candidate website review
+L2981,Candidates_to_Verify,L61,"Modern Building Systems, Inc.",Residential_Type,,Commercial-Only,12/07/2026: candidate website review
+L2982,Candidates_to_Verify,N61,"Modern Building Systems, Inc.",Verification_Notes,(appended),"modernbuildingsystems.com now redirects to WillScot (commercial modular space leasing), suggesting the Aumsville, OR company was absorbed into WillScot; treated as commercial, out of scope (verify if needed).",12/07/2026: candidate website review
+L2983,Candidates_to_Verify,W61,"Modern Building Systems, Inc.",Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2984,Candidates_to_Verify,O61,"Modern Building Systems, Inc.",Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2985,Excluded,A86,"Modern Building Systems, Inc.",New row,,"Copied from Candidates_to_Verify row 61 (out of scope, 12/07/2026).",12/07/2026: candidate website review
+L2986,Candidates_to_Verify,T61,"Modern Building Systems, Inc.",Possible_Match_In_Database,Same town as Manufacturers row 175 (Blazer Modular Construction) — check,OUT OF SCOPE - copied to Excluded row 86; not a survey candidate,12/07/2026: candidate website review
+L2987,Candidates_to_Verify,N58,Champion Commercial Structures,Verification_Notes,(appended),"championcommercial.com now redirects to championhomes.com; Champion Commercial is folded into Champion (HQ outreach, Manufacturers row 47).",12/07/2026: candidate website review
+L2988,Candidates_to_Verify,W58,Champion Commercial Structures,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2989,Candidates_to_Verify,O58,Champion Commercial Structures,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2990,Candidates_to_Verify,T58,Champion Commercial Structures,Possible_Match_In_Database,"Commercial arm of Champion (Manufacturers row 47, same HQ address) — HQ, not factory",DUPLICATE of parent company HQ rows (division site redirects to parent) - do not add,12/07/2026: candidate website review
+L2991,Candidates_to_Verify,A58,Champion Commercial Structures (DUPLICATE of parent HQ),Company Name,Champion Commercial Structures,Champion Commercial Structures (DUPLICATE of parent HQ),12/07/2026: candidate website review
+L2992,Candidates_to_Verify,N59,Clayton Building Solutions,Verification_Notes,(appended),"claytonbuildingsolutions.com now redirects to claytonhomes.com; division folded into Clayton (HQ outreach, Manufacturers rows 48-57).",12/07/2026: candidate website review
+L2993,Candidates_to_Verify,W59,Clayton Building Solutions,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2994,Candidates_to_Verify,O59,Clayton Building Solutions,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L2995,Candidates_to_Verify,T59,Clayton Building Solutions,Possible_Match_In_Database,Clayton division (Manufacturers rows 48–57) — office address; find factory,DUPLICATE of parent company HQ rows (division site redirects to parent) - do not add,12/07/2026: candidate website review
+L2996,Candidates_to_Verify,A59,Clayton Building Solutions (DUPLICATE of parent HQ),Company Name,Clayton Building Solutions,Clayton Building Solutions (DUPLICATE of parent HQ),12/07/2026: candidate website review
+L2997,Candidates_to_Verify,N17,Skender,Verification_Notes,(appended),"Site shows only general contracting (multifamily, healthcare, education, office, etc.); no modular manufacturing. Skender is a builder, not an active factory.",12/07/2026: candidate website review
+L2998,Candidates_to_Verify,W17,Skender,Outreach_Status,[private],[private],12/07/2026: candidate website review
+L2999,Candidates_to_Verify,O17,Skender,Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L3000,Builders_Deployers,A68,Skender,New row,,"Copied from Candidates_to_Verify row 17 (builder, not a factory, 12/07/2026).",12/07/2026: candidate website review
+L3001,Candidates_to_Verify,T17,Skender,Possible_Match_In_Database,,NOT A FACTORY - builder; copied to Builders_Deployers row 68,12/07/2026: candidate website review
+L3002,Candidates_to_Verify,A17,Skender (NOT A FACTORY - builder),Company Name,Skender,Skender (NOT A FACTORY - builder),12/07/2026: candidate website review
+L3003,Candidates_to_Verify,N94,Woodcraft Homes Inc. (Woodcraft Quality Homes),Verification_Notes,(appended),"Site describes custom home construction from a design center (W5175 State Rd 21, Necedah, WI; [email]) meeting state/local codes; no factory or modular production mentioned. Builder, not a factory.",12/07/2026: candidate website review
+L3004,Candidates_to_Verify,W94,Woodcraft Homes Inc. (Woodcraft Quality Homes),Outreach_Status,[private],[private],12/07/2026: candidate website review
+L3005,Candidates_to_Verify,O94,Woodcraft Homes Inc. (Woodcraft Quality Homes),Flag_for_Review,YES,NO,12/07/2026: candidate website review
+L3006,Builders_Deployers,A69,Woodcraft Homes Inc. (Woodcraft Quality Homes),New row,,"Copied from Candidates_to_Verify row 94 (builder, not a factory, 12/07/2026).",12/07/2026: candidate website review
+L3007,Candidates_to_Verify,T94,Woodcraft Homes Inc. (Woodcraft Quality Homes),Possible_Match_In_Database,,NOT A FACTORY - builder; copied to Builders_Deployers row 69,12/07/2026: candidate website review
+L3008,Candidates_to_Verify,A94,Woodcraft Homes Inc. (Woodcraft Quality Homes) (NOT A FACTORY - builder),Company Name,Woodcraft Homes Inc. (Woodcraft Quality Homes),Woodcraft Homes Inc. (Woodcraft Quality Homes) (NOT A FACTORY - builder),12/07/2026: candidate website review
+L3009,Candidates_to_Verify,N9,EcoDwelling,Verification_Notes,(appended),"ecodwelling.us: ""Steel Frame Eco Homes in Rifle, Colorado""; selling the last of 12 ED1 homes in a community (land included). Unclear whether it still manufactures; may be a developer.",12/07/2026: candidate website review
+L3010,Candidates_to_Verify,C32,B&T Manufacturing,Street Address,5008 Api Road,1600 Sedivy Ln,12/07/2026: candidate website review
+L3011,Candidates_to_Verify,D32,B&T Manufacturing,City,Blackhawk,Rapid City,12/07/2026: candidate website review
+L3012,Candidates_to_Verify,F32,B&T Manufacturing,Zip,57718,57703,12/07/2026: candidate website review
+L3013,Candidates_to_Verify,V32,B&T Manufacturing,Build_Method,,Volumetric,12/07/2026: candidate website review
+L3014,Candidates_to_Verify,M32,B&T Manufacturing,Active,,YES,12/07/2026: candidate website review
+L3015,Candidates_to_Verify,N32,B&T Manufacturing,Verification_Notes,(appended),"B&T Manufacturing, 1600 Sedivy Ln, Rapid City, SD 57703, (605) 716-7822: factory-built steel-frame modular buildings, bathroom pods, campground cabins and workforce housing for commercial, residential and remote sites. Volumetric; confirm housing share.",12/07/2026: candidate website review
+L3016,Candidates_to_Verify,V35,"Porta-Kamp, Inc.",Build_Method,,Likely Panelized - verify,12/07/2026: candidate website review
+L3017,Candidates_to_Verify,M35,"Porta-Kamp, Inc.",Active,,YES,12/07/2026: candidate website review
+L3018,Candidates_to_Verify,N35,"Porta-Kamp, Inc.",Verification_Notes,(appended),"Porta-Kamp (Houston, since 1955): export drill camps and ""Knock-Down"" flat-pack modular buildings, housing complexes and townhome installations worldwide. Flat-pack suggests panelized and export-focused; likely out of scope.",12/07/2026: candidate website review
+L3019,Candidates_to_Verify,M67,Cabins Plus,Active,,YES,12/07/2026: candidate website review
+L3020,Candidates_to_Verify,N67,Cabins Plus,Verification_Notes,(appended),"Cabins Plus: custom portable log cabins built in Gardner, CO, ""designed to be moved into place."" Portable cabins; likely out of scope unless built as state-code homes on foundations.",12/07/2026: candidate website review
+L3021,Candidates_to_Verify,M121,Wheelhaus Inc,Active,,YES,12/07/2026: candidate website review
+L3022,Candidates_to_Verify,N121,Wheelhaus Inc,Verification_Notes,(appended),"Wheelhaus: tiny homes and modular cabins ""delivered on wheels"" (park-model style); likely out of scope except any foundation-set modular line.",12/07/2026: candidate website review
+L3023,Candidates_to_Verify,N26,Slate Homes,Verification_Notes,(appended),slate-homes.com is a parked GoDaddy domain; company may be closed.,12/07/2026: candidate website review
+L3024,Candidates_to_Verify,N49,Connect Homes,Verification_Notes,(appended),connect-homes.com now redirects to connectshelters.com (could not read); possible pivot to shelters.,12/07/2026: candidate website review
+L3025,Candidates_to_Verify,N12,"BMarko Structures, LLC",Verification_Notes,(appended),bmarkostructures.com now redirects to silverbackspark.com (could not read); possible rebrand.,12/07/2026: candidate website review
+L3026,Candidates_to_Verify,N30,Durabuilt Homes LLC,Verification_Notes,(appended),"durabuiltcustomhomes.com redirected to an unrelated ""human verification"" page (possible hijacked domain); do not use the site.",12/07/2026: candidate website review
+L3027,Candidates_to_Verify,N7,Mighty Buildings,Verification_Notes,(appended),mightybuildings.com did not load.,12/07/2026: candidate website review
+L3028,Candidates_to_Verify,N4,"CRATE Modular, Inc.",Verification_Notes,(appended),cratemodular.com blocked in browser.,12/07/2026: candidate website review
+L3029,Candidates_to_Verify,N5,DuBox Precast Products Industrial LLC,Verification_Notes,(appended),dubox.me blocked in browser.,12/07/2026: candidate website review
+L3030,Candidates_to_Verify,N8,"Shelter Dynamics, Inc.",Verification_Notes,(appended),shelterdynamics.com did not finish loading.,12/07/2026: candidate website review
+L3031,Candidates_to_Verify,N11,Vega Building Systems LLC,Verification_Notes,(appended),vegabuildingsystems.com did not load.,12/07/2026: candidate website review
+L3032,Candidates_to_Verify,N15,indieDwell,Verification_Notes,(appended),indiedwell.com has an SSL error.,12/07/2026: candidate website review
+L3033,Candidates_to_Verify,N22,DOMO Design|Build,Verification_Notes,(appended),domo-build.com did not load.,12/07/2026: candidate website review
+L3034,Candidates_to_Verify,N24,Starbrook Homes,Verification_Notes,(appended),starbrookhomes.com did not load.,12/07/2026: candidate website review
+L3035,Candidates_to_Verify,N33,"Best GEN Modular, Inc.",Verification_Notes,(appended),bestgenmodular.com did not load.,12/07/2026: candidate website review
+L3036,Candidates_to_Verify,N60,"Barber Builders Inc., DBA Steelblox",Verification_Notes,(appended),steelblox.com did not load.,12/07/2026: candidate website review
