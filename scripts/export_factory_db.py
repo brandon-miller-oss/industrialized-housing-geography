@@ -48,7 +48,7 @@ TABS = {
 # first words that look like names but are not people (company/place words)
 NOT_NAMES = {"Inside", "Vice", "General", "Sales", "Survey", "Wrong", "Director", "Chief", "Main", "Office", "Not", "Company", "Plant"}
 # contacts named only in notes (not in a contact column)
-EXTRA_PRIVATE_NAMES = ["Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
+EXTRA_PRIVATE_NAMES = ["Ron Bourque", "Kevin Harmoning", "Mike Cousineau", "James Honken", "Liz Holzer", "Elizabeth Holzer", "Terry VanWatermulen", "Clarke Drummond", "Illia Ayers", "Marquis Cofer", "Glenn Cornelius", "Natalie Grandinetti", "Craig Jackson", "Nathan Pinke", "Zach Jones", "Phil Bone", "Nicole Matonis", "Derek Dumont", "Keith Bartley", "Luke Dominique", "Steve Sagedahl", "Paul Okeson", "Jason Hausauer", "Scott Pairolero", "Matthew Winters", "Craig Folkedahl", "Ryan Johnson", "Tayelor Rufsvold", "Spencer Buchholz", "Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
                        "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar",
                        "Vaughan Buckley", "Paul Marban", "Kevin Light", "Libby",
                        "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman", "Paul Comino", "Jason Hannah", "Christian Evans", "Mauricio Garza", "Juan Astorga", "Mahmoud Amrouch", "Adam Cobane", "Sarah Holmes", "Kenny Holmes", "Cecil Phillips", "Alan Solon", "Abraham Taub", "Jim Papa", "Mordechai Klein", "Dylan French", "Thomas M. Saltsgiver", "Curtis Saltsgiver", "Rich Bird", "Kenneth George", "Bob Cramer", "Joel Banks", "Brad Ainslie", "Andrew Troyer", "Damon"]
