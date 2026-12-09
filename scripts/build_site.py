@@ -70,9 +70,9 @@ def rows(fname, kind):
         name = r.get("Company Name", "")
         if not name or "(DUPLICATE" in name.upper():
             continue
-        # candidates already moved to Manufacturers or Builders_Deployers are listed there, not twice
+        # candidates already moved to Factories or Builders_Deployers are listed there, not twice
         pm = r.get("Possible_Match_In_Database", "")
-        if kind == "Candidate" and (pm.startswith("Added to Manufacturers") or "copied to Builders_Deployers" in pm):
+        if kind == "Candidate" and (pm.startswith(("Added to Factories", "Added to Manufacturers")) or "copied to Builders_Deployers" in pm):
             continue
         if r.get("US_Based", "") == "NO":
             continue

@@ -81,7 +81,6 @@ body.embed header,body.embed footer{display:none}body.embed main{padding:8px}
 <label for="st">State</label><select id="st"><option value="">All states</option></select>
 <label for="fb">Build method</label><select id="fb"><option value="">All build methods</option></select>
 <label for="fc">Code</label><select id="fc"><option value="">All codes</option></select>
-<label for="fe">Evidence</label><select id="fe"><option value="">Any evidence</option><option value="Confirmed by company">Confirmed by the company</option><option value="Website">Website check</option><option value="Registry">State registry or original list</option></select>
 </div>
 <label class="chk"><input type="checkbox" id="shade" checked>Shade states by number of factories</label>
 <div class="scale" id="scale"></div>
@@ -212,7 +211,7 @@ $("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family
 ["sf","mf","both"].forEach(k=>$("#l"+k).onchange=e=>{on[k]=e.target.checked;render()});
 $("#lall").onclick=()=>{on.sf=on.mf=on.both=true;render()};$("#lov").onclick=()=>{on.sf=on.mf=false;on.both=true;render()};
 $("#st").onchange=e=>{stateF=e.target.value;sel=null;render()};
-$("#fb").onchange=e=>{fB=e.target.value;sel=null;render()};$("#fc").onchange=e=>{fC=e.target.value;sel=null;render()};$("#fe").onchange=e=>{fE=e.target.value;sel=null;render()};
+$("#fb").onchange=e=>{fB=e.target.value;sel=null;render()};$("#fc").onchange=e=>{fC=e.target.value;sel=null;render()};
 $("#shade").onchange=e=>{shadeOn=e.target.checked;render()};
 function shadeStates(rows){
   const cnt={};rows.forEach(r=>{if(r.state)cnt[r.state]=(cnt[r.state]||0)+1});

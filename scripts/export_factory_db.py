@@ -29,7 +29,7 @@ OUT = PROCESSED / "factory_db"
 
 # tab name -> (header row number in Excel, row-id prefix, output file)
 TABS = {
-    "Manufacturers": (4, "M", "manufacturers.csv"),
+    "Factories": (4, "M", "manufacturers.csv"),
     "Candidates_to_Verify": (1, "C", "candidates_to_verify.csv"),
     "Builders_Deployers": (4, "B", "builders_deployers.csv"),
     "Excluded": (1, "X", "excluded.csv"),
@@ -135,7 +135,7 @@ def main(path):
     # Private contacts (one row per plant row that has an email or named contact).
     # Builders are not plants, so their contacts stay in outreach_log.csv only.
     rows = []
-    for name in ("Manufacturers", "Candidates_to_Verify"):
+    for name in ("Factories", "Candidates_to_Verify"):
         for _, r in frames[name].iterrows():
             email = (r.get("Email") or "").strip()
             survey = (r.get("Survey_Contact / Contact") or "").strip()
@@ -152,17 +152,17 @@ def main(path):
     pd.DataFrame(rows).to_csv(PRIVATE / "contacts.csv", index=False)
 
     log = []
-    for name in ("Manufacturers", "Candidates_to_Verify", "Builders_Deployers"):
+    for name in ("Factories", "Candidates_to_Verify", "Builders_Deployers"):
         df = frames[name]
         keep = ["row_id", df.columns[1]] + [c for c in OUTREACH_COLS if c in df.columns]
         log.append(df[keep].rename(columns={df.columns[1]: "company"}))
     pd.concat(log).to_csv(PRIVATE / "outreach_log.csv", index=False)
 
-    # Master plant table for the rest of the pipeline (Manufacturers + Candidates).
+    # Master plant table for the rest of the pipeline (Factories + Candidates).
     # state_abbr must be a U.S. state in data/reference/states.csv (foreign key); others go in state_raw.
     us = {s["state_abbr"] for s in load_states()}
     plants = []
-    for name in ("Manufacturers", "Candidates_to_Verify"):
+    for name in ("Factories", "Candidates_to_Verify"):
         for _, r in frames[name].iterrows():
             plants.append({
                 "plant_id": r.row_id,
