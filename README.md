@@ -157,3 +157,5 @@ Each record shows an evidence level (Confirmed by company / Website high-medium-
 Original list) and a last-verified date.
 
 Embed the map: `<iframe src="https://brandon-miller-oss.github.io/industrialized-housing-geography/map.html?embed=1" width="100%" height="820" style="border:0"></iframe>`
+
+CHRIS-styled map for du.edu/center-for-housing: `docs/chris-map.html` (embed with `chris-map.html?embed=1`).

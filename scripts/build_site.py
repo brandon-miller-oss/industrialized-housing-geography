@@ -26,6 +26,7 @@ MAP_TEMPLATE = Path(__file__).resolve().parent / "map_template.html"
 MAP = ROOT / "data" / "reference" / "us_map_albers.json"
 STATES = ROOT / "data" / "reference" / "us_states_albers.json"
 ABOUT_TEMPLATE = Path(__file__).resolve().parent / "about_template.html"
+CHRIS_TEMPLATE = Path(__file__).resolve().parent / "chris_map_template.html"
 PUBLIC_COLS = ["id", "kind", "name", "aka", "street", "city", "state", "zip", "web", "build", "seg", "code",
                "active", "eligible", "evidence", "verified", "source"]
 
@@ -128,6 +129,11 @@ def main():
     (dest / "map.html").write_text(embed(MAP_TEMPLATE, {"rows": eligible, "meta": meta,
                                                         "map": {"land": usmap["land"], "borders": usmap["borders"],
                                                                 "states": states}}))
+    # CHRIS-styled version of the map for the du.edu/center-for-housing site
+    if CHRIS_TEMPLATE.exists():
+        (dest / "chris-map.html").write_text(embed(CHRIS_TEMPLATE, {"rows": eligible, "meta": meta,
+                                                                  "map": {"land": usmap["land"], "borders": usmap["borders"],
+                                                                          "states": states}}))
     # public downloads (no contacts): the full public database and the map's eligible list
     (dest / "data").mkdir(exist_ok=True)
     pd.DataFrame(table)[PUBLIC_COLS].to_csv(dest / "data" / "factory_database_public.csv", index=False)

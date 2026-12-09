@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Modular Homes Are Built | CHRIS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Matches du.edu/center-for-housing: Neue Haas Unica type (Inter as the open fallback), black utility bar,
+   crimson accents, square buttons, #525252 body text, #F4F4F4 panels, 1200px content width. */
+:root{--crimson:#BA0C2F;--ink:#000;--text:#525252;--link:#375060;--gray:#F4F4F4;--slate:#54565B;--dark:#18171E;--line:#D1D1D2;
+  --land:#ECEBE8;--shade:#54565B;--sf:#BA0C2F;--mf:#375060;--both:#A07A1C;--card:#fff;--bg:#FEFEFE}
+*{box-sizing:border-box}
+body{margin:0;font-family:"neue-haas-unica","Neue Haas Unica","Inter","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);font-size:18px;line-height:1.5}
+a{color:var(--link);font-weight:500}
+.util{background:#000;color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:stretch}
+.util span{padding:14px 18px}.util .r{background:var(--crimson)}
+.sechead{border-bottom:1px solid var(--line);background:#fff}
+.sechead .wrap{display:flex;align-items:center;gap:14px;padding:12px 22px}
+.mark{display:flex;flex-direction:column;line-height:1.15;color:#000}.mark small{font-size:13px;font-weight:500}.mark b{font-size:18px;font-weight:700}
+.wrap{max-width:1200px;margin:0 auto}
+main{padding:36px 22px 50px}
+h1{color:#000;font-weight:800;font-size:38px;line-height:1.1;margin:0 0 22px}
+.rule{width:80px;height:8px;background:var(--crimson);margin:0 0 28px}
+h2{color:#000;font-weight:700;font-size:28px;line-height:1.2;margin:40px 0 18px}
+h3{color:#000;font-weight:700;font-size:17px;margin:0 0 10px;letter-spacing:.02em;text-transform:uppercase}
+p{margin:0 0 18px}
+.lead{max-width:860px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;margin:26px 0 30px;background:var(--line)}
+.stat{background:var(--gray);padding:22px 22px 18px}.stat b{display:block;color:#000;font-size:40px;font-weight:800;line-height:1}
+.stat span{display:block;margin-top:8px;font-size:15px}
+.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;background:var(--gray);padding:18px;margin-bottom:2px}
+.controls label{display:block;font-size:13px;font-weight:700;color:#000;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+select{font:inherit;font-size:16px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:0;background:#fff;color:#000}
+.layers{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;background:var(--gray);padding:0 18px 16px}
+.toggle{display:flex;align-items:center;gap:8px;font-weight:600;color:#000;cursor:pointer;font-size:16px}
+.toggle input{width:18px;height:18px;accent-color:var(--crimson);margin:0}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
+.toggle .ct{color:var(--text);font-weight:400}
+.allnone{display:flex;gap:14px;font-size:14px}.allnone button{font:inherit;border:0;background:none;color:var(--link);padding:0;cursor:pointer;text-decoration:underline}
+.chk{display:flex;gap:8px;align-items:center;font-weight:600;color:#000;font-size:16px;margin-left:auto}.chk input{width:18px;height:18px;accent-color:var(--crimson)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start;margin-top:22px}
+.mapbox{position:relative;background:#fff;border:1px solid var(--line);touch-action:none}
+svg{display:block;width:100%;height:auto;cursor:grab;user-select:none}
+.land{fill:var(--land)}.borders{fill:none;stroke:#fff;stroke-linejoin:round}
+.st{fill:transparent;stroke:none;cursor:pointer}.st:hover{fill:var(--crimson);fill-opacity:.12}.st.sel{stroke:var(--crimson);stroke-width:2}
+.dot{cursor:pointer;stroke:#fff;fill-opacity:.92}.dot.sel{stroke:#000;fill-opacity:1}
+.dot[data-c="sf"]{fill:var(--sf)}.dot[data-c="mf"]{fill:var(--mf)}.dot[data-c="both"]{fill:var(--both)}
+text.n{font-weight:700;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.zoom{position:absolute;top:10px;right:10px;display:flex;flex-direction:column;gap:4px}
+.zoom button{font:inherit;width:36px;height:36px;border:0;background:#000;color:#fff;border-radius:0;cursor:pointer;font-size:18px}
+.zoom button:hover{background:var(--crimson)}
+.scale{display:flex;align-items:center;gap:4px;font-size:13px;padding:10px 12px;border-top:1px solid var(--line)}.scale i{display:inline-block;width:22px;height:10px}
+.panel{background:var(--gray);padding:18px;margin-bottom:22px}.panel h2{color:#000;font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;margin:0 0 10px}
+.it{border-top:1px solid var(--line);padding:12px 0 6px}.it:first-of-type{border-top:0;padding-top:0}
+.it b{display:block;color:#000;font-size:17px}.it span{display:block;margin:2px 0;font-size:15px}
+.chip{display:inline-block;padding:2px 10px;color:#fff;font-size:13px;font-weight:700}
+.note{font-size:14px;line-height:1.5;margin:10px 0 0}
+table.sum{width:100%;border-collapse:collapse;font-size:15px}table.sum td{padding:6px 4px;border-top:1px solid var(--line)}
+table.sum td:last-child{text-align:right;font-weight:700;color:#000;font-variant-numeric:tabular-nums}table.sum tr{cursor:pointer}table.sum tr:hover td{background:#fff}
+.bar{height:8px;background:var(--crimson)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btns button,.btn{font:inherit;font-size:16px;font-weight:700;border:0;border-radius:0;background:var(--crimson);color:#fff;padding:14px 20px;cursor:pointer;text-decoration:none;display:inline-block}
+.btns button.ghost{background:#000}.btns button:hover,.btn:hover{background:#8E0A24}
+.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);margin-top:8px}
+.about div{background:#fff;padding:22px}.about p{font-size:16px}
+footer{background:var(--dark);color:#fff;margin-top:40px}footer .wrap{padding:26px 22px;font-size:14px;line-height:1.6}footer a{color:#fff}
+body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed main{padding:16px}
+@media (max-width:900px){.grid,.about{grid-template-columns:minmax(0,1fr)}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:32px}.chk{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="util"><span>University of Denver</span><span class="r">Center for Housing Research and Innovative Solutions</span></div>
+<div class="sechead"><div class="wrap"><div class="mark"><small>Center for</small><b>Housing Research and Innovative Solutions</b></div></div></div>
+<main class="wrap">
+<h1>Where Modular Homes Are Built</h1>
+<div class="rule"></div>
+<p class="lead">Factory-built housing is part of the answer to the housing shortage. This map shows U.S. factories that build homes in volumetric modules to state building code, from single-family homes to apartment buildings. It is part of the Center's <b>Geography of Industrialized Housing</b> research and the sampling frame for a national survey of modular housing manufacturers. <span id="upd"></span></p>
+<div class="stats" id="stats"></div>
+<div class="controls">
+<div><label for="st">State</label><select id="st"><option value="">All states</option></select></div>
+<div><label for="fb">Build method</label><select id="fb"><option value="">All build methods</option></select></div>
+<div><label for="fc">Building code</label><select id="fc"><option value="">All codes</option></select></div>
+<div><label for="fe">Verification</label><select id="fe"><option value="">Any</option><option value="Confirmed by company">Confirmed by the company</option><option value="Website">Website check</option><option value="Registry">State registry or original list</option></select></div>
+</div>
+<div class="layers">
+<label class="toggle"><input type="checkbox" id="lsf" checked><span class="sw" style="background:var(--sf)"></span>Single-family <span class="ct" id="csf"></span></label>
+<label class="toggle"><input type="checkbox" id="lmf" checked><span class="sw" style="background:var(--mf)"></span>Multifamily <span class="ct" id="cmf"></span></label>
+<label class="toggle"><input type="checkbox" id="lboth" checked><span class="sw" style="background:var(--both)"></span>Both <span class="ct" id="cboth"></span></label>
+<span class="allnone"><button type="button" id="lall">Show all</button><button type="button" id="lov">Both only</button></span>
+<label class="chk"><input type="checkbox" id="shade" checked>Shade states</label>
+</div>
+<div class="grid">
+<div>
+<div class="mapbox">
+<svg id="map" viewBox="0 0 975 610" role="img" aria-label="Map of U.S. modular home factories"><path class="land" id="land"></path><g id="states"></g><path class="borders" id="borders"></path><g id="dots"></g></svg>
+<div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset map" title="Reset">⟲</button></div>
+<div class="scale" id="scale"></div>
+</div>
+<p class="note">Each dot is a factory at its ZIP code; numbered dots hold several factories. Click a dot for details, or click a state to filter. Scroll or use + / − to zoom and drag to pan.</p>
+</div>
+<aside>
+<div class="panel" id="card" aria-live="polite"></div>
+<div class="panel"><h3 id="sumh">Factories by state</h3><div style="max-height:360px;overflow:auto"><table class="sum" id="sum"></table></div><p class="note" id="none"></p></div>
+<div class="panel"><h3>Download</h3><div class="btns"><button type="button" id="xpng">Map (PNG)</button><button type="button" class="ghost" id="xsvg">SVG</button><button type="button" class="ghost" id="xcsv">Data (CSV)</button></div></div>
+</aside>
+</div>
+<div class="panel" style="display:none"><h3 id="lsth">Factories shown</h3><div id="lst"></div></div>
+<h2>About the Data</h2>
+<div class="about">
+<div><h3>What is included</h3><p>U.S. factories that ship complete volumetric modules for homes built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Duplexes count as single-family.</p><p>Not included: HUD-code-only plants, RV and park models, tiny homes on wheels, kits, panelized-only and commercial-only plants, and factories outside the U.S.</p></div>
+<div><h3>Where it comes from</h3><p>State modular program lists, industry directories, company websites and news, and direct replies from the companies. Each factory is marked with how it was verified and when.</p></div>
+<div><h3>How to use it</h3><p>Filter by state, build method, building code or verification level, then download the map or the list. Dots sit at the factory's ZIP code, not its exact address.</p><p><a class="btn" href="about.html" style="color:#fff">Full methodology</a></p></div>
+</div>
+</main>
+<footer><div class="wrap"><b>Geography of Industrialized Housing</b> · Center for Housing Research and Innovative Solutions (CHRIS), University of Denver<br>
+Map and database created and maintained by Brandon Miller, Graduate Research Associate · <a href="mailto:Brandon.miller65@du.edu">Brandon.miller65@du.edu</a> · <a href="index.html">Searchable database</a></div></footer>
+<script>
+const D=__DATA__;
+const R=D.rows,$=s=>document.querySelector(s),NS="http://www.w3.org/2000/svg",W=975,H=610,svg=$("#map");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SEG=r=>({"Single-family":["sf"],"SF (modular + HUD)":["sf"],"Multifamily":["mf"],"SF + MF":["sf","mf"]}[r.seg]||[]);
+const on={sf:true,mf:true,both:true};let stateF="",fB="",fC="",fE="",shadeOn=true,vb={x:0,y:0,w:W,h:H},sel=null,groups=new Map();
+$("#upd").textContent="Updated "+(D.meta.updated||"")+".";
+if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("embed");
+$("#land").setAttribute("d",D.map.land);
+[...new Set(R.map(r=>r.build).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fb").append(o)});
+[...new Set(R.map(r=>r.code).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fc").append(o)});
+const evOK=r=>!fE||(fE==="Website"?/^Website/.test(r.evidence||""):fE==="Registry"?/registry|Original/i.test(r.evidence||""):r.evidence===fE);
+const ST=D.map.states||{};
+const stG=$("#states");Object.entries(ST).forEach(([k,v])=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",v.d);p.setAttribute("class","st");p.dataset.s=k;
+  const t=document.createElementNS(NS,"title");p.append(t);stG.append(p)});$("#borders").setAttribute("d",D.map.borders);
+[...new Set(R.map(r=>r.state))].sort().forEach(s=>{const o=document.createElement("option");o.value=s;o.textContent=s+" ("+R.filter(r=>r.state===s).length+")";$("#st").append(o)});
+const colorOf=segs=>segs.includes("sf")&&segs.includes("mf")?"both":segs.includes("mf")?"mf":"sf";
+const LBL={sf:"Single-family",mf:"Multifamily",both:"Both SF and MF"};
+const CATL={sf:"Single-family only",mf:"Multifamily only",both:"Builds both SF and MF"};
+const cat=r=>colorOf(SEG(r));
+// layer membership: SF and MF lists include factories that build both; "both" is the overlap
+const inLayer=(r,x)=>x==="both"?cat(r)==="both":SEG(r).includes(x);
+const visible=r=>["sf","mf","both"].some(x=>on[x]&&inLayer(r,x));
+const dotColor=r=>{const c=cat(r);if(c!=="both")return c;return on.both||(on.sf&&on.mf)?"both":on.sf?"sf":"mf"};
+function setVB(){svg.setAttribute("viewBox",[vb.x,vb.y,vb.w,vb.h].join(" "));const k=Math.sqrt(W/vb.w);
+  svg.querySelectorAll(".dot").forEach(c=>{const n=+c.dataset.n;c.setAttribute("r",(n>1?7+Math.min(n,6):5.5)/k);c.setAttribute("stroke-width",1.2/k)});
+  svg.querySelectorAll("text.n").forEach(t=>t.setAttribute("font-size",10/k));$("#borders").setAttribute("stroke-width",.8*vb.w/W)}
+function zoomAt(f,cx,cy){const w=Math.min(W,Math.max(W/24,vb.w/f)),h=w*H/W;cx=cx??vb.x+vb.w/2;cy=cy??vb.y+vb.h/2;
+  vb=w>=W?{x:0,y:0,w:W,h:H}:{x:cx-(cx-vb.x)*(w/vb.w),y:cy-(cy-vb.y)*(h/vb.h),w,h};setVB()}
+const toMap=e=>{const r=svg.getBoundingClientRect();return[vb.x+(e.clientX-r.left)/r.width*vb.w,vb.y+(e.clientY-r.top)/r.height*vb.h]};
+svg.addEventListener("wheel",e=>{e.preventDefault();const[x,y]=toMap(e);zoomAt(e.deltaY<0?1.25:.8,x,y)},{passive:false});
+let drag=null;
+svg.addEventListener("pointerdown",e=>{if(e.target.classList.contains("dot"))return;drag={x:e.clientX,y:e.clientY,vb:{...vb},s:e.target.dataset?e.target.dataset.s:null};svg.setPointerCapture(e.pointerId)});
+svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect();vb={...vb,x:drag.vb.x-(e.clientX-drag.x)/r.width*vb.w,y:drag.vb.y-(e.clientY-drag.y)/r.height*vb.h};setVB()});
+svg.addEventListener("pointerup",e=>{if(drag&&drag.s&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<5){stateF=stateF===drag.s?"":drag.s;$("#st").value=stateF;sel=null;drag=null;render();return}drag=null});svg.addEventListener("pointercancel",()=>drag=null);
+svg.addEventListener("dblclick",e=>{const[x,y]=toMap(e);zoomAt(2,x,y)});
+$("#zin").onclick=()=>zoomAt(1.6);$("#zout").onclick=()=>zoomAt(1/1.6);$("#zreset").onclick=()=>{vb={x:0,y:0,w:W,h:H};setVB()};
+function card(){
+  const g=sel&&groups.get(sel);
+  if(!g){$("#card").innerHTML=`<h2>Factory details</h2><p class="note" style="margin:0">Click a dot to see the factory.</p>`;return}
+  $("#card").innerHTML=`<h2>${g.length>1?g.length+" factories at this ZIP":"Factory details"}</h2>`+g.map(r=>{const c=colorOf(SEG(r));
+    const web=r.web?`<span><a href="${esc(/^https?:/.test(r.web)?r.web:"https://"+r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\//,""))}</a></span>`:"";
+    return `<div class="it"><b>${esc(r.name)}</b>${r.aka?`<span>${esc(r.aka)}</span>`:""}<span>${esc([r.street,[r.city,r.state,r.zip].filter(Boolean).join(", ")].filter(Boolean).join(" · "))}</span>
+    <span><span class="chip" style="background:var(--${c})">${CATL[c]}</span></span><span>${esc([r.build,r.code].filter(Boolean).join(" · "))}</span>${r.evidence?`<span>Verified: ${esc(r.evidence)}${r.verified?" · "+esc(r.verified):""}</span>`:""}${web}</div>`}).join("");
+}
+let shown=[];
+function render(){
+  const all=R.filter(r=>(!fB||r.build===fB)&&(!fC||r.code===fC)&&evOK(r));
+  const base=all.filter(r=>!stateF||r.state===stateF);
+  shadeStates(all.filter(r=>visible(r)));
+  const n={sf:0,mf:0,both:0};base.forEach(r=>["sf","mf","both"].forEach(x=>{if(inLayer(r,x))n[x]++}));
+  $("#csf").textContent=n.sf;$("#cmf").textContent=n.mf;$("#cboth").textContent=n.both;
+  ["sf","mf","both"].forEach(k=>$("#l"+k).checked=on[k]);
+  shown=base.filter(r=>visible(r)&&r.xy);
+  // one dot per factory type per ZIP; different types at the same ZIP are nudged apart
+  groups=new Map();shown.forEach(r=>{const k=r.xy.join(",")+"|"+dotColor(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)});
+  const perXY={};[...groups.keys()].forEach(k=>{const xy=k.split("|")[0];(perXY[xy]=perXY[xy]||[]).push(k)});
+  for(const ks of Object.values(perXY))ks.forEach((k,i)=>{const g=groups.get(k);g.off=(i-(ks.length-1)/2)*6});
+  if(sel&&!groups.has(sel))sel=null;
+  const dots=$("#dots");dots.innerHTML="";
+  [...groups.entries()].sort((a,b)=>b[1].length-a[1].length).forEach(([k,g])=>{
+    const[x0,y]=k.split("|")[0].split(",").map(Number),x=x0+g.off,c=k.split("|")[1];
+    const el=document.createElementNS(NS,"circle");el.setAttribute("class","dot"+(k===sel?" sel":""));el.setAttribute("cx",x);el.setAttribute("cy",y);el.dataset.c=c;el.dataset.n=g.length;
+    const t=document.createElementNS(NS,"title");t.textContent=g.map(r=>r.name+" — "+[r.city,r.state].filter(Boolean).join(", ")+" ("+CATL[cat(r)]+")").join("\n");el.append(t);
+    el.onclick=()=>{sel=k;dots.querySelectorAll(".dot.sel").forEach(d=>d.classList.remove("sel"));el.classList.add("sel");card()};
+    dots.append(el);
+    if(g.length>1){const tx=document.createElementNS(NS,"text");tx.setAttribute("class","n");tx.setAttribute("x",x);tx.setAttribute("y",y);tx.textContent=g.length;dots.append(tx)}
+  });
+  $("#lsth").textContent="Factories shown ("+shown.length+" factories)";
+  $("#lst").innerHTML=["sf","mf","both"].filter(x=>on[x]).map(x=>{const rs=shown.filter(r=>inLayer(r,x)).sort((a,b)=>(a.state+a.name).localeCompare(b.state+b.name));
+    return rs.length?`<div style="margin:6px 0 2px;font-weight:700"><span class="sw" style="background:var(--${x});width:10px;height:10px;margin-right:6px"></span>${LBL[x]} (${rs.length})</div>`+rs.map(r=>`<div style="padding:2px 0 2px 16px;color:var(--muted)"><span style="color:var(--ink)">${esc(r.name)}</span> · ${esc([r.city,r.state].filter(Boolean).join(", "))}${x!=="both"&&cat(r)==="both"?` <span style="color:var(--both);font-size:11px">(also ${x==="sf"?"MF":"SF"})</span>`:""}</div>`).join(""):""}).join("")||'<p class="note">No layers on.</p>';
+  setVB();card();
+}
+// ---- export: rebuilds the current view as a standalone SVG (light colors, title, legend) ----
+const XC={sf:"#BA0C2F",mf:"#375060",both:"#A07A1C"};
+const stamp=()=>new Date().toISOString().slice(0,10);
+const fname=ext=>"eligible_factories_map"+(stateF?"_"+stateF:"")+"_"+stamp()+"."+ext;
+function save(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+function exportSVG(){
+  const k=W/vb.w,layers=["sf","mf","both"].filter(x=>on[x]);
+  // factory list, grouped by layer, flowed into 3 columns below the legend
+  const lines=[];layers.forEach(x=>{const rs=shown.filter(r=>inLayer(r,x)).sort((a,b)=>(a.state+a.name).localeCompare(b.state+b.name));if(!rs.length)return;
+    lines.push({h:LBL[x]+" ("+rs.length+")",c:x});rs.forEach(r=>{const t=r.name+" — "+[r.city,r.state].filter(Boolean).join(", ")+(x!=="both"&&cat(r)==="both"?" (also "+(x==="sf"?"MF":"SF")+")":"");lines.push({t:t.length>56?t.slice(0,55)+"…":t,c:x})})});
+  const ROW=14,COLS=3,per=Math.ceil(lines.length/COLS),listH=lines.length?per*ROW+40:0,LH=96+listH;
+  let list="";lines.forEach((l,i)=>{const col=Math.floor(i/per),row=i%per,x=16+col*(W-32)/COLS,y=H+118+row*ROW;
+    list+=l.h?`<circle cx="${x+5}" cy="${y-4}" r="4.5" fill="${XC[l.c]}"/><text x="${x+15}" y="${y}" font-size="11" font-weight="700" fill="#1d1d1f">${esc(l.h)}</text>`
+      :`<text x="${x+15}" y="${y}" font-size="10" fill="#333">${esc(l.t)}</text>`});
+  if(lines.length)list=`<line x1="16" x2="${W-16}" y1="${H+92}" y2="${H+92}" stroke="#e3e1dc"/><text x="16" y="${H+108-2}" font-size="11" font-weight="700" fill="#5f6368" letter-spacing=".5">FACTORIES SHOWN</text>`+list;
+  const cnt={sf:0,mf:0,both:0};shown.forEach(r=>["sf","mf","both"].forEach(x=>{if(inLayer(r,x))cnt[x]++}));
+  let dots="";
+  for(const[key,g]of groups){const[x0,y]=key.split("|")[0].split(",").map(Number),c=key.split("|")[1],r=g.length>1?7+Math.min(g.length,6):5.5;
+    dots+=`<circle cx="${((x0+g.off-vb.x)*k).toFixed(1)}" cy="${((y-vb.y)*k).toFixed(1)}" r="${r}" fill="${XC[c]}" fill-opacity=".88" stroke="#fff" stroke-width="1.2"/>`;
+    if(g.length>1)dots+=`<text x="${((x0+g.off-vb.x)*k).toFixed(1)}" y="${((y-vb.y)*k).toFixed(1)}" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">${g.length}</text>`}
+  const leg=layers.map((x,i)=>`<circle cx="${24+i*230}" cy="${H+66}" r="6" fill="${XC[x]}"/><text x="${36+i*230}" y="${H+70}" font-size="13" fill="#1d1d1f">${LBL[x]} (${cnt[x]})</text>`).join("");
+  const title="Where modular homes are built: U.S. factories"+(stateF?" — "+stateF:"");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H+LH}" viewBox="0 0 ${W} ${H+LH}" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/><defs><clipPath id="c"><rect width="${W}" height="${H}"/></clipPath></defs>
+<g clip-path="url(#c)"><g transform="scale(${k}) translate(${-vb.x} ${-vb.y})"><path d="${D.map.land}" fill="#f1ede4"/><path d="${D.map.borders}" fill="none" stroke="#d6d1c4" stroke-width="${(.8/k).toFixed(3)}"/></g>${dots}</g>
+<rect y="${H}" width="${W}" height="${LH}" fill="#faf9f6"/><rect y="${H}" width="${W}" height="3" fill="#BA0C2F"/>
+<text x="16" y="${H+30}" font-size="16" font-weight="700" fill="#BA0C2F">${esc(title)}</text>
+<text x="${W-16}" y="${H+30}" font-size="11" fill="#5f6368" text-anchor="end">Created by Brandon Miller · CHRIS, University of Denver · ${esc(D.meta.updated||stamp())}</text>
+${leg}${list}<text x="${W-16}" y="${H+70}" font-size="11" fill="#5f6368" text-anchor="end">${shown.length} factories · dots at ZIP code</text></svg>`;
+}
+$("#xsvg").onclick=()=>save(new Blob([exportSVG()],{type:"image/svg+xml"}),fname("svg"));
+$("#xpng").onclick=()=>{const svgText=exportSVG(),img=new Image(),url=URL.createObjectURL(new Blob([svgText],{type:"image/svg+xml"}));
+  img.onload=()=>{const s=2,c=document.createElement("canvas");c.width=img.width*s;c.height=img.height*s;const x=c.getContext("2d");x.scale(s,s);x.drawImage(img,0,0);URL.revokeObjectURL(url);c.toBlob(b=>save(b,fname("png")),"image/png")};
+  img.onerror=()=>{URL.revokeObjectURL(url);alert("PNG export isn't supported in this browser; try SVG.")};img.src=url};
+$("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family",r=>inLayer(r,"sf")?"Yes":"No"],["Multifamily",r=>inLayer(r,"mf")?"Yes":"No"],["Company",r=>r.name],["Plant / AKA",r=>r.aka],["Street",r=>r.street],["City",r=>r.city],["State",r=>r.state],["Zip",r=>r.zip],["Website",r=>r.web],["Build method",r=>r.build],["Housing type",r=>r.seg],["Code basis",r=>r.code],["Record ID",r=>r.id],["Evidence",r=>r.evidence],["Last verified",r=>r.verified]];
+  const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const csv="﻿"+[cols.map(c=>c[0]).join(",")].concat(shown.slice().sort((a,b)=>(a.state+a.name).localeCompare(b.state+b.name)).map(r=>cols.map(c=>q(c[1](r))).join(","))).join("\r\n");
+  save(new Blob([csv],{type:"text/csv"}),fname("csv"))};
+["sf","mf","both"].forEach(k=>$("#l"+k).onchange=e=>{on[k]=e.target.checked;render()});
+$("#lall").onclick=()=>{on.sf=on.mf=on.both=true;render()};$("#lov").onclick=()=>{on.sf=on.mf=false;on.both=true;render()};
+$("#st").onchange=e=>{stateF=e.target.value;sel=null;render()};
+$("#fb").onchange=e=>{fB=e.target.value;sel=null;render()};$("#fc").onchange=e=>{fC=e.target.value;sel=null;render()};$("#fe").onchange=e=>{fE=e.target.value;sel=null;render()};
+$("#shade").onchange=e=>{shadeOn=e.target.checked;render()};
+function shadeStates(rows){
+  const cnt={};rows.forEach(r=>{if(r.state)cnt[r.state]=(cnt[r.state]||0)+1});
+  const max=Math.max(1,...Object.values(cnt)),steps=[0.12,0.28,0.45,0.65,0.85];
+  const lvl=n=>n?steps[Math.min(4,Math.floor(Math.sqrt(n/max)*5-1e-9))]:0;
+  $("#states").querySelectorAll(".st").forEach(p=>{const k=p.dataset.s,n=cnt[k]||0;
+    p.style.fill=shadeOn&&n?"var(--shade)":"transparent";p.style.fillOpacity=shadeOn?lvl(n):0;p.classList.toggle("sel",k===stateF);
+    p.querySelector("title").textContent=(ST[k]?.n||k)+": "+n+" factor"+(n===1?"y":"ies")});
+  $("#scale").innerHTML=shadeOn?"Fewer"+steps.map(o=>`<i style="background:var(--shade);opacity:${o}"></i>`).join("")+"More (max "+max+")":"";
+  const list=Object.keys(ST).map(k=>[k,cnt[k]||0]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  $("#sumh").textContent="Factories by state ("+list.filter(x=>x[1]).length+" states)";
+  $("#sum").innerHTML=list.filter(x=>x[1]).map(([k,n])=>`<tr data-s="${k}"${k===stateF?' style="font-weight:700"':""}><td>${esc(ST[k]?.n||k)}</td><td style="width:45%"><div class="bar" style="width:${Math.round(n/max*100)}%"></div></td><td>${n}</td></tr>`).join("");
+  $("#sum").querySelectorAll("tr").forEach(tr=>tr.onclick=()=>{stateF=stateF===tr.dataset.s?"":tr.dataset.s;$("#st").value=stateF;sel=null;render()});
+  const zero=list.filter(x=>!x[1]).map(x=>x[0]);
+  $("#none").textContent=zero.length?"No factories shown in: "+zero.join(", "):"";
+}
+(function(){const st=new Set(R.map(r=>r.state).filter(Boolean)),conf=R.filter(r=>r.evidence==="Confirmed by company").length,
+  mf=R.filter(r=>SEG(r).includes("mf")).length;
+  $("#stats").innerHTML=[[R.length,"factories building modular homes"],[st.size,"states with a factory"],[mf,"build apartments and other multifamily"],[conf,"confirmed directly by the company"]]
+   .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("")})();
+render();
+</script>
+</body>
+</html>
