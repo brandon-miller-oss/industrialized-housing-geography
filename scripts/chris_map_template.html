@@ -109,7 +109,7 @@ body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed m
 <h2>About the Data</h2>
 <div class="about">
 <div><h3>What is included</h3><p>U.S. factories that ship complete volumetric modules for homes built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Duplexes count as single-family.</p><p>Not included: HUD-code-only plants, RV and park models, tiny homes on wheels, kits, panelized-only and commercial-only plants, and factories outside the U.S.</p></div>
-<div><h3>Where it comes from</h3><p>State modular program lists, industry directories, company websites and news, and direct replies from the companies. Each factory is marked with how it was verified and when.</p></div>
+<div><h3>Where it comes from</h3><p>State modular program lists, industry directories, company websites and news, and direct replies from the companies.</p></div>
 <div><h3>How to use it</h3><p>Filter by state, build method, building code or verification level, then download the map or the list. Dots sit at the factory's ZIP code, not its exact address.</p><p><a class="btn" href="about.html" style="color:#fff">Full methodology</a></p></div>
 </div>
 </main>
@@ -126,7 +126,7 @@ if(new URLSearchParams(location.search).get("embed")==="1")document.body.classLi
 $("#land").setAttribute("d",D.map.land);
 [...new Set(R.map(r=>r.build).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fb").append(o)});
 [...new Set(R.map(r=>r.code).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fc").append(o)});
-const evOK=r=>!fE||(fE==="Website"?/^Website/.test(r.evidence||""):fE==="Registry"?/registry|Original/i.test(r.evidence||""):r.evidence===fE);
+const evOK=r=>true;
 const ST=D.map.states||{};
 const stG=$("#states");Object.entries(ST).forEach(([k,v])=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",v.d);p.setAttribute("class","st");p.dataset.s=k;
   const t=document.createElementNS(NS,"title");p.append(t);stG.append(p)});$("#borders").setAttribute("d",D.map.borders);
@@ -158,7 +158,7 @@ function card(){
   $("#card").innerHTML=`<h2>${g.length>1?g.length+" factories at this ZIP":"Factory details"}</h2>`+g.map(r=>{const c=colorOf(SEG(r));
     const web=r.web?`<span><a href="${esc(/^https?:/.test(r.web)?r.web:"https://"+r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\//,""))}</a></span>`:"";
     return `<div class="it"><b>${esc(r.name)}</b>${r.aka?`<span>${esc(r.aka)}</span>`:""}<span>${esc([r.street,[r.city,r.state,r.zip].filter(Boolean).join(", ")].filter(Boolean).join(" · "))}</span>
-    <span><span class="chip" style="background:var(--${c})">${CATL[c]}</span></span><span>${esc([r.build,r.code].filter(Boolean).join(" · "))}</span>${r.evidence?`<span>Verified: ${esc(r.evidence)}${r.verified?" · "+esc(r.verified):""}</span>`:""}${web}</div>`}).join("");
+    <span><span class="chip" style="background:var(--${c})">${CATL[c]}</span></span><span>${esc([r.build,r.code].filter(Boolean).join(" · "))}</span>${web}</div>`}).join("");
 }
 let shown=[];
 function render(){
@@ -222,7 +222,7 @@ $("#xsvg").onclick=()=>save(new Blob([exportSVG()],{type:"image/svg+xml"}),fname
 $("#xpng").onclick=()=>{const svgText=exportSVG(),img=new Image(),url=URL.createObjectURL(new Blob([svgText],{type:"image/svg+xml"}));
   img.onload=()=>{const s=2,c=document.createElement("canvas");c.width=img.width*s;c.height=img.height*s;const x=c.getContext("2d");x.scale(s,s);x.drawImage(img,0,0);URL.revokeObjectURL(url);c.toBlob(b=>save(b,fname("png")),"image/png")};
   img.onerror=()=>{URL.revokeObjectURL(url);alert("PNG export isn't supported in this browser; try SVG.")};img.src=url};
-$("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family",r=>inLayer(r,"sf")?"Yes":"No"],["Multifamily",r=>inLayer(r,"mf")?"Yes":"No"],["Company",r=>r.name],["Plant / AKA",r=>r.aka],["Street",r=>r.street],["City",r=>r.city],["State",r=>r.state],["Zip",r=>r.zip],["Website",r=>r.web],["Build method",r=>r.build],["Housing type",r=>r.seg],["Code basis",r=>r.code],["Record ID",r=>r.id],["Evidence",r=>r.evidence],["Last verified",r=>r.verified]];
+$("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family",r=>inLayer(r,"sf")?"Yes":"No"],["Multifamily",r=>inLayer(r,"mf")?"Yes":"No"],["Company",r=>r.name],["Plant / AKA",r=>r.aka],["Street",r=>r.street],["City",r=>r.city],["State",r=>r.state],["Zip",r=>r.zip],["Website",r=>r.web],["Build method",r=>r.build],["Housing type",r=>r.seg],["Code basis",r=>r.code],["Record ID",r=>r.id]];
   const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
   const csv="﻿"+[cols.map(c=>c[0]).join(",")].concat(shown.slice().sort((a,b)=>(a.state+a.name).localeCompare(b.state+b.name)).map(r=>cols.map(c=>q(c[1](r))).join(","))).join("\r\n");
   save(new Blob([csv],{type:"text/csv"}),fname("csv"))};
@@ -246,7 +246,7 @@ function shadeStates(rows){
   const zero=list.filter(x=>!x[1]).map(x=>x[0]);
   $("#none").textContent=zero.length?"No factories shown in: "+zero.join(", "):"";
 }
-(function(){const st=new Set(R.map(r=>r.state).filter(Boolean)),conf=R.filter(r=>r.evidence==="Confirmed by company").length,
+(function(){const st=new Set(R.map(r=>r.state).filter(Boolean)),
   mf=R.filter(r=>SEG(r).includes("mf")).length;
   $("#stats").innerHTML=[[R.length,"factories building modular homes"],[st.size,"states with a factory"],[mf,"build apartments and other multifamily"]]
    .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("")})();

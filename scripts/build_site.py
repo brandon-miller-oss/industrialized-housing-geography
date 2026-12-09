@@ -28,7 +28,7 @@ STATES = ROOT / "data" / "reference" / "us_states_albers.json"
 ABOUT_TEMPLATE = Path(__file__).resolve().parent / "about_template.html"
 CHRIS_TEMPLATE = Path(__file__).resolve().parent / "chris_map_template.html"
 PUBLIC_COLS = ["id", "kind", "name", "aka", "street", "city", "state", "zip", "web", "build", "seg", "code",
-               "active", "eligible", "evidence", "verified", "source"]
+               "active", "eligible", "source"]
 
 _CITY = None
 
@@ -94,8 +94,6 @@ def rows(fname, kind):
             # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
             "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
             "source": r.get("Source", ""),
-            "evidence": r.get("Evidence", ""),
-            "verified": str(r.get("Last_Verified", ""))[:10],
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
     return out
@@ -146,7 +144,7 @@ def main():
                  "candidates": sum(1 for d in data if d["kind"] == "Candidate"),
                  "builders": sum(1 for d in data if d["kind"] == "Builder"),
                  "states": len({d["state"] for d in eligible if d["state"]}),
-                 "confirmed": sum(1 for d in eligible if d.get("evidence") == "Confirmed by company"),
+                 "confirmed": 0,
                  "updated": meta["updated"], "edits": meta["edits"]}
         html = ABOUT_TEMPLATE.read_text()
         for k, v in stats.items():

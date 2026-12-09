@@ -108,7 +108,7 @@ if(new URLSearchParams(location.search).get("embed")==="1")document.body.classLi
 $("#land").setAttribute("d",D.map.land);
 [...new Set(R.map(r=>r.build).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fb").append(o)});
 [...new Set(R.map(r=>r.code).filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;$("#fc").append(o)});
-const evOK=r=>!fE||(fE==="Website"?/^Website/.test(r.evidence||""):fE==="Registry"?/registry|Original/i.test(r.evidence||""):r.evidence===fE);
+const evOK=r=>true;
 const ST=D.map.states||{};
 const stG=$("#states");Object.entries(ST).forEach(([k,v])=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",v.d);p.setAttribute("class","st");p.dataset.s=k;
   const t=document.createElementNS(NS,"title");p.append(t);stG.append(p)});$("#borders").setAttribute("d",D.map.borders);
@@ -140,7 +140,7 @@ function card(){
   $("#card").innerHTML=`<h2>${g.length>1?g.length+" factories at this ZIP":"Factory details"}</h2>`+g.map(r=>{const c=colorOf(SEG(r));
     const web=r.web?`<span><a href="${esc(/^https?:/.test(r.web)?r.web:"https://"+r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\//,""))}</a></span>`:"";
     return `<div class="it"><b>${esc(r.name)}</b>${r.aka?`<span>${esc(r.aka)}</span>`:""}<span>${esc([r.street,[r.city,r.state,r.zip].filter(Boolean).join(", ")].filter(Boolean).join(" · "))}</span>
-    <span><span class="chip" style="background:var(--${c})">${CATL[c]}</span></span><span>${esc([r.build,r.code].filter(Boolean).join(" · "))}</span>${r.evidence?`<span>Verified: ${esc(r.evidence)}${r.verified?" · "+esc(r.verified):""}</span>`:""}${web}</div>`}).join("");
+    <span><span class="chip" style="background:var(--${c})">${CATL[c]}</span></span><span>${esc([r.build,r.code].filter(Boolean).join(" · "))}</span>${web}</div>`}).join("");
 }
 let shown=[];
 function render(){
@@ -204,7 +204,7 @@ $("#xsvg").onclick=()=>save(new Blob([exportSVG()],{type:"image/svg+xml"}),fname
 $("#xpng").onclick=()=>{const svgText=exportSVG(),img=new Image(),url=URL.createObjectURL(new Blob([svgText],{type:"image/svg+xml"}));
   img.onload=()=>{const s=2,c=document.createElement("canvas");c.width=img.width*s;c.height=img.height*s;const x=c.getContext("2d");x.scale(s,s);x.drawImage(img,0,0);URL.revokeObjectURL(url);c.toBlob(b=>save(b,fname("png")),"image/png")};
   img.onerror=()=>{URL.revokeObjectURL(url);alert("PNG export isn't supported in this browser; try SVG.")};img.src=url};
-$("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family",r=>inLayer(r,"sf")?"Yes":"No"],["Multifamily",r=>inLayer(r,"mf")?"Yes":"No"],["Company",r=>r.name],["Plant / AKA",r=>r.aka],["Street",r=>r.street],["City",r=>r.city],["State",r=>r.state],["Zip",r=>r.zip],["Website",r=>r.web],["Build method",r=>r.build],["Housing type",r=>r.seg],["Code basis",r=>r.code],["Record ID",r=>r.id],["Evidence",r=>r.evidence],["Last verified",r=>r.verified]];
+$("#xcsv").onclick=()=>{const cols=[["Category",r=>CATL[cat(r)]],["Single-family",r=>inLayer(r,"sf")?"Yes":"No"],["Multifamily",r=>inLayer(r,"mf")?"Yes":"No"],["Company",r=>r.name],["Plant / AKA",r=>r.aka],["Street",r=>r.street],["City",r=>r.city],["State",r=>r.state],["Zip",r=>r.zip],["Website",r=>r.web],["Build method",r=>r.build],["Housing type",r=>r.seg],["Code basis",r=>r.code],["Record ID",r=>r.id]];
   const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
   const csv="﻿"+[cols.map(c=>c[0]).join(",")].concat(shown.slice().sort((a,b)=>(a.state+a.name).localeCompare(b.state+b.name)).map(r=>cols.map(c=>q(c[1](r))).join(","))).join("\r\n");
   save(new Blob([csv],{type:"text/csv"}),fname("csv"))};

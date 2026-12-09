@@ -120,7 +120,7 @@ function render(){
     const web=r.web?`<a href="${esc(r.web)}" target="_blank" rel="noopener">${esc(r.web)}</a>`:"";
     return main+`<tr class="detail"><td colspan="8"><dl>
       <dt>Address</dt><dd>${esc([r.street,r.city,[r.state,r.zip].filter(Boolean).join(" ")].filter(Boolean).join(", "))||"—"}</dd>
-      <dt>Website</dt><dd>${web||"—"}</dd><dt>Data review</dt><dd>${esc(r.review)||"—"}</dd><dt>Evidence</dt><dd>${esc(r.evidence)||"—"}${r.verified?" · last verified "+esc(r.verified):""}</dd>
+      <dt>Website</dt><dd>${web||"—"}</dd><dt>Data review</dt><dd>${esc(r.review)||"—"}</dd>
       <dt>Sources</dt><dd>${esc(r.source)||"—"}</dd><dt>Record ID</dt><dd>${esc(r.id)}</dd></dl></td></tr>`;
   }).join("");
   $("#tb").querySelectorAll("tr[data-id]").forEach(tr=>tr.onclick=()=>{st.open=st.open===tr.dataset.id?null:tr.dataset.id;render()});
@@ -129,7 +129,7 @@ function render(){
 document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;st.dir=st.sort===k?-st.dir:1;st.sort=k;render()});
 $("#reset").onclick=()=>{Object.assign(st,{q:"",k:"",b:"",s:"",a:"",e:"",state:""});["#q","#fk","#fb","#fs","#fa","#fe"].forEach(s=>$(s).value="");render()};
 $("#dl").onclick=()=>{
-  const cols=["id","kind","name","aka","street","city","state","zip","web","build","seg","code","active","review","eligible","evidence","verified","source"];
+  const cols=["id","kind","name","aka","street","city","state","zip","web","build","seg","code","active","review","eligible","source"];
   const csv=[cols.join(",")].concat(filtered().map(r=>cols.map(c=>`"${String(r[c]??"").replace(/"/g,'""')}"`).join(","))).join("\n");
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="modular_factory_database.csv";a.click();
 };
