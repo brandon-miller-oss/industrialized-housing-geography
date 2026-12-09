@@ -248,7 +248,7 @@ function shadeStates(rows){
 }
 (function(){const st=new Set(R.map(r=>r.state).filter(Boolean)),conf=R.filter(r=>r.evidence==="Confirmed by company").length,
   mf=R.filter(r=>SEG(r).includes("mf")).length;
-  $("#stats").innerHTML=[[R.length,"factories building modular homes"],[st.size,"states with a factory"],[mf,"build apartments and other multifamily"],[conf,"confirmed directly by the company"]]
+  $("#stats").innerHTML=[[R.length,"factories building modular homes"],[st.size,"states with a factory"],[mf,"build apartments and other multifamily"]]
    .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("")})();
 render();
 </script>
