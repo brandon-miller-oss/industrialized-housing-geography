@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the Factory Database</title>
+<style>
+:root{--crimson:#BA0C2F;--gold:#A89968;--ink:#1d1d1f;--muted:#5f6368;--line:#e3e1dc;--bg:#faf9f6;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#ececec;--muted:#a3a3a3;--line:#34322e;--bg:#151413;--card:#1e1d1b}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6}
+header{background:var(--crimson);color:#fff;padding:20px 16px}header .wrap,main{max-width:860px;margin:0 auto}
+h1{margin:0;font-size:24px}header p{margin:6px 0 0;opacity:.9}header a{color:#fff;font-weight:600}
+main{padding:20px 16px 40px}h2{font-size:17px;margin:28px 0 8px;color:var(--crimson)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:10px 12px}
+.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.stat span{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+code,pre{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-size:13px}pre{padding:10px;overflow:auto;white-space:pre-wrap}
+a{color:var(--crimson)}footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px;margin-top:30px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>About the Residential Modular Factory Database</h1>
+<p>Geography of Industrialized Housing · Center for Housing Research and Innovative Solutions (CHRIS), University of Denver · Updated 2026-12-08</p>
+<p><a href="map.html">Map</a> · <a href="index.html">Searchable database</a> · <a href="data/factory_database_public.csv" download>Download all (CSV)</a> · <a href="data/eligible_factories.csv" download>Download eligible factories (CSV)</a></p>
+</div></header>
+<main>
+<div class="stats">
+<div class="stat"><b>186</b><span>survey-eligible factories on the map</span></div>
+<div class="stat"><b>34</b><span>states with an eligible factory</span></div>
+<div class="stat"><b>74</b><span>confirmed directly by the company</span></div>
+<div class="stat"><b>411</b><span>records (factories, candidates, builders)</span></div>
+<div class="stat"><b>3628</b><span>logged edits</span></div>
+</div>
+
+<h2>What this is</h2>
+<p>A national list of U.S. factories that build housing in volumetric modules, compiled as the sampling frame for a CHRIS survey of modular housing manufacturers. The map shows factories that are eligible for the survey; the searchable database also lists candidate factories still being checked, factories that are closed or out of scope, and builders and developers that use modular construction but do not run a factory.</p>
+
+<h2>Who is eligible</h2>
+<table>
+<tr><th>Included</th><td>U.S. factories that ship complete volumetric modules for housing built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Single-family (duplexes count as single-family) and multifamily.</td></tr>
+<tr><th>Excluded</th><td>Plants that build only HUD-code manufactured homes; RV and park-model units; tiny homes on wheels; kits, shells and chassis; panelized-only plants; commercial-only plants; factories outside the U.S.</td></tr>
+</table>
+
+<h2>Where the list comes from</h2>
+<ul>
+<li>State modular and factory-built housing programs: approved-manufacturer lists from Colorado, Montana, Michigan, Georgia, Utah, New Jersey, Pennsylvania, Maine, Wisconsin, plus a check of lists from Texas, Massachusetts, New Hampshire, Illinois, Missouri, Iowa, Maryland and New York City.</li>
+<li>Industry directories (Modular Home Builders Association, Modular Building Institute, Housing Innovation Collaborative) and earlier project lists.</li>
+<li>Company websites, news reports, and direct replies and phone calls from the companies.</li>
+</ul>
+
+<h2>How each record is verified</h2>
+<p>Each factory carries an evidence level and the date it was last verified:</p>
+<table>
+<tr><th>Confirmed by company</th><td>The company answered our questions by email or phone.</td></tr>
+<tr><th>Website (high / medium / low)</th><td>Checked against the company's own website; the level reflects how clearly the site describes the plant and its product.</td></tr>
+<tr><th>State registry</th><td>Listed on a state modular program's approved-manufacturer list, not yet confirmed another way.</td></tr>
+<tr><th>Original list</th><td>Carried over from the project's starting list and not yet re-checked.</td></tr>
+</table>
+<p>Map dots are placed at the factory's ZIP code, not its exact address. Counts change as companies reply.</p>
+
+<h2>Privacy</h2>
+<p>No personal contact information is published. Names, emails and phone numbers of company staff are kept in a private working file used only to send the survey. Survey responses are confidential and will be reported only in aggregate.</p>
+
+<h2>Embed the map</h2>
+<p>The map can be embedded on another site. <code>?embed=1</code> hides the page header and footer:</p>
+<pre>&lt;iframe src="https://brandon-miller-oss.github.io/industrialized-housing-geography/map.html?embed=1"
+        title="Survey-eligible modular factories" width="100%" height="820" style="border:0" loading="lazy"&gt;&lt;/iframe&gt;</pre>
+<p>Adjust the address if the site is hosted elsewhere.</p>
+
+<h2>Cite</h2>
+<p>Miller, B. (2026-12-08). <i>Residential Modular Factory Database</i>. Geography of Industrialized Housing project, Center for Housing Research and Innovative Solutions, University of Denver.</p>
+
+<footer><b>Created and maintained by</b> Brandon Miller, Graduate Research Associate, CHRIS, University of Denver · <a href="mailto:Brandon.miller65@du.edu">Brandon.miller65@du.edu</a></footer>
+</main>
+</body>
+</html>

@@ -24,6 +24,10 @@ DB = PROCESSED / "factory_db"
 TEMPLATE = Path(__file__).resolve().parent / "site_template.html"
 MAP_TEMPLATE = Path(__file__).resolve().parent / "map_template.html"
 MAP = ROOT / "data" / "reference" / "us_map_albers.json"
+STATES = ROOT / "data" / "reference" / "us_states_albers.json"
+ABOUT_TEMPLATE = Path(__file__).resolve().parent / "about_template.html"
+PUBLIC_COLS = ["id", "kind", "name", "aka", "street", "city", "state", "zip", "web", "build", "seg", "code",
+               "active", "eligible", "evidence", "verified", "source"]
 
 _CITY = None
 
@@ -89,6 +93,8 @@ def rows(fname, kind):
             # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
             "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
             "source": r.get("Source", ""),
+            "evidence": r.get("Evidence", ""),
+            "verified": str(r.get("Last_Verified", ""))[:10],
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
     return out
@@ -118,8 +124,28 @@ def main():
     hold = set(pd.read_csv(hold_f, dtype=str)["row_id"]) if hold_f.exists() else set()
     eligible = [d for d in data if d["kind"] == "Factory" and d["eligible"] == "Eligible"
                 and d["active"] != "Closed" and d["id"] not in hold]
+    states = json.loads(STATES.read_text()) if STATES.exists() else {}
     (dest / "map.html").write_text(embed(MAP_TEMPLATE, {"rows": eligible, "meta": meta,
-                                                        "map": {"land": usmap["land"], "borders": usmap["borders"]}}))
+                                                        "map": {"land": usmap["land"], "borders": usmap["borders"],
+                                                                "states": states}}))
+    # public downloads (no contacts): the full public database and the map's eligible list
+    (dest / "data").mkdir(exist_ok=True)
+    pd.DataFrame(table)[PUBLIC_COLS].to_csv(dest / "data" / "factory_database_public.csv", index=False)
+    pd.DataFrame([{k: d.get(k, "") for k in PUBLIC_COLS} for d in eligible]).to_csv(
+        dest / "data" / "eligible_factories.csv", index=False)
+    # about / methodology page
+    if ABOUT_TEMPLATE.exists():
+        stats = {"eligible": len(eligible), "rows": len(data),
+                 "factories": sum(1 for d in data if d["kind"] == "Factory"),
+                 "candidates": sum(1 for d in data if d["kind"] == "Candidate"),
+                 "builders": sum(1 for d in data if d["kind"] == "Builder"),
+                 "states": len({d["state"] for d in eligible if d["state"]}),
+                 "confirmed": sum(1 for d in eligible if d.get("evidence") == "Confirmed by company"),
+                 "updated": meta["updated"], "edits": meta["edits"]}
+        html = ABOUT_TEMPLATE.read_text()
+        for k, v in stats.items():
+            html = html.replace("{{" + k + "}}", str(v))
+        (dest / "about.html").write_text(html)
     print(f"map.html: {len(eligible)} eligible factories ({sum(1 for d in eligible if d['xy'])} placed)")
     print(f"index.html: {len(data)} rows -> {dest}")
 

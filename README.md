@@ -139,3 +139,21 @@ python scripts/build_db.py --states-shp data/raw/cb_2023_us_state_20m.zip
 5. Deliverables: a public map or dashboard, a policy brief, a paper, or all three? Could this be a chapter of the *State of Housing in Colorado* report?
 6. Can the project run a factory-built scenario in the Terner simulator for Denver, and which inputs would it need?
 7. Is CHFA (a CHRIS funder) open to sharing Prop 123 Modular / IHIP loan outcomes?
+
+## Updating the public factory database (site + map)
+
+1. Export the private workbook to CSVs (contacts stay in the git-ignored `data/private/`):
+   `python scripts/export_factory_db.py data/private/ResidentialModular_Factory_Database_<date>.xlsx`
+2. Build the pages and check for personal data:
+   `python scripts/build_site.py && python scripts/privacy_check.py`
+   then copy `output/site/{index,map,about}.html` and `output/site/data/*.csv` into `docs/`.
+3. Commit and push. The **Build site** GitHub Action (`.github/workflows/build-site.yml`) also rebuilds
+   `docs/` automatically whenever `data/processed/` changes, runs the privacy check, and commits the pages,
+   so uploading the new CSVs alone is enough.
+
+Pages: `docs/index.html` (searchable database), `docs/map.html` (eligible factories, with filters, state
+shading and a state summary), `docs/about.html` (sources, scope, verification levels, citation, embed code).
+Each record shows an evidence level (Confirmed by company / Website high-medium-low / State registry /
+Original list) and a last-verified date.
+
+Embed the map: `<iframe src="https://brandon-miller-oss.github.io/industrialized-housing-geography/map.html?embed=1" width="100%" height="820" style="border:0"></iframe>`

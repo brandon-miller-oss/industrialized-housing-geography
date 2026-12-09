@@ -1,0 +1,412 @@
+id,kind,name,aka,street,city,state,zip,web,build,seg,code,active,eligible,evidence,verified,source
+M5,Factory,Advanced Volumetric Alliance,,"6757 Karmen Ave, NE",Albertville,MN,55301,https://build-at-ava.life/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MBI-Manufacturer; StateRegistry-NJ
+M6,Factory,Adventure Homes,,1119 Fuller Drive,Garrett,IN,46738,https://adventurehomes.net/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-NJ; StateRegistry-MT; StateRegistry-MI
+M7,Factory,Affinity Modular,,62 Murray Blvd,Lakeland,GA,31635,https://affinitymodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-NJ; StateRegistry-GA
+M8,Factory,AluHouse USA LLC,,"225 N. Barranca Street, Suite 330",West Covina,CA,91761,https://www.aluhouse.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M9,Factory,"Apex Homes of PA, LLC.",,7172 Route 522 N.,Middleburg,PA,17842,https://www.apexhomesofpa.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-OH; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-CO; StateRegistry-GA
+M10,Factory,"Arning Companies, Inc",Cassville Campus,201 Industrial Pk Place,Cassville,MO,65625,https://www.arningcompanies.com/manufacturing/,Unknown,Commercial only,State code (IRC),Active,Not eligible,Website – medium,2026-12-03,MBI-Manufacturer; StateRegistry-UT
+M11,Factory,"Arning Companies, Inc",Clarksville Campus,1 Boreham Dr,Clarksville,AR,72830,https://www.arningcompanies.com/manufacturing/,Unknown,Commercial only,State code (IRC),Active,Not eligible,Website – medium,2026-12-03,MBI-Manufacturer; StateRegistry-MI; StateRegistry-UT; StateRegistry-PA
+M12,Factory,ATCO Structures (NOT A FACTORY - Spring mailing office; plant is row 13),/ NRB Inc,"480 Wildwood Forest Drive, Suite 225",Spring,TX,77380,https://structures.atco.com/en-us/,Unknown,Multifamily,State code (IRC),Active,Not eligible,Website – low,2026-12-03,StateRegistry-OH; StateRegistry-UT
+M13,Factory,ATCO Structures,ATCO Structures - Diboll,1106 N Temple Dr,Diboll,TX,75941,https://structures.atco.com/en-us/about-us/contact-us/manufacturing.html,Unknown,Multifamily,State code (IRC),Active,Check,Website – low,2026-12-03,Other; MBI-Manufacturer; StateRegistry-UT
+M14,Factory,Autovol,,16376 Star Rd,Nampa,ID,83687,https://autovol.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-08,MBI-Manufacturer; StateRegistry-CO
+M15,Factory,Bensonwood,Benson Woodworking Company,6 Blackjack Xing,Walpole,NH,03608,https://bensonwood.com/,Panelized only,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-01,StateRegistry-PA
+M16,Factory,Bensonwood,,25 Production Ave,Keene,NH,,https://bensonwood.com/,Panelized only,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-01,StateRegistry-NJ; StateRegistry-PA
+M17,Factory,Blue Ridge Log Cabins,,625 E. Frontage Rd,Campobello,SC,29322,https://blueridgelogcabins.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-OH; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-GA
+M18,Factory,BONNAVILLA/Chief Industries,,"111 Grant Street, PO Box 127",Aurora,NE,68803,http://www.bonnavilla.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-12-03,MHBA-Manufacturer; StateRegistry-NJ; StateRegistry-MT; StateRegistry-CO
+M19,Factory,BoulderMod Flatirons Habitat for Humanity,,6500 Arapaho Street Building D,Boulder,CO,80302,https://www.flatironshabitat.org/bouldermod,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-10,MBI-Manufacturer; StateRegistry-CO
+M20,Factory,BOXABL,,5345 E North Belt Rd,North Las Vegas,NV,89115,https://www.boxabl.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,MBI-Manufacturer; StateRegistry-CO
+M21,Factory,Buckhorn Builders,,3976 State Route 39,Millersburg,OH,44654,https://www.buckhornbuilders.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – low,2026-11-16,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-NJ
+M22,Factory,Cavco Industries,Cavco - Austin / Palm Harbor - Austin,830 Bastrop Hwy,Austin,TX,78741,https://www.palmharbor.com/austin,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,Other
+M23,Factory,Cavco Industries,Cavco - Clarion / Commodore Homes,20898 Paint Blvd,Shippenville,PA,16254,https://www.cavcohomes.com/clarion,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-ME; StateRegistry-NJ; StateRegistry-PA
+M24,Factory,Cavco Industries,Cavco - Crouse / R-Anell Homes,235 Anthony Grove Rd,Crouse,NC,28033,https://www.cavcohomes.com/crouse,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,Other; StateRegistry-VA
+M25,Factory,Cavco Industries,Cavco - Dorchester / MidCountry Homes,337 Liberty St,Dorchester,WI,54425,https://www.cavcohomes.com/dorchester,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-13,Other; StateRegistry-NJ; StateRegistry-WI; StateRegistry-MT; StateRegistry-MI
+M26,Factory,Cavco Industries,"Cavco - Emlenton / Pennwest Homes, LLC",4 PA-38,Emlenton,PA,16373,https://www.cavcohomes.com/emlenton,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,StateRegistry-OH; StateRegistry-ME
+M27,Factory,Cavco Industries,Cavco - Fort Worth / Palm Harbor - Fort Worth,6991 Bowman Roberts Rd,Fort Worth,TX,76179,https://www.palmharbor.com/fortworth,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,Other
+M28,Factory,Cavco Industries,Cavco - Goshen / Commodore Corp,1902 Century Dr.,Goshen,IN,46526,https://www.cavcohomes.com/goshen,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-13,StateRegistry-OH; StateRegistry-WI; StateRegistry-MT; StateRegistry-CO; StateRegistry-MI; StateRegistry-NJ
+M29,Factory,Cavco Industries,Cavco - Manorwood / Manorwood Homes,4 Pennwest Way,Emlenton,PA,16373,https://www.cavcohomes.com/manorwood,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-OH; StateRegistry-NJ; StateRegistry-ME; StateRegistry-PA
+M30,Factory,Cavco Industries,Cavco - Martinsville / Nationwide Homes,"1100 Rives Road, PO Box 5511",Martinsville,VA,24112,https://www.cavcohomes.com/martinsville,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-OH; StateRegistry-GA; StateRegistry-PA
+M31,Factory,Cavco Industries,Cavco - Millersburg / Palm Harbor - Millersburg,3737 Palm Harbor Dr NE,Albany,OR,97321,https://www.palmharbor.com/millersburg,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – low,2026-11-13,Other; StateRegistry-MT
+M32,Factory,Cavco Industries,Cavco - Montevideo / Friendship Homes,815 Budd St,Montevideo,MN,56265,https://www.cavcohomes.com/montevideo/,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-13,Other; StateRegistry-NJ; StateRegistry-MT
+M33,Factory,Cavco Industries,Cavco - Nappannee / Fairmont Homes,2181 E. Market Street,Nappanee,IN,46550,https://www.fairmonthomes.com/,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-OH; StateRegistry-WI; StateRegistry-MI
+M34,Factory,Cavco Industries,Cavco - Plant City / Palm Harbor - Plant City,605 S Frontage Rd Ste C,Plant City,FL,33563,https://www.palmharbor.com/plantcity,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,Other
+M35,Factory,Cavco Industries,Cavco - Shippenville / Colony Factory Crafted Homes,20510 Paint Blvd,Shippenville,PA,16254,https://www.cavcohomes.com/shippenville,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-OH; StateRegistry-ME; StateRegistry-NJ; StateRegistry-PA
+M36,Factory,Cavco Industries,,58096 County Road 7,Elkhart,IN,46517,https://www.cavcohomes.com/,Volumetric,SF + MF,IRC + HUD,Active,Eligible,Website – low,2026-11-04,MHBA-Manufacturer; StateRegistry-PA
+M37,Factory,"Champion Home Builders, Inc.",Champion Home Builders #112,308 Sheridan Dr PO Box 95,Topeka,IN,46571,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-13,StateRegistry-OH; StateRegistry-ME; StateRegistry-NJ; StateRegistry-WI; StateRegistry-MT; StateRegistry-MI
+M38,Factory,"Champion Home Builders, Inc.",Champion Home Builders #19 / Champion Home Builders (Titan),951 NY-12,Sangerfield,NY,13455,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ
+M39,Factory,"Champion Home Builders, Inc.",Champion Home Builders #43 / AAH of Indiana,1418 S. 13th St.,Decatur,IN,46733,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Unknown,Check,Website – low,2026-11-04,StateRegistry-OH; StateRegistry-WI
+M40,Factory,"Champion Home Builders, Inc.","Champion Home Builders, #270 / New Era Building Systems","451 Southern Ave, PO Box 269",Strattanville,PA,16258,https://www.neweramodulars.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – high,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI
+M41,Factory,"Champion Home Builders, Inc.","Champion Home Builders, #7",2551 Champion Dr,Claysburg,PA,16625,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-VA; StateRegistry-ME
+M42,Factory,"Champion Home Builders, Inc.",Champion Homes / J. Redman Homes,101 Garden Spot Road,Ephrata,PA,17522,https://www.redmanhomesofpa.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-04,StateRegistry-OH; StateRegistry-ME
+M43,Factory,"Champion Home Builders, Inc.","Champion Modular, Inc. #41",10642 S Susquehanna Trail,Liverpool,PA,17045,https://www.excelhomes.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI
+M44,Factory,"Champion Home Builders, Inc.",Champion Skyline Corporation #231,580 Mill St NW,Sugarcreek,OH,44681,https://www.skylinehomessugarcreekohio.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-MI
+M45,Factory,"Champion Home Builders, Inc.",Champion Home Builders of Idaho,1425 Sunnyside Rd,Weiser,ID,83672,https://www.championidaho.com/modular-homes,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-14,StateRegistry-MT; StateRegistry-CO; StateRegistry-UT
+M46,Factory,"Champion Home Builders, Inc.",,"PO Box 585, 3200 Enterprise Ave",York,NE,68437,https://www.championhomesyork.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – low,2026-11-08,StateRegistry-MT; StateRegistry-CO; StateRegistry-NJ
+M47,Factory,"Champion Home Builders, Inc.",,"755 West Big Beaver Road, Suite 1000",Troy,MI,48084,https://www.championhomes.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-PA
+M48,Factory,Clayton Homes,,5000 Clayton Rd,Maryville,TN,37804,https://www.claytonhomes.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – medium,2026-11-04,StateRegistry-NJ; StateRegistry-WI
+M49,Factory,Clayton Homes,Clayton Richfield / CMH Manufacturing,304 E Church St,Richfield,NC,28137,https://claytonrichfield.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-GA
+M50,Factory,Clayton Homes,"Clayton Middlebury / Crest Homes; CMH Manufacturing West Inc, dba Clayton Wakarusa 2",437 N Main St PO Box 1218,Middlebury,IN,46540,https://claytonmiddlebury.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-13,StateRegistry-OH; StateRegistry-NJ; StateRegistry-WI; StateRegistry-MT; StateRegistry-MI
+M51,Factory,Clayton Homes,Clayton Rockwell / Schult-957,508 Palmer Road,Rockwell,OH,28138,https://rockwell-highrock.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-OH
+M52,Factory,Clayton Homes,Clayton Wakarusa / Sterling Homes,66700 State Road 19,Wakarusa,IN,46573,https://claytonwakarusa.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-OH; StateRegistry-WI
+M53,Factory,Clayton Homes,Norris,1160 Lee Hwy,Bean Station,TN,37708,https://cbsfreedom.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-OH; StateRegistry-GA
+M54,Factory,Clayton Homes,Rutledge #925,395 Hwy 11 West South,Rutledge,TN,37802,https://claytonrutledge.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-OH
+M55,Factory,Clayton Homes,Redwood Falls / Schult Redwood Falls; CMH Hodgenville Inc,201 Industrial Dr,Redwood Falls,MN,56283,https://claytonredwoodfalls.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – medium,2026-11-13,StateRegistry-WI; StateRegistry-MT; StateRegistry-MI; StateRegistry-NJ
+M56,Factory,Clayton Homes Alabama,Southern Energy Homes Inc; Cavalier Homes Alabama / Giles,32 Wilson Blvd - 100,Addison,AL,35540,https://southernenergyhomes.com/; https://cavalieralabama.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-WI
+M57,Factory,Clayton Homes dba Tru White Pine,"/ CMH Manufacturing, Inc",2215 Walnut St,White Pine,TN,37890,https://www.claytonhomes.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – low,2026-11-04,StateRegistry-ME; StateRegistry-WI
+M58,Factory,"CMH Mfg, dba Marlette/Schult",,30 Industrial Park Rd,Lewistown,PA,17044,https://www.claytonhomes.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA; StateRegistry-OH; StateRegistry-ME
+M59,Factory,Cover,,1415 West 178th St,Gardena,CA,90248,https://buildcover.com/,Panelized only,Single-family,State code (IRC),Active,Not eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M60,Factory,Cozy Cabins,,455 E Farmersville Rd,New Holland,PA,17557,https://www.mycozycabins.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI
+M62,Factory,Deer Run Cabins,,1340 Rolling Acres,Campbellsville,KY,42718,https://deerruncabins.com/,Volumetric + panels,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ; StateRegistry-CO; StateRegistry-MI
+M63,Factory,"Deer Valley Homebuilders, Inc.",,,Guin,AL,,https://www.deervalleyhb.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-VA; StateRegistry-GA
+M64,Factory,Eagle River Homes,,21 S. Groffdale Rd,Leola,PA,17540,https://eagleriverhomes.net/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ
+M65,Factory,Esh Construction dba Modern Country Homes,,1803 Mountain Rd,Newburg,PA,17240,https://yourmch.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MT; StateRegistry-MI
+M66,Factory,Eureka Modular,,2553 Sampson Ave,Corona,CA,92879,https://eurekamodular.com,Volumetric + panels,Single-family,State code (IRC),Active,Eligible,Website – high,2026-11-04,MBI-Manufacturer
+M67,Factory,Fading West Development,,1950 McCormick Ave.,Buena Vista,CO,81211,https://www.fadingwesthomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-11-14,MHBA-Manufacturer; StateRegistry-CO; StateRegistry-MT; StateRegistry-UT
+M68,Factory,G2 Engineered Structures,,1405 Lake St,Lake City,PA,16423,https://www.g2esllc.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA
+M69,Factory,Groupe Canam,,,,,,https://www.canam.com/en/,Panelized only,,,Unknown,Not eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M70,Factory,"Guardian Prefab, LLC","Guardian Homes by Keystone (formerly Homes by Keystone; acquired by Guardian Booth, 2022)",13338 Midvale Road,Waynesboro,PA,17268,https://guardianprefab.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-VA; StateRegistry-MI; StateRegistry-NJ
+M71,Factory,"Guerdon, LLC",,5556 Federal Way,Boise,ID,83716,https://www.guerdonmodularbuildings.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-14,MBI-Manufacturer; StateRegistry-NJ; StateRegistry-MT; StateRegistry-UT
+M72,Factory,Harry Vine Homes,,35 McCandless Ave,Pittsburgh,PA,15201,https://harryvinehomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-PA
+M73,Factory,Heckaman Homes,,2676 East Market Street,Nappanee,IN,46550,https://www.heckamanhomes.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,StateRegistry-OH; StateRegistry-MI
+M74,Factory,Homes by JDM Structures (NOT A FACTORY - dealer for Unibilt),,5840 Co Rd 201,Millersburg,OH,44654,https://jdm-homes.com/,Likely panelized,Single-family,State code (IRC),Active,Not eligible,Confirmed by company,2026-11-16,StateRegistry-PA
+M76,Factory,"Huntington Homes, Inc",,344 Fassett Rd,East Montpelier,VT,05651,https://huntingtonhomesvt.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-ME
+M77,Factory,Icon Legacy Custom Modular Homes LLC,,246 Sand Hill Road,Selinsgrove,PA,17870,https://www.iconlegacy.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI; StateRegistry-GA
+M78,Factory,Impact Housing,Impact Housing Group LLC (New Baxley dba Impact Housing; affiliate of Place Properties),137 W Park Dr,Baxley,GA,31513,https://impacthousing.global/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-10,MHBA-Manufacturer; MBI-Manufacturer; StateRegistry-GA
+M79,Factory,Irontown Modular,,1947 N. Chappel Drive,Spanish Fork,UT,84660,https://irontownmodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-14,MBI-Manufacturer; StateRegistry-MT; StateRegistry-CO; StateRegistry-UT
+M81,Factory,JACK Development Group LLC d/b/a Bill Lake Modular Homes,,188 Flanders Road,Sprakers,NY,12166,https://www.billlakehomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-23,MHBA-Manufacturer
+M82,Factory,Jupiter Building Dynamics,,"2355 Westwood Blvd, Suite 863",Los Angeles,CA,90064,https://jupiterbuildingdynamics.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-18,MBI-Manufacturer
+M83,Factory,KBS Builders Inc.,,"300 Park Street, PO Box 290",South Paris,ME,04281,https://www.kbsbuildersinc.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,MHBA-Manufacturer; StateRegistry-ME; StateRegistry-NJ
+M84,Factory,Knickerbocker Group Inc,,518 Gardiner Rd,Wicasset,ME,04578,https://www.knickerbockergroup.com/solutions/predesigned-homes/,Volumetric + panels,Single-family,State code (IRC),Active,Eligible,Website – low,2026-11-04,StateRegistry-ME
+M85,Factory,Lake City Manufactured Housing,,1405 Lake Street,Lake City,PA,16423,https://www.lakecityhomes.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,StateRegistry-OH
+M86,Factory,Lakeside Cabins,,7389 State Route 13 N,Shiloh,OH,44878,https://mylakesidecabins.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,StateRegistry-OH
+M87,Factory,Leland's Modular,Factory 1 / Rolling Acres Cabins,166 John Logsdon Cemetery Rd,Munfordville,KY,42765,https://lelandsmodular.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-14,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT
+M88,Factory,Leland's Modular,Factory 2,109 Gillum St,Grandview,TX,76050,https://lelandsmodular.com/factory/texas,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-14,StateRegistry-PA; StateRegistry-CO; StateRegistry-UT
+M89,Factory,Makhers Studio LLC,,1252 Oakleigh Dr,East Point,GA,30344,https://makhersstudio.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-25,MBI-Manufacturer; StateRegistry-GA
+M90,Factory,"Mandeville Modular, Inc.",,39516 30th St E,Palmdale,CA,93559,https://www.mandevillemodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,MBI-Manufacturer
+M91,Factory,Manufactured Housing Enterprises,,9302 US-6,Bryan,OH,43506,https://www.mheinc.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-NJ; StateRegistry-WI; StateRegistry-MI
+M92,Factory,Michiana Modular (NOT A FACTORY - dealer/builder for Cavco and others),Modway Homes LLC (shared model center; Cavco dealer),2049 E. Market St,Nappanee,IN,46550,https://www.michianamodular.com/,Unknown,Single-family,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-03,StateRegistry-OH
+M93,Factory,"MMY US, Inc.",,1344 Beech Street,Louisville,KY,40211,https://www.mmyus.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,MBI-Manufacturer
+M94,Factory,Modern Living Solutions,,"Modern Living Solutions Way, 92, 300 Ohio St",Knox,PA,16232,https://www.modsbymodern.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-11-16,StateRegistry-PA; StateRegistry-NJ
+M95,Factory,MODLOGIQ,/ NRB Inc & NRB USA,191 Quality Cir,New Holland,PA,17557,https://www.modlogiq.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-16,StateRegistry-PA; StateRegistry-OH; MBI-Manufacturer; StateRegistry-VA; StateRegistry-NJ
+M96,Factory,ModRush,,11308 N 53rd St,Temple Terrace,FL,33617,https://modrush.com/,Unknown,Unknown,State code (IRC),Active,Check,Confirmed by company,2026-12-03,MBI-Manufacturer
+M97,Factory,Modular Building Systems of PA,Custom Building Systems / Modular Building Systems of PA Plant #2,200 Custom Ave,Middleburg,PA,17842,https://modularbuildingsystemsofpa.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,StateRegistry-PA; StateRegistry-OH; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ
+M98,Factory,"Modular Solutions, Ltd",,"P.O. Box 15507, 5439 S. 43rd Avenue",Phoenix,AZ,85060,https://www.modularsolutionsltd.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M99,Factory,Modular Steel Systems,,11 Edwards Dr,Bloomsburg,PA,17815,http://www.steelmodularsystems.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ
+M100,Factory,Modular X,,4920 3rd Avenue,Brooklyn,NY,11220,https://www.modularx.us/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M101,Factory,Module Design Inc d.b.a Module,,4933 Penn Avenue,Pittsburgh,PA,15224,https://www.modulehousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-VA
+M102,Factory,Morgan Buildings,,"1651 N Glenville Dr., Suite 214",Richardson,TX,75081,https://morganusa.com/,Volumetric,Single-family,Unknown,Active,Not eligible,Website – medium,2026-12-03,MBI-Manufacturer
+M103,Factory,Movable Roots LLC,,3163 Skyway Cir,Melbourne,FL,32934,https://www.movableroots.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,MBI-Manufacturer
+M104,Factory,"Muncy Homes, Inc.","Plant 1, Muncy Homes Division",1567 PA Route 442,Muncy,PA,17756,https://muncyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-ME; StateRegistry-PA
+M105,Factory,"Muncy Homes, Inc.","Plant 2, Superior Builders, Div. Muncy Homes, Inc.",1565 PA Route 442,Muncy,PA,17756,https://superiorbuilders.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-ME
+M106,Factory,"Muncy Homes, Inc.","Plant 3, Premier Builders, Div. Muncy Homes, Inc.",1567 PA Route 442,Muncy,PA,17756,https://premier-builders.com/frequently-asked-questions/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – high,2026-12-03,StateRegistry-ME; StateRegistry-NJ
+M107,Factory,"Muncy Homes, Inc. (NOT A FACTORY - company-level duplicate; plants are rows 104-106)",,1567 PA Route 442,Muncy,PA,17756,https://www.muncyhomesinc.com/,Unknown,Single-family,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-03,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-VA
+M108,Factory,New England Rent to Own LLC (NOT A FACTORY - buys from Pleasant Valley Homes),,,Chelsea,ME,,https://www.newenglandrenttoown.com,Unknown,Single-family,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-08,StateRegistry-ME
+M109,Factory,New Fab Enterprise LLC,New Fab Enterprise LLC / Great Lakes Tiny Homes (modular line),33906 State Route 643,Baltic,OH,43804,https://greatlakestinyhome.com/modular-homes/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-ME; StateRegistry-CO
+M110,Factory,Off Site Builders LLC,,1257 Glassboro Road,Woodbury Heights,NJ,08097,https://osbmodular.com/,Panelized only,SF + MF,,Active,Not eligible,Confirmed by company,2026-11-23,StateRegistry-PA
+M111,Factory,Optimum Modular dba as Ginosko Modular,,16900 Wahrman Rd,Romulus,MI,48174,https://ginoskomodular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-04,MBI-Manufacturer; StateRegistry-MI
+M112,Factory,Palomar Modular,,505 North I-35 East,DeSoto,TX,75115,https://palomarmodular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-14,StateRegistry-OH; MBI-Manufacturer; StateRegistry-GA; StateRegistry-UT
+M113,Factory,Patriot Homes (NOT A FACTORY - manufactured home dealer),,,,,,https://patriothomesusa.com/,Unknown,HUD only,HUD code,Unknown,Not eligible,Website – medium,2026-12-03,
+M114,Factory,Place Properties (NOT A FACTORY - parent of Impact Housing; plant is row 78),Atlanta office; manufacturing affiliate Impact Housing Group (row 78),"945 East Paces Ferry Rd NE, Suite 2650",Atlanta,GA,30326,https://www.placeproperties.com/,Volumetric,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-03,MHBA-Manufacturer
+M116,Factory,Plant Prefab,,375 S Cactus Ave,Rialto,CA,92376,https://www.plantprefab.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-04,MBI-Manufacturer
+M117,Factory,"Pleasant Valley Homes, Inc.",,"100 Hammersmith Drive, PO Box 88",Pine Grove,PA,17963,https://pleasantvalleymodularhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-OH; StateRegistry-ME; StateRegistry-NJ
+M118,Factory,Preferred Building Systems,,"143 Twistback Road, PO BOX 1",Claremont,NH,03743,https://preferredbuildings.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,MBI-Manufacturer; StateRegistry-ME; StateRegistry-NJ
+M119,Factory,Professional Building Systems,/ Modular Building Systems of PA Plant #1,72 East Market Street,Middleburg,PA,17842,https://www.pbsmodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,StateRegistry-OH; StateRegistry-ME; StateRegistry-NJ
+M120,Factory,"Ramtech Building Systems, Inc.",,1400 Highway 287 South,Mansfield,TX,76063,https://www.ramtechmodular.com/multi-family-and-student-housing/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-12-03,MBI-Manufacturer
+M121,Factory,Reframe Systems Inc,,30 Lowell Junction Rd.,Andover,MA,01810,https://www.reframe.systems/,Panelized only,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-03,MBI-Manufacturer
+M122,Factory,ReMo Homes,,"15934 S. Figueroa St., Unit A",Gardena,CA,90248,https://www.remo.homes/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-10,MBI-Manufacturer
+M123,Factory,RISE Modular,,"605 Highway 169 South, Suite 3700",Minneapolis,MN,55402,https://risemodular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-16,MBI-Manufacturer; StateRegistry-NJ
+M124,Factory,Ritz-Craft Corporation - Midwest Division,,118 Deal Parkway,Jonesville,MI,49250,https://www.ritz-craft.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,StateRegistry-PA; StateRegistry-OH; StateRegistry-NJ; StateRegistry-MI
+M125,Factory,Ritz-Craft Corporation - Northeast Division,,15 Industrial Park Road,Mifflinburg,PA,17844,https://www.ritz-craft.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-16,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ; StateRegistry-MI
+M126,Factory,Riverside Cabins llc,,349 Vaughn South Frontage Road,Great Falls,MT,59404,https://riversidecabinsllc.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-13,MBI-Manufacturer; StateRegistry-MT
+M127,Factory,"Rochester Homes, Inc.",,1345 Lucas St.,Rochester,IN,46975,https://www.rochesterhomesinc.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – high,2026-11-04,MHBA-Manufacturer; StateRegistry-OH; StateRegistry-MI
+M128,Factory,Schiavi Homes,,754 Main St,Oxford,ME,04270,https://homesbyschiavi.com/,Volumetric,Single-family,IRC + HUD,Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-ME
+M129,Factory,"Signature Building Systems of PA, LLC",,1004 Springbrook Avenue,Moosic,PA,18507,https://www.signaturebuildingsystems.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ
+M130,Factory,Simplex Homes,,1 Simplex Drive,Scranton,PA,18504,https://simplexhomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ
+M131,Factory,Skyline Champion Corporation,Skyline Homes - San Jacinto Division,499 W Esplanade Ave,San Jacinto,CA,92583,https://www.skylinehomessocal.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – low,2026-11-04,Other
+M132,Factory,Skyline Champion Corporation,Skyline Homes of PA,99 Horseshoe Rd,Leola,PA,17540,https://www.skylinehomesofpa.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-11-04,StateRegistry-ME
+M133,Factory,Snap Space Solutions Inc,,,Brewer,ME,,https://www.snapspacesolutions.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – high,2026-11-04,StateRegistry-ME
+M134,Factory,Southern Heritage Homes,,,Rocky Mount,VA,,https://southernheritagehomes.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-24,StateRegistry-VA
+M136,Factory,"Steel River Building Systems, Inc.",,210 S Washington Street,Pottstown,PA,19464,https://steelriverinc.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-PA; MBI-Manufacturer
+M137,Factory,SteelHomes,,4300 NW 128TH ST,Opa Locka,FL,33054,https://steelhomes.us/,Panelized only,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-03,MHBA-Manufacturer
+M138,Factory,"Stella Domo, LLC",,2928 Manor Rd,Austin,TX,78722,https://www.stelladomo.com,Likely panelized,Single-family,State code (IRC),Unknown,Check,Website – medium,2026-12-03,MBI-Manufacturer
+M139,Factory,"Structural Modular Innovations, LLC.",,101 Southern Ave,Strattanville,PA,16258,https://smihomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-16,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-OH; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI
+M140,Factory,Sunbelt Modular,Amtex Corp,832 East Walnut St,Garland,TX,75040,www.amtexcorp.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; MBI-Manufacturer; StateRegistry-NJ; StateRegistry-MT; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT
+M141,Factory,Sunbelt Modular,Britco Structures USA,698 W State Hwy 179,Teague,TX,75860,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-MT
+M142,Factory,Sunbelt Modular,C & B Custom Modular,2224 Bloomingdale Dr,Bristol,IN,46507,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-OH; Other; StateRegistry-NJ; StateRegistry-MI; StateRegistry-PA
+M143,Factory,Sunbelt Modular,Indicom Buildings,721 N Burleson Blvd,Burleson,TX,76028,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-NJ; StateRegistry-MT; StateRegistry-MI; StateRegistry-UT
+M144,Factory,Sunbelt Modular,MR Steel,4100 W Glenrosa Ave,Phoenix,AZ,85019,www.sunbeltmodular.com,Unknown,Commercial only,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-08,Other
+M145,Factory,Sunbelt Modular,Northwest Building Systems,405 E Boeing Lane,Boise,ID,83716,www.nwbsinc.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-MT; StateRegistry-UT
+M146,Factory,Sunbelt Modular,Phoenix Modular,5301 W Madison St,Phoenix,AZ,85043,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-MT; StateRegistry-UT
+M147,Factory,Sunbelt Modular,ProBox Manufacturing,1619 GA-26,Ellaville,GA,31806,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; MBI-Manufacturer; StateRegistry-NJ
+M148,Factory,Sunbelt Modular,ProMod Manufacturing,603 S Broad St,Ellaville,GA,31806,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI; StateRegistry-GA
+M149,Factory,Sunbelt Modular,Southeast Modular Manufacturing,2500 Industrial St,Leesburg,FL,34748,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-NJ; StateRegistry-GA
+M150,Factory,Sunbelt Modular,Specialized Structures,2400 Springhead Ch Rd,Willacoochee,GA,31650,www.specializedstructures.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-OH; StateRegistry-VA; StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+M151,Factory,Sunbelt Modular,Whitley Manufacturing - Evergreen,14219 Smokey Point Blvd,Marysville,WA,98271,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-NJ; StateRegistry-MT
+M152,Factory,Sunbelt Modular,Whitley Manufacturing East / formerly Capsys,64 Hess Rd,Leola,PA,17540,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-NJ; StateRegistry-MI; StateRegistry-GA; StateRegistry-PA
+M153,Factory,Sunbelt Modular,Whitley Manufacturing South Whitley,201 W First St,South Whitley,IN,46787,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MT; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT; StateRegistry-PA
+M154,Factory,Sunbelt Modular,Whitley Modular Builders / Titan Manufactured Structures of Indiana Inc.,3089 E Fort Wayne Ave,Rochester,IN,46975,www.sunbeltmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-OH; StateRegistry-VA; StateRegistry-NJ; StateRegistry-MI; StateRegistry-GA; StateRegistry-PA
+M155,Factory,Sunbelt Modular (NOT A FACTORY - Phoenix corporate office),,"3033 N Central Ave, Suite 300",Phoenix,AZ,85012,https://sunbeltmodular.com/,Volumetric,Multifamily,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-08,Other
+M156,Factory,The Whiting Turner Contracting Company,"Whiting-Turner ""The HUB"" prefabrication facility, Orangeburg, SC (Baltimore is HQ)",,Orangeburg,SC,,https://www.whiting-turner.com/,Volumetric + panels,Unknown,State code (IRC),Active,Check,Confirmed by company,2026-12-03,StateRegistry-VA; StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+M157,Factory,TLC Modular USA,,333 N Canon Drive,Beverly Hills,CA,90210,https://www.tlcmodularusa.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,Other
+M158,Factory,Uncontained,,"750 Lakeview Drive, PO Box 370",Monroe,OH,45050,https://uncontainedbei.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,MBI-Manufacturer
+M159,Factory,Unibilt Custom Homes,,8005 Johnson Station Road,Vandalia,OH,45377,https://www.unibiltcustomhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,StateRegistry-OH; StateRegistry-MI
+M160,Factory,"URBA Enterprises, LLC",,"40 Wall Street, FL 29 UNIT 2916",New York,NY,10005,https://www.urba.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,MBI-Manufacturer
+M161,Factory,"US-Offsite Holdings, LLC",,"3705 Meadow View Dr., Suite 100",Redding,CA,96002,https://usoffsite.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-13,MBI-Manufacturer; StateRegistry-MT
+M162,Factory,VBC Manufacturing,"VBC Manufacturing - Berwick / formerly Deluxe Modular, iBUILT",499 W 3rd St,Berwick,PA,18603,https://www.vbc.co/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ
+M163,Factory,VBC Manufacturing,,6128 Ridge Ave,Philadelphia,PA,19128,https://www.vbc.co/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-08,StateRegistry-PA; MBI-Manufacturer
+M164,Factory,Vederra Modular,,22100 E 26th Ave,Aurora,CO,80019,https://www.vederra.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,MBI-Manufacturer; StateRegistry-CO
+M165,Factory,"Virginia Homes of Boydton, LLC",,,Boydton,VA,,https://virginiahomesofboydton.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-11-04,StateRegistry-VA
+M166,Factory,"Volumod Indy, LLC",,3049 N Post Rd,Indianapolis,IN,46226,https://www.volumod.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-16,MBI-Manufacturer; StateRegistry-MI
+M167,Factory,Wausau Homes,,10805 Business Hwy 51,Rothschild,WI,54474,https://www.wausauhomes.com/,Panelized only,Single-family,State code (IRC),Active,Not eligible,Website – high,2026-11-04,StateRegistry-OH
+M169,Factory,"Westchester Modular Homes, Inc.",,30 Reagans Mill Road,Wingdale,NY,12594,https://www.westchestermodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME; StateRegistry-NJ
+M170,Factory,Wind River Built,,970 Old Chattanooga Pk Sw,Cleveland,TN,37311,https://www.windriverbuilt.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-03,MHBA-Manufacturer; MBI-Manufacturer; StateRegistry-CO
+M171,Factory,Xtreme Cubes Corporation,,8350 Eastgate Rd,Henderson,NV,89015,https://xtremecubes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-03,MBI-Manufacturer; StateRegistry-NJ; StateRegistry-GA; StateRegistry-UT
+M172,Factory,Z Modular a div of Zekelman Industries,,6205 S Arizona Ave.,Chandler,AZ,85248,https://www.z-modular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-18,MBI-Manufacturer
+M173,Factory,Zook Cabins LLC,,5181 Lincoln Hwy,Gap,PA,17527,https://www.zookcabins.com/,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Confirmed by company,2026-12-04,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-ME
+M174,Factory,"Beracah Homes, Inc",,9590 Nanticoke Business Park Dr.,Greenwood,DE,19950,https://www.beracahhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – high,2026-11-04,StateRegistry-NJ
+M175,Factory,Blazer Modular Construction,,945 Olney St. SE,Aumsville,OR,97325,https://www.blazermodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-13,StateRegistry-NJ; StateRegistry-CO; StateRegistry-MT
+M176,Factory,BLUvera,,13020 FM 1641,Forney,TX,75126,https://www.bluvera.com/,Panelized only,Commercial only,State code (IRC),Active,Not eligible,Website – medium,2026-12-03,StateRegistry-NJ
+M177,Factory,Custom Containers 915,CC915 Inc,1575 E. San Antonio Ave,El Paso,TX,79901,https://www.customcontainers915.com/,Volumetric,Unknown,Unknown,Closed,Not eligible,Website – medium,2026-11-16,StateRegistry-NJ
+M178,Factory,"Custom Touch Homes, Inc.",,411 South East 12th St.,Madison,SD,57042,https://www.customtouchhomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – high,2026-11-04,StateRegistry-NJ
+M179,Factory,Dakota Custom Homes,,1314 Sterling Dr,Washburn,ND,58577,https://www.dakotacustomhomesnd.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-NJ; StateRegistry-MT
+M180,Factory,Atelier7 Group LLC,"Atelier7 Design + Assembly, LLC (A7DA) / Atelier 7 Architects LLC","352 University Ave SW, Suite W128 / CC05",Atlanta,GA,30310,https://atelier7llc.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-MI
+M181,Factory,"Champion Home Builders, Inc.",Champion Homes Lillington / formerly Carolina Building Solutions,4055 US 401,Lillington,NC,27546,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Website – medium,2026-12-03,Other
+M182,Factory,Cavco Industries,Cavco - Moultrie / formerly Destiny Homes (Destiny Industries),,Moultrie,GA,,https://www.cavcohomes.com/moultrie,Volumetric,Single-family,IRC + HUD,Active,Eligible,Website – medium,2026-12-03,StateRegistry-GA
+M183,Factory,Apexx Housing Corporation,"First Home Builders, LLC (dba Apexx Housing)",,Marion,MI,,https://apexxhousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-MI
+M184,Factory,General Housing Corporation,General Housing - West Plant (MI approval #276),4644 Fraser Rd,Bay City,MI,48706,https://genhouse.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-MI
+M185,Factory,Mustard Seed Tiny Homes LLC,,,Buford,GA,,https://mustardseedtinyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-03,StateRegistry-MI; StateRegistry-GA
+M186,Factory,Azure Printed Homes,Azure Printed Homes - Gardena (HQ/factory),18101 S Figueroa St,Gardena,CA,90248,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,State registry,2026-12-03,Other
+M187,Factory,Azure Printed Homes,Azure Printed Homes - Denver (Montbello),,Denver,CO,,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,State registry,2026-12-03,Other
+M188,Factory,Northstar Systembuilt LLC,Redwood Falls plant (corporate),203 Industrial Drive,Redwood Falls,MN,56283,https://northstarsb.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-13,Other; StateRegistry-CO; StateRegistry-MT; StateRegistry-NJ
+M189,Factory,Northstar Systembuilt LLC,Watertown plant,715 21st St SW,Watertown,SD,57201,https://northstarsb.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-07,StateRegistry-CO; StateRegistry-NJ
+M190,Factory,Red Feather Industries Lca,,301 Ray Sandoval Rd.,Walsenburg,CO,81089,https://redfeatherind.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,StateRegistry-CO
+M191,Factory,Builder Modules LLC (dba ModPod),"ModPod - Cocoa, FL",200 Willard St,Cocoa,FL,32922,https://www.modpod.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,StateRegistry-CO
+M192,Factory,Builder Modules LLC (dba ModPod),"ModPod - Brazil, IN plant",8002 IN-59 North,Brazil,IN,47834,https://www.modpod.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-03,Other
+M193,Factory,Volumetric Building Companies (Tracy plant),,,Tracy,CA,,https://www.vbc.co/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-11-08,Other
+M194,Factory,Heartland Cabin Company LLC,,2426 Farren Hill Rd,Moore,MT,59464,,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-17,StateRegistry-MT
+M195,Factory,Heartland Cabin Company (Ryegate plant),,,Ryegate,MT,,,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-17,StateRegistry-MT
+M196,Factory,Heartland Cabin Company (Byron plant),,,Byron,WY,,,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-11-17,StateRegistry-MT
+M197,Factory,Stratford Homes LP,,402 South Weber,Stratford,WI,54484,https://www.stratfordhomes.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-11-09,Other; StateRegistry-MI; StateRegistry-NJ
+M198,Factory,Highland Manufacturing,,,Worthington,MN,56187,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-11-13,Other; StateRegistry-CO; StateRegistry-MT; StateRegistry-MI; StateRegistry-NJ
+M199,Factory,"Cavco Manufacturing, LLC (Nampa plant)",,2611 E. Comstock Ave.,Nampa,ID,83687,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-11-14,StateRegistry-CO; StateRegistry-MT; StateRegistry-UT
+M200,Factory,"Cavco Goodyear, LLC",,1300 S. Litchfield Rd. Bldg. 260,Goodyear,AZ,85338,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-12-03,StateRegistry-CO
+M201,Factory,Champion Home Builders (Arkansas City plant),,"315 West Skyline Rd, PO Box 719",Arkansas City,KS,67005,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-12-03,StateRegistry-CO
+M202,Factory,Champion-Skyline Lancaster,,,Lancaster,WI,,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-11-13,StateRegistry-MI; StateRegistry-NJ
+M203,Factory,Champion Home Builders - Lake City FL,,,Lake City,FL,,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Original list,2026-12-03,StateRegistry-GA
+M204,Factory,Champion Home Builders #70,,,Laurinburg,NC,,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Original list,2026-12-03,StateRegistry-GA
+M205,Factory,Marlette Homes (Clayton) - Hermiston plant,,400 W Elm Ave,Hermiston,OR,97838,,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,State registry,2026-11-13,StateRegistry-MT
+M206,Factory,Z- Modular,,3944 Valley East Industrial Drive,Birmingham,AL,35217,https://www.z-modular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Confirmed by company,2026-12-07,Other
+M207,Factory,Harbinger Homes (formerly Factory_OS),Now operating as Harbinger Production Inc. (Vallejo facility),"Building 680, 1245 Nimitz Ave",Vallejo,CA,94592,https://harbinger.homes/,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other
+M208,Factory,Nashua Builders,,,Boise,ID,83717,https://www.nashuabuilders.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other; StateRegistry-CO; StateRegistry-MT
+M209,Factory,Dickinson Homes,,1500 W Breitung Ave,Kingsford,MI,49802,https://www.DickinsonHomes.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,Other; StateRegistry-MI
+M210,Factory,MODSpdx,,9125 N Time Oil Road,Portland,OR,97203,http://www.modspdx.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other
+M211,Factory,Polaris,,,West Jordan,UT,,https://polarismodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other; StateRegistry-UT
+M212,Factory,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",,525 Barnesville Hwy,Wylliesburg,VA,23976,https://cardinalhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other; StateRegistry-GA
+M213,Factory,Method Homes,,95 Yesler Way Suite 300,Ferndale,WA,98104,https://methodhomes.net/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other; StateRegistry-CO; StateRegistry-MT
+M214,Factory,"Full Stack Modular, LLC",,3025 East Dominguez,Carson,CA,90810,www.fullstackmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other
+M215,Factory,"Southern Structures, Inc.",,334 Cypress Road,Ocala,FL,34472,www.southernstructuresinc.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other
+M216,Factory,Dreamwood Cabin Company,,155 Shoop Dr,Penrose,CO,81240,https://dreamwood.co/,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-07,StateRegistry-CO
+M217,Factory,Ecomod LLC,,22303 I-76 Frontage Road,Hudson,CO,80642,https://ecomodbuild.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,StateRegistry-CO
+M218,Factory,S2a Modular LLC,"MegaFactory (Patterson, CA)",300 Park Center Drive,Patterson,CA,95363,https://s2amodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,Website – medium,2026-12-07,StateRegistry-CO
+M219,Factory,Stratford Building Corporation,,,Rathdrum,ID,83858,https://www.stratfordhomes.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-07,Other; StateRegistry-MT
+M220,Factory,Connect Homes,,"3223 S Crismon Road, Suite 101",Mesa,AZ,85212,https://www.connect-homes.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Website – medium,2026-12-07,Other
+M221,Factory,Fort Homes LLC,Operates as Fort + Home,3199 D Road #D100,Grand Junction,CO,81504,https://fortandhome.com,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-CO; StateRegistry-MT
+M222,Factory,Desert Made Homes,,1105 Montezuma Canyon Rd.,Monticello,UT,,,Volumetric,Single-family,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-UT
+M223,Factory,Family Built Homes,,982 Rundell Rd,Gering,NE,69341-3729,,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-MT; StateRegistry-NJ
+M224,Factory,Wolf Industries,,607 Se Eaton Blvd,Battle Ground,WA,98604,,Volumetric,SF + MF,State code (IRC),Active,Eligible,Confirmed by company,2026-12-08,StateRegistry-MT
+C4,Candidate,"CRATE Modular, Inc.",,3025 E. Dominguez Street,Carson,CA,90810,https://www.cratemodular.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C5,Candidate,DuBox Precast Products Industrial LLC,,41 Ventada St,Rancho Mission Viejo,CA,92694,https://www.dubox.me,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C7,Candidate,Mighty Buildings,,610 85th Avenue,Oakland,CA,94621,https://www.mightybuildings.com/,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C8,Candidate,"Shelter Dynamics, Inc.",,1126 W Ward Ave,Ridgecrest,CA,93555,https://www.shelterdynamics.com,,,,Unknown,Check,Confirmed by company,2026-12-07,Other
+C9,Candidate,EcoDwelling,,,Hudson,CO,,https://ecodwelling.us/,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-CO
+C10,Out of scope,Mykitas,,,Florence,CO,,https://www.mytikasindustries.com/,Likely panelized,,,Unknown,Not eligible,Website – medium,2026-11-03,Other
+C11,Candidate,Vega Building Systems LLC,,3679 S. Huron St #402,Englewood,CO,80110,https://www.vegabuildingsystems.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C12,Candidate,"BMarko Structures, LLC",,3200 Atlanta Silverbacks Way,Atlanta,GA,30340,https://www.bmarkostructures.com,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-MI; StateRegistry-GA
+C13,Closed,Modments Mfg. Co.,,3070 Windward Plaza Ste F-329,Alpharetta,GA,30005,https://modments.com/,,,,Closed,Not eligible,Website – medium,2026-12-03,Other
+C15,Candidate,indieDwell,,3520 Arthur Street,Caldwell,ID,83605,https://www.indiedwell.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C22,Candidate,DOMO Design|Build,,"136 E. Broadway Street, Ste #01",Missoula,MT,59802,https://www.domo-build.com,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-MT
+C23,Candidate,Karsten Homes,,2700 Karsten Court SE,Albuquerque,NM,87102,,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-CO
+C24,Candidate,Starbrook Homes,,490 South Rock Raod,Reno,NV,89502,https://www.starbrookhomes.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C26,Candidate,Slate Homes,,40 N Main St #1570,Dayton,OH,45423,https://www.slate-homes.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C30,Candidate,Durabuilt Homes LLC,,1910 North Old Trail,Selingsgrove,PA,17870,https://www.durabuiltcustomhomes.com,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-MT
+C31,Candidate,Volumetric Building Companies,,538 Leverington Ave,Philadelphia,PA,19128,https://www.vbc.co/,,,,Unknown,Check,Confirmed by company,2026-11-08,Other
+C32,Out of scope,B&T Manufacturing,,1600 Sedivy Ln,Rapid City,SD,57703,https://www.bandtmfg.com,Panelized only,,,Active,Not eligible,Confirmed by company,2026-12-08,Other
+C33,Candidate,"Best GEN Modular, Inc.",,1600 Sedivy Lane,Rapid City,SD,57703,https://www.BestGENmodular.com,,,,Unknown,Check,Website – medium,2026-12-07,Other
+C34,Closed,Ma Modular,,"916 Springdale Rd, Building 5, Suite 101",Austin,TX,78702,https://www.mamodular.com/,,,,Closed,Not eligible,Confirmed by company,2026-11-09,Other
+C35,Candidate,"Porta-Kamp, Inc.",,"1585 W Sam Houston Pkwy N, Ste 120",Houston,TX,77043,https://www.portakamp.com,Likely panelized,,,Active,Check,Confirmed by company,2026-12-07,Other
+C38,Closed,Blokable,,"1750 Creekside Oaks Drive, Suite 130",Sacramento,CA,95833,https://www.blokable.com,Volumetric,SF + MF,,Closed,Not eligible,Website – medium,2026-11-08,Other
+C40,Candidate,MODICA,,4700 Colorado Avenue South,Seattle,WA,98134,,,,,Unknown,Check,Original list,2026-11-08,Other
+C47,Candidate,Family Home,,,,,,,,,,Unknown,Check,State registry,2026-11-08,Other; StateRegistry-CO
+C48,Candidate,Wardcraft Homes,,,,,,,,,,Unknown,Check,State registry,2026-11-08,Other; StateRegistry-CO
+C50,Candidate,Advanced Modular Manufacturing LLC,Advanced Modular Mfg,"1168 S. Legacy View St. (mailing: P.O. Box 249, Magna, UT 84044)",Salt Lake City,UT,84104,,,,,Unknown,Check,State registry,2026-11-16,Other; StateRegistry-MT; StateRegistry-UT
+C51,Out of scope,Huron Components,,,,CO,,https://dlcohencc.com/huron-components,Panelized only,,,Unknown,Not eligible,Website – medium,2026-12-07,Other
+C52,Out of scope,Timber Age Systems,,,Mancos,CO,,https://www.timberage.com/,Panelized only,Single-family,Unknown,Active,Not eligible,Confirmed by company,2026-11-17,Other
+C53,Candidate,VillaLife,,,,CO,,,Unknown,,,Unknown,Check,Original list,2026-11-03,Other
+C55,Closed,Volumetric Building Companies (Hamlet plant),,106 Innovation Way,Hamlet,NC,28345,https://www.vbc.co/,,,,Closed,Not eligible,Confirmed by company,2026-11-08,Other
+C60,Candidate,"Barber Builders Inc., DBA Steelblox",,1601 W Central Ave #M,Lompoc,CA,93436,www.steelblox.com,,,,Unknown,Check,Website – medium,2026-12-07,Other; StateRegistry-MI
+C61,Out of scope,"Modern Building Systems, Inc.",,P.O. Box 110,Aumsville,OR,97325,www.modernbuildingsystems.com,,Commercial only,,Unknown,Not eligible,Website – medium,2026-12-07,Other
+C67,Candidate,Cabins Plus,,400 County Road 570,Gardner,CO,81040,https://cabinsplus.net/,,,,Active,Check,Website – medium,2026-12-07,StateRegistry-CO
+C70,Candidate,"Custom Container Living, Inc.",,809 S. Orange St.,Butler,MO,64730,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO
+C73,Candidate,Elemental Labs Inc,,4559 D Ute Hwy,Longmont,CO,80503,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO
+C75,Candidate,"Heritage Homes Of Nebraska, Inc",,1320 E. 7th St,Wayne,NE,68787,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-CO; StateRegistry-MT; StateRegistry-NJ
+C76,Candidate,Key Structures,,319 Lockheed St Pueblo Memorial Airport Industrial Park,Pueblo,CO,81001,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO
+C77,Candidate,Kit Home Builders West,,1000 Garber Street,Caldwell,ID,83606,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-CO; StateRegistry-MT; StateRegistry-UT
+C78,Out of scope,Phoenix Haus,,834 21 1/2 Rd.,Grand Junction,CO,81505,,Panelized only,SF + MF,State code (IRC),Active,Not eligible,Confirmed by company,2026-12-08,StateRegistry-CO
+C79,Candidate,Raw Creative,,3795 E 38th Ave. Unit B,Denver,CO,80205,,,,,Unknown,Check,State registry,2026-12-07,StateRegistry-CO
+C82,Out of scope,Trailer Made Custom Trailers LLC,,1001 Industrial Avenue,Olathe,CO,81425,https://trailermadetrailers.com/,,Unknown,,Active,Not eligible,Confirmed by company,2026-12-07,StateRegistry-CO
+C83,Candidate,Zook Built LLC,,150 Commerce Drive,New Holland,PA,17557,,,,,Unknown,Check,Confirmed by company,2026-11-16,StateRegistry-CO; StateRegistry-MI; StateRegistry-ME; StateRegistry-PA
+C84,Candidate,B.public Prefab,,312 Bibb Industrial Drive,Las Vegas,NM,87701,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO
+C85,Candidate,Backcountry Containers,,1409 N River Street,Spooner,WI,54801,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-CO; StateRegistry-UT; StateRegistry-GA
+C87,Out of scope,Rocky Mountain Chalet,,3320 Drennan Industrial Loop N.,Colorado Springs,CO,80910,https://myrockymountainchalet.com/,,HUD only,HUD code,Unknown,Not eligible,Website – medium,2026-12-07,StateRegistry-CO
+C88,Closed,Heibar,Heibar Colorado (formerly Precision Building Systems),475 West 53rd Place,Denver,CO,80216,,,,,Closed,Not eligible,State registry,2026-11-08,StateRegistry-CO
+C89,Candidate,"Mirror Houses USA, Inc",,12321 Cutten Road,Houston,TX,77066,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO; StateRegistry-NJ
+C91,Candidate,Olerra Manufacturing LLC.,Operates as Olerra Living Innovations,1650 Orchard Avenue,Boulder,CO,80304,,,,,Unknown,Check,Confirmed by company,2026-11-08,StateRegistry-CO
+C92,Candidate,"Summitmods, LLC",,595 South 1100 East,Vernal,UT,84078,,,,,Unknown,Check,State registry,2026-11-08,StateRegistry-CO
+C93,Candidate,Sagebrush Building Systems,,909 N. Wheeling Ave.,Tulsa,OK,74110,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-CO; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT; StateRegistry-PA; StateRegistry-NJ
+C95,Out of scope,Patriot Homes of Colorado,,5243 Galley Rd,Colorado Springs,CO,80915,https://patriothomescolorado.com/,Panelized only,,,Active,Not eligible,Website – medium,2026-12-03,Other
+C98,Out of scope,"4 Square Modular 1, LLC",,25786 Miner Rd Lot 1,Elkhart,IN,46514,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-MT; StateRegistry-MI; StateRegistry-PA; StateRegistry-NJ
+C99,Out of scope,AGM Structures LLC,,21240 Protecta Dr,Elkhart,IN,46516,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-MT; StateRegistry-MI; StateRegistry-PA; StateRegistry-NJ
+C100,Out of scope,Creative Modular Construction,,529 N Prince Lane,Springfield,MO,65802,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-MT; StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C101,Closed,Crystal Lake Wood Products,,44 Troyer Lane,Moore,MT,,,,,,Closed,Not eligible,State registry,2026-11-13,StateRegistry-MT
+C102,Candidate,Eco Built Homes LLC,,4563 Coulee Dr,Billings,MT,59101,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C104,Candidate,Foothold,,Po Box 1138,Bozeman,MT,59771,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C105,Out of scope,Friesla,,108 Blair Dr #696,Everson,WA,98247,,,,,Unknown,Not eligible,Confirmed by company,2026-12-08,StateRegistry-MT
+C107,Candidate,"JetPropMontana, LLC",,1 River Stone Dr,Ennis,MT,59720,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C108,Candidate,Joaquin Manufacturing Corp,,6900 Elm St,Commerce City,CO,80022,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-MT; StateRegistry-MI; StateRegistry-UT; StateRegistry-NJ
+C109,Candidate,Kinexx Modular Construction,,4444 S Kildare Ave,Chicago,IL,60632,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C110,Candidate,Kruse Enterprises Inc,,17608 Rocky Mountain Rd,Belgrade,MT,59714,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C111,Candidate,Lakeside Manufactured Homes LLC,,7140 Us Hwy 93,Lakeside,MT,59922,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C112,Candidate,Makosh Prosto House,,25399 The Old Rd #8208,Stevenson Ranch,CA,91381,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C114,Candidate,Martel Construction,,1203 S Church Ave,Bozeman,MT,59715,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C116,Candidate,Miller Construction LLP,,60706 Hillside Rd,Saint Ignatius,MT,59865,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C117,Candidate,Montana Specialty Log Construction,,340 Lower River Rd,Heron,MT,59844,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C118,Candidate,Pinke Homes,,Po Box 787,Wishek,ND,58495,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT; StateRegistry-NJ
+C120,Candidate,"TOMU, Inc. (Tomu Haus)",,"18450 Showalter Rd, Bay 4",Hagerstown,MD,21742,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MT
+C121,Candidate,Wheelhaus Inc,,Po Box 1827,Wilson,WY,83014,https://www.wheelhaus.com,,,,Active,Check,Website – medium,2026-12-07,StateRegistry-MT
+C123,Candidate,Wisconsin Homes Inc,,,Marshfield,WI,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI; StateRegistry-NJ
+C125,Out of scope,Keystone Structures Inc,,705 Terminal Way,Kennett Square,PA,19348,https://keystonestructures.com/,,Commercial only,,Active,Not eligible,Website – medium,2026-12-03,StateRegistry-MI; StateRegistry-PA; StateRegistry-NJ
+C127,Out of scope,Diamond Builders Inc,,,Douglas,GA,,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C128,Candidate,Leisure Health Systems LLC - Little Housing Systems,,,Sterling Heights,MI,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI
+C130,Candidate,Modular Connections LLC,,,Bessemer,AL,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C131,Out of scope,Briarwood Bldg Co,,350 McCormick Blvd,Columbus,OH,43213,https://briarwoodbuilding.com/,Panelized only,,,Active,Not eligible,Website – medium,2026-12-03,StateRegistry-MI
+C133,Candidate,Contekpro,,,Tigard,OR,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI
+C134,Candidate,Prefabpads LLC,,,Waukegan,IL,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI
+C136,Candidate,Vantem Clio,,,Clio,SC,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI; StateRegistry-GA
+C138,Candidate,Bildt LLC,,,Oshkosh,WI,,,,,,Unknown,Check,State registry,2026-11-13,StateRegistry-MI
+C139,Out of scope,Concept Unlimited,,,Columbia,SC,,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-MI; StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C140,Out of scope,Immersive Structural Technologies,,,Grand Rapids,MI,,https://www.immersivestructural.com/,Panelized only,,,Active,Not eligible,Website – medium,2026-12-03,StateRegistry-MI
+C141,Candidate,"Modular Resources, Inc.",,,Loretto,TN,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA; StateRegistry-NJ
+C143,Candidate,Franklin Structures (Franklin Homes),,,Russellville,AL,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C144,Candidate,"TownHomes, LLC",,,Lake City,FL,,,,,,Unknown,Check,Original list,2026-11-16,StateRegistry-GA
+C145,Candidate,"Concrete Modular Systems, Inc",,,Tarpon Springs,FL,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C147,Candidate,Sunshine Homes,,,Red Bay,AL,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C148,Candidate,Valiant Modular,,,Ormond Beach,FL,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C149,Candidate,"Westwood Cabins, LLC",,,Due West,SC,,,,,,Unknown,Check,Original list,2026-11-16,StateRegistry-GA
+C150,Candidate,"Buildz, LLC",,,Forest City,NC,,,,,,Unknown,Check,Original list,2026-11-14,StateRegistry-GA
+C152,Candidate,Yesterway Cabin Company,,,Toccoa,GA,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C153,Candidate,"Kozy Log Cabins, LLC",,,Athens,TN,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA; StateRegistry-NJ
+C154,Candidate,Biltwise Structures LLC,,,Greenwood,SC,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C155,Candidate,Nine Ships Co. dba Modular Engineering,,,Erie,PA,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C156,Candidate,Warrior Creek Cottage,,,Sylvester,GA,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C158,Candidate,Elite Modular LLC,,8041 State Highway 87 N,Timpson,TX,,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-UT
+C159,Candidate,"Homeway Deer Creek, LLC dba Homeway Commercial",,100 Homeway Court,Deer Creek,IL,,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-UT; StateRegistry-NJ
+C160,Candidate,"Howmz, LLC",,3500 South Highway 40 Unit E-G,Daniel,UT,,,,,,Unknown,Check,State registry,2026-11-14,StateRegistry-UT
+C161,Out of scope,First String Space,,,Pearson,GA,,,,Commercial only,,Unknown,Not eligible,State registry,2026-11-16,StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C162,Candidate,T & R Custom,,,Ellaville,GA,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C163,Candidate,Titan Modular Systems,,162 Industrial Dr.,Alma,GA,31510,https://sunbeltmodular.com/about/sunbelt-companies/,,,,Active,Check,Website – medium,2026-12-03,StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C164,Candidate,Tiny House Container Company,,,Atlanta,GA,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C165,Out of scope,Apollo Modular Systems Inc,,2162 Industrial Blvd.,Douglas,GA,31533,https://sunbeltmodular.com/about/sunbelt-companies/,Volumetric,Commercial only,,Active,Not eligible,Website – medium,2026-12-03,StateRegistry-GA; StateRegistry-PA; StateRegistry-NJ
+C166,Candidate,ReSIA Manufacturing LLC,,,Fairburn,GA,,,,,,Unknown,Check,Original list,2026-11-16,StateRegistry-GA
+C168,Candidate,Scenic View Woodworking,,,Oak Grove,KY,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C169,Candidate,"Timber Creek, LLC",,,Bear Creek,AL,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C170,Candidate,Presidential Cottage Homes,,,Plains,GA,,,,,,Unknown,Check,Original list,2026-12-07,StateRegistry-GA
+C171,Candidate,"Southern Energy Homes, Inc. dba Giles (Clayton)",,,,,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-WI
+C172,Candidate,"Cavalier Homes, Inc. (Cavco)",,,Addison,AL,35540,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-WI
+C173,Candidate,"Module Manufacturing, LLC",,730 Superior Street,Carnegie,PA,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-PA
+C174,Candidate,PFB Manufacturing,,,Blissfield,MI,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-PA
+C175,Candidate,Rolling Acres Cabins - Factory 1,,,Munfordville,KY,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-PA
+C176,Candidate,Rolling Acres Cabins - Factory 2,,,Munfordville,KY,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-PA
+C177,Candidate,"Design Homes, Inc.",,600 N. Marquette Rd.,Prairie du Chien,WI,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C178,Candidate,"Dynamic Homes, LLC",,525 Roosevelt Ave.,Detroit Lakes,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C179,Candidate,Field Works LLC,,585 Hillside Ave SE,Pine City,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C180,Candidate,Fullerton Building Systems,,34620 250th St,Worthington,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C181,Candidate,"Homark Co., Inc.",,100 Third Street SW,Red Lake Falls,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C182,Candidate,Pinke Homes (Northwood plant),,550 34th St NE,Northwood,ND,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C183,Candidate,"ProBuild Co., LLC",,105 East 1st Ave,Osakis,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C184,Candidate,"Revolution Homes, LLC",,700 Grand Ave. #10,Hackettstown,NJ,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C185,Candidate,Riverside Building Center,,1015 S. Main St.,Lisbon,ND,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C186,Candidate,"S&S Modulars, LLC",,1430 Millville/Bridgeton Pike,Millville,NJ,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C187,Candidate,"Showcase Homes, Inc.",,11757 State Hwy 29 S.,Parkers Prairie,MN,,,,,,Unknown,Check,State registry,2026-11-16,StateRegistry-NJ
+C190,Candidate,Integrity Modular Design & Construction,,Southbridge Street,Worcester,MA,,https://www.integritymodular.com,Volumetric,SF + MF,,Unknown,Check,Original list,2026-12-07,Other
+C191,Candidate,"CSI Homes (CSI Manufacturing, Inc.)",,,Cambridge,IL,61238,,Volumetric,SF + MF,,Unknown,Check,State registry,2026-12-07,Other
+C192,Candidate,SolSource Greenbuild LLC,,5300 Doniphan Dr,Neosho,MO,64850,,,,,Unknown,Check,Original list,2026-12-07,Other
+C193,Candidate,"Pre-Fab Structures, Inc.",,907 Wedgewood Way,Atco,NJ,08004,,,,,Unknown,Check,Original list,2026-12-07,Other
+C194,Candidate,American Modular Corporation LLC,,370 South Main Street,Terryville,CT,06786,,,,,Unknown,Check,Original list,2026-12-07,Other
+C195,Candidate,"Carp Building Structures, Inc.",,210 Depot Road,Milford,CT,06460,,,,,Unknown,Check,Original list,2026-12-07,Other
+C196,Candidate,"Guaranteed Builders, Inc.",,14 West Street,East Douglas,MA,01516,,,,,Unknown,Check,Original list,2026-12-07,Other
+C197,Candidate,HomeKore Manufacturing Company,,707 Bedford Street,Bridgewater,MA,02324,,,,,Unknown,Check,Original list,2026-12-07,Other
+C198,Candidate,"American Dream Modular Homes, Inc.",,37 Appleton Street,Holyoke,MA,01040,,,,,Unknown,Check,Original list,2026-12-07,Other
+B5,Builder,Adam Berger Development LLC,,60 S Dahlia Street,Denver,CO,80246,https://www.adamberger.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B6,Builder,Apex Modular Solutions LLC.,,167 N Grand Ave,Poughkeepsie,NY,12603,https://www.apexmodulars.com/,,SF (modular + HUD),IRC + HUD,Unknown,,,,MHBA-Builder
+B7,Builder,Atlantic Building Company,,75 Taylor Ave.,Manasquan,NJ,08736,https://www.ambmodular.com/,,Single-family,State code (IRC),Unknown,,,,MHBA-Builder
+B8,Builder,Bethel Reis,,5020 Waterloo Road,Ellicott,MD,21043,,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B9,Builder,Biviano General Contracting LLC,,2183 Ocean Street,Marshfield,MA,02050,https://www.bivianocontracting.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B10,Builder,Blockhouse Residential,,46 Sheridan Ave.,Allegheny,PA,15202,https://www.blockhouseresidential.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B11,Builder,"Blue Ocean Development, Inc.",,"14101 Parke Long Ct., Ste, 205",Cantilly,VA,20151,https://www.blueoceanhouses.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B12,Builder,BrightBuilt Home,,95 Exchange Street,Portland,ME,04101,https://www.brightbuilthome.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B13,Builder,Canbury Homes Inc.,,220 Alfred Road,Sanford,ME,04073,https://www.canbury.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B14,Builder,Cedar Knolls Homes,,900 Marconi Ave,Ronkonkoma,NY,11779,http://cedarknollshomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B15,Builder,Clear Creek Homes,,2403 W Third Street,Bloomington,IN,47403,https://www.indianamodular.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B16,Builder,"Connecticut Valley Homes, LLC",,128 Boston Post Road,East Lyme,CT,06333,https://www.ctvalleyhomes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B17,Builder,Conscious Communities,,,,,,https://www.ccrehomes.com/,,Unknown,Unknown,Active,,,,MHBA-Builder
+B18,Builder,Corey's Construction,,4760 Zane A Miller Drive,Waynesboro,PA,17628,https://www.coreysconstruction.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B19,Builder,Cutting Edge Homes,,1401 21st ST # 10151,Sacramento,CA,95811,https://cuttingedgehomes.net/,,Unknown,State code (IRC),Active,,,,MHBA-Builder
+B20,Builder,D&W Homes,,91 SR 327,Jackson,OH,45640,https://dw-homes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B21,Builder,Dessau Modular LLC,,101 E Lancaster Ave Suite 309,Wayne,PA,19087,https://www.dessaumodular.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B22,Builder,EverCraft Homes,,102 Aberdeen Ct,Carrboro,NC,27510,,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B23,Builder,Finish Werks Custom Modular,,646A Main Street,Laurel,MD,20707,https://www.finishwerks.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B24,Builder,Furey Custom Homes LLC,,3519 Hadley Rd,Hadley,PA,16130,https://fureycustomhomesllc.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B25,Builder,"Gary Allen, LLC",,16 Heathcliff Road,Rumson,NJ,07760,https://www.garyallenmodularconstruction.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B26,Builder,Go Modular Homes,,294 Albion Rd.,Lincoln,RI,02865,https://gomodularhomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B27,Builder,Heritage LLC,,"124 W Capitol Avue, Suite 1882",Little Rock,AR,72201,https://everbranchgroup.com/,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B28,Builder,Hudson Valley Home Source,,2679 Route 17M,Goshen,NY,10924,https://www.hvhomesource.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B29,Builder,Impresa Modular,,204 Lutz Ave.,Martinsburg,WV,25404,http://www.impresamodular.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B30,Builder,"Kintara, LLC",,207 Chime Bell Church Road,Aiken,SC,29803,https://kintaraluxuryhomes.com/lander/,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B31,Builder,Middletown Homes,,53 Middletown Rd.,Fairmont,WV,26554,https://www.middletownhomeswv.com/,,Single-family,IRC + HUD,Active,,,,MHBA-Builder
+B32,Builder,Millbrook Modular Homes,,2255 Providence Hwy,Walpol,MA,02081,https://millbrookhomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B33,Builder,Mod-Tech Homes LLC,,"99 Derby Street, Suite 306",Hingham,MA,02043,https://www.mod-techhomes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B34,Builder,New Age Homes LLC,,33 Pond View Drive,Lebanon,ME,04027,https://newagehomesllc.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B35,Builder,Oden Development LLC,,6 Wood Acres Road,Glen Head,NY,11545,https://www.odendevelopment.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B36,Builder,Parrett Construction LLC,,"2400 East Colonial Drive, Ste 200",Orlando,FL,32803,http://cherrygap.com/,,Unknown,Unknown,Active,,,,MHBA-Builder
+B37,Builder,Pine Ridge Homes,,8- Pine Ridge Drive,Vandalia,IL,62471,https://pineridgehomes.net/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B38,Builder,Quail Creek Country in Fort Wayne Indiana,,"Quail Creek Country Subdivision, 6748 Moeller Rd",Fort Wayne,IN,46806,http://www.quailcreekcountry.com/,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B39,Builder,Quartz Properties,,"430 Lexington Street, 2nd Floor",Newton,MA,02466,https://quartzproperties.com/,,SF + MF,IRC + HUD,Active,,,,MHBA-Builder
+B40,Builder,Residential Builders,,515 Gun Road,Halethorpe,MD,21227,https://www.residentialbuildersonline.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B41,Builder,River Valley Builders LLC,,70 Paramount Road,Selinsgrove,PA,17870,https://rivervalleybuild.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B42,Builder,Rural Homes,,PO Box 4222,Telluride,CO,81435,https://ruralhomescolorado.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B43,Builder,Saratoga Modular Homes LLC,,570 Maple Avenue,Saratoga Springs,NY,12866,https://saratogamodular.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B44,Builder,Seasafe Homes,,17985 Gulf Blvd,Redington Shores,FL,33708,https://seasafehomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B45,Builder,Select Modular Homes Inc.,,1860 N. Black House Pike,Williamstown,NJ,08094,https://selectmodularinc.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B46,Builder,Shorten Homes,,1110 Scranton Carbondale Hwy,Scranton,PA,18508,https://shortenhomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B47,Builder,Sica Modular Homes,,1938 Route 37 East,Toms River,NJ,08753,https://sicahomes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B48,Builder,Silverpoint Homes,,250 University Drive,Beaver,WV,25813,https://www.silverpointhomes.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B49,Builder,"Southeastern Development Co., LLC",,P.O. Box 1252,Marion,MA,02738,https://southeasterndevelopment.net/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B50,Builder,Stanford Orion,,531 Stanford Ave.,Palo Alto,CA,94306,,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B51,Builder,"Stonybrook Home Sales of Thomasville, LLC",,6963 Lincoln Highway,Thomasville,PA,17364,https://www.stonybrook-homes.com/,,SF (modular + HUD),IRC + HUD,Active,,,,MHBA-Builder
+B52,Builder,StudioBuilt by Amherst,,202 N Gazzie Street,Cuero,TX,77954,https://studiobuilthomes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B53,Builder,Supreme Modular,,3040 South White Horse Pike,Hammonton,NJ,08037,https://suprememodular.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B54,Builder,"System Built Homes, LLC",,4610 Heartland Way,Fredericksburg,VA,22408,http://systembuilthomesva.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B55,Builder,Tennessee Modular,,PO Box 234,Pleasant Hill,TN,38578,https://systembuiltconcept.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B56,Builder,"The Home Store, LLC",,73 State Road,Whately,MA,01093,http://www.the-homestore.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B57,Builder,"The Modular Building Company, Inc.",,"110 Stone Point Drive, Unit 428",Annapolis,MD,21401,,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B58,Builder,"Timmis Group, Ltd.",,26495 Woodlore Road,Franklin,MI,48025,https://www.timmisgroup.com/lander,,Unknown,Unknown,Unknown,,,,MHBA-Builder
+B59,Builder,Valley Custom Homes Inc,,"370 Neff Ave., Suite A",Harrisonburg,VA,22801,http://valleyhomesusa.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B60,Builder,Village Homes Corporation,,1083 US Route 2,Berlin,VT,05602,https://village-homes.com/,,SF (modular + HUD),IRC + HUD,Active,,,,MHBA-Builder
+B61,Builder,Virginia Building Solutions,,137 Hospital Road,Tappahannock,VA,22560,https://vabuildingsolutions.com/,,SF + MF,State code (IRC),Active,,,,MHBA-Builder
+B62,Builder,"Zarrilli Homes, LLC",,186 Mantoloking Road,Brick,NJ,08723,https://zarrillihomes.com/,,Single-family,State code (IRC),Active,,,,MHBA-Builder
+B63,Builder,Homes by JDM Structures,,5840 Co Rd 201,Millersburg,OH,44654,https://jdm-homes.com/,,Single-family,State code (IRC),Active,Not eligible,,,StateRegistry-PA
+B64,Builder,New England Rent to Own LLC,,,Chelsea,ME,,https://www.newenglandrenttoown.com,,Single-family,State code (IRC),Active,Not eligible,,,StateRegistry-ME
+B65,Builder,Patriot Homes,,,,,,https://patriothomesusa.com/,,HUD only,HUD code,Unknown,Not eligible,,,
+B66,Builder,Michiana Modular,,2049 E. Market St,Nappanee,IN,46550,https://www.michianamodular.com/,,Single-family,State code (IRC),Active,Not eligible,,,StateRegistry-OH
+B67,Builder,Cassette,,,Los Angeles,CA,,https://www.cassettesystems.com/,,,,Unknown,,,,Other
+B68,Builder,Skender,,1330 W Fulton Market,Chicago,IL,60607,https://www.skender.com/news-media-item/skender-revolutionizes-industry-builds-integrates-design-construction-manufacturing/,,,,Unknown,Not eligible,,,Other
+B69,Builder,Woodcraft Homes Inc. (Woodcraft Quality Homes),,W5175 State Rd 21,Necedah,WI,54646,https://woodcraftqualityhomes.com/,,,,Unknown,Not eligible,,,Other
