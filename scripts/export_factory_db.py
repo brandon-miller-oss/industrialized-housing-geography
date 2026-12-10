@@ -1,6 +1,6 @@
 """Export the factory database workbook to version-controlled CSVs.
 
-    python scripts/export_factory_db.py data/private/ResidentialModular_Factory_Database_<date>.xlsx
+    python scripts/export_factory_db.py data/private/ResidentialModular_Factory_Database_<date>.xlsx  (v2 layout, 12/09/2026 onward)
 
 The Excel workbook stays the working copy (it has formulas, notes and contacts).
 This script splits it into:
@@ -27,34 +27,40 @@ from common import PROCESSED, ROOT, load_states  # noqa: E402
 PRIVATE = ROOT / "data" / "private"
 OUT = PROCESSED / "factory_db"
 
-# tab name -> (header row number in Excel, row-id prefix, output file)
+# v2 workbook (12/09/2026): permanent IDs in column A, headers on row 1.
+# output file -> (sheet, filter on the ID prefix or Registry, public row-id prefix)
 TABS = {
-    "Factories": (4, "M", "manufacturers.csv"),
-    "Candidates_to_Verify": (1, "C", "candidates_to_verify.csv"),
-    "Builders_Deployers": (4, "B", "builders_deployers.csv"),
-    "Excluded": (1, "X", "excluded.csv"),
-    "StateRegistry_CO": (1, "R", "state_registry_co.csv"),
-    "StateRegistry_MT": (1, "RMT", "state_registry_mt.csv"),
-    "StateRegistry_MI": (1, "RMI", "state_registry_mi.csv"),
-    "StateRegistry_GA": (1, "RGA", "state_registry_ga.csv"),
-    "StateRegistry_UT": (1, "RUT", "state_registry_ut.csv"),
-    "StateRegistry_NJ": (1, "RNJ", "state_registry_nj.csv"),
-    "StateRegistry_PA": (1, "RPA", "state_registry_pa.csv"),
-    "StateRegistry_ME": (1, "RME", "state_registry_me.csv"),
-    "StateRegistry_WI": (1, "RWI", "state_registry_wi.csv"),
-    "Change_Log": (None, "L", "change_log.csv"),
+    "manufacturers.csv": ("Factories", "F-", "M"),
+    "candidates_to_verify.csv": ("Leads", "C-", "C"),
+    "excluded.csv": ("Leads", "X-", "X"),
+    "builders_deployers.csv": ("Builders_Deployers", "B-", "B"),
+    "state_registry_co.csv": ("State_Registries", "CO", "R"),
+    "state_registry_mt.csv": ("State_Registries", "MT", "RMT"),
+    "state_registry_mi.csv": ("State_Registries", "MI", "RMI"),
+    "state_registry_ga.csv": ("State_Registries", "GA", "RGA"),
+    "state_registry_ut.csv": ("State_Registries", "UT", "RUT"),
+    "state_registry_nj.csv": ("State_Registries", "NJ", "RNJ"),
+    "state_registry_pa.csv": ("State_Registries", "PA", "RPA"),
+    "state_registry_me.csv": ("State_Registries", "ME", "RME"),
+    "state_registry_wi.csv": ("State_Registries", "WI", "RWI"),
+    "state_registry_iibc.csv": ("State_Registries", "IIBC", "RIIBC"),
+    "change_log.csv": ("Change_Log", None, "L"),
 }
+# formula columns were renamed in v2; map them back so the rest of the pipeline is unchanged
+RENAME = {"Survey_Contact (from Contacts)": "Survey_Contact / Contact",
+          "Last_Outreach (from Outreach_Log)": "Outreach_Date",
+          "Latest_Outreach_Entry (from Outreach_Log)": "Outreach_Notes (latest)"}
 # Columns that hold personal contact details; they go to data/private only.
 # first words that look like names but are not people (company/place words)
 NOT_NAMES = {"Inside", "Vice", "General", "Sales", "Survey", "Wrong", "Director", "Chief", "Main", "Office", "Not", "Company", "Plant"}
 # contacts named only in notes (not in a contact column)
 EXTRA_PRIVATE_NAMES = [
     'Bob Schieler', 'Brian Schieler', 'Royce Schieler', 'David Bourque', 'Scott Dennett', 'Tom Patton', 'Hanney Dao', 'James Arthur', 'Phil Andersch', 'Brandon Main', 'Don Ahern', 'Dan Hobbs', 'Darin Zaruba', 'Derek Henderson', 'Chloe Gatta', 'Chris Anderson', 'Andy Miller', 'Andrew Miller', 'Katie Hawthorne', 'Wayne Morrison', 'Clint Gooch', 'Haley Gooch', 'Marcin Borowski', 'Dawid Kisala', 'Stewart Cooper', 'Lauren Ham', 'Milton Trevino', 'Heath Hardcastle', 'Wayne Harkness', 'Edie Dillman', 'Bob Cleckner', 'Fred Teitman', 'Ryan Martorella', 'Shaun Seifert', 'Osvaldo Marchante', 'Will Gibbs', 'Peter Biddle', 'Ranse Gale', 'Brian Bahr', 'Jamie Mackay', 'Tony Martel', 'Jason Martel', 'Robert Wagoner', 'Jennifer Farley', 'Rachel Rogers', 'Darius Kuzmickas', 'Kuzmickas', 'L. Bagley', 'Bagley', 'Diskin',  # 12/08/2026 web-research contacts
-"Daniel Landsem", "Derek Huegel", "Nip Fillingham", "Tuck Fillingham", "Kelly Ward", "Michael Cheatham", "Chris McNeil", "Gerry Hatcher", "Steve Lawler", "Joe Heberling", "Tim Torpey", "Lawrence Scott", "Bill Bigelow", "Matt Kissinger", "Shawn Van Dyken", "Mike Keane", "Jeff Zimmerman", "Ron Bourque", "Kevin Harmoning", "Mike Cousineau", "James Honken", "Liz Holzer", "Elizabeth Holzer", "Terry VanWatermulen", "Clarke Drummond", "Illia Ayers", "Marquis Cofer", "Glenn Cornelius", "Natalie Grandinetti", "Craig Jackson", "Nathan Pinke", "Zach Jones", "Phil Bone", "Nicole Matonis", "Derek Dumont", "Keith Bartley", "Luke Dominique", "Steve Sagedahl", "Paul Okeson", "Jason Hausauer", "Scott Pairolero", "Matthew Winters", "Craig Folkedahl", "Ryan Johnson", "Tayelor Rufsvold", "Spencer Buchholz", "Brian Ferris", "Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
+"Daniel Landsem", "Derek Huegel", "Nip Fillingham", "Tuck Fillingham", "Kelly Ward", "Michael Cheatham", "Chris McNeil", "Gerry Hatcher", "Steve Lawler", "Joe Heberling", "Tim Torpey", "Lawrence Scott", "Bill Bigelow", "Matt Kissinger", "Shawn Van Dyken", "Mike Keane", "Jeff Zimmerman", "Ron Bourque", "Kevin Harmoning", "Mike Cousineau", "James Honken", "Liz Holzer", "Elizabeth Holzer", "Terry VanWatermulen", "Clarke Drummond", "Illia Ayers", "Marquis Cofer", "Glenn Cornelius", "Natalie Grandinetti", "Craig Jackson", "Nathan Pinke", "Zach Jones", "Phil Bone", "Nicole Matonis", "Derek Dumont", "Keith Bartley", "Luke Dominique", "Steve Sagedahl", "Paul Okeson", "Jason Hausauer", "Scott Pairolero", "Matthew Winters", "Craig Folkedahl", "Ryan Johnson", "Tayelor Rufsvold", "Spencer Buchholz", "Brian Ferris", "Kim Moriarity", "Paetra Orueta", "Dmitry Yesilevsky", "Anthony Pope", "Tony Pope", "Jamie Holmes", "James Holmes", "Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
                        "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar",
                        "Vaughan Buckley", "Paul Marban", "Kevin Light", "Libby",
                        "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman", "Paul Comino", "Jason Hannah", "Christian Evans", "Mauricio Garza", "Juan Astorga", "Mahmoud Amrouch", "Adam Cobane", "Sarah Holmes", "Kenny Holmes", "Cecil Phillips", "Alan Solon", "Abraham Taub", "Jim Papa", "Mordechai Klein", "Dylan French", "Thomas M. Saltsgiver", "Curtis Saltsgiver", "Rich Bird", "Kenneth George", "Bob Cramer", "Joel Banks", "Brad Ainslie", "Andrew Troyer", "Damon"]
-PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact"]
+PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact", "Excluded_Record_Notes"]
 OUTREACH_COLS = ["Outreach_Status", "Outreach_Date", "Survey_Contact / Contact", "Outreach_Notes (latest)"]
 
 PRODUCT = {"Volumetric": "modular_volumetric", "Panelized-Only": "panelized",
@@ -70,35 +76,45 @@ STATUS = {"YES": "active", "NO": "closed"}
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9.-]+\.[A-Za-z]{2,})?")
 
 
-def find_header(path, name):
-    """Header row = first row whose column A is a known header label (Change_Log has notes above)."""
-    raw = pd.read_excel(path, sheet_name=name, header=None, dtype=str, nrows=40)
-    for i, v in enumerate(raw.iloc[:, 0].fillna("")):
-        if v.strip() in ("Company Name", "Registry list", "Tab"):
-            return i + 1
-    raise ValueError(f"No header row found on {name}")
+_CACHE = {}
 
 
-def read_tab(path, name, header_row, prefix):
-    header_row = header_row or find_header(path, name)
-    df = pd.read_excel(path, sheet_name=name, header=header_row - 1, dtype=str)
-    df = df.dropna(how="all")
-    first = df.columns[0]
-    df = df[df[first].notna()].copy()
-    # row id = tab prefix + Excel row number, matching the outreach tracker (e.g. M162, C96)
-    df.insert(0, "row_id", [f"{prefix}{i + header_row + 1}" for i in df.index])
-    df = df[[c for c in df.columns if not str(c).startswith("Unnamed")]]
-    return df.fillna("")
+def read_sheet(path, sheet):
+    if sheet not in _CACHE:
+        df = pd.read_excel(path, sheet_name=sheet, header=0, dtype=str).rename(columns=RENAME)
+        df = df.dropna(how="all")
+        _CACHE[sheet] = df[[c for c in df.columns if not str(c).startswith("Unnamed")]].fillna("")
+    return _CACHE[sheet]
+
+
+def read_tab(path, sheet, flt, prefix):
+    df = read_sheet(path, sheet).copy()
+    if sheet == "State_Registries":
+        df = df[df["Registry"] == flt].drop(columns=["Registry"]).reset_index(drop=True)
+        df.insert(0, "row_id", [f"{prefix}{i + 2}" for i in df.index])
+        return df
+    if sheet == "Change_Log":
+        df.insert(0, "row_id", [f"{prefix}{i + 2}" for i in range(len(df))])
+        return df
+    idc = df.columns[0]
+    df = df[df[idc].str.startswith(flt)].copy()
+    # public row id keeps the old form (M101, C191, X119, B12): prefix + ID number
+    df.insert(0, "row_id", [f"{prefix}{int(v.split('-')[1])}" for v in df[idc]])
+    return df.drop(columns=[idc]).reset_index(drop=True)
 
 
 def main(path):
     path = Path(path)
     OUT.mkdir(parents=True, exist_ok=True)
     PRIVATE.mkdir(parents=True, exist_ok=True)
-    frames = {name: read_tab(path, name, hdr, prefix) for name, (hdr, prefix, fname) in TABS.items()}
+    frames = {fname: read_tab(path, sheet, flt, prefix) for fname, (sheet, flt, prefix) in TABS.items()}
+    frames["Factories"], frames["Candidates_to_Verify"] = frames["manufacturers.csv"], frames["candidates_to_verify.csv"]
+    frames["Builders_Deployers"], frames["Change_Log"] = frames["builders_deployers.csv"], frames["change_log.csv"]
     # people named as contacts stay private: collect their names so notes can be scrubbed
     NAME = re.compile(r"\b([A-Z][a-z]+(?:\s[A-Z]\.)?\s(?:[A-Z][a-z]+(?:-[A-Z][a-z]+)?|[A-Z]{2,}[a-z]*))\b")
     names = set()
+    contacts_tab = read_sheet(path, "Contacts")
+    names.update(n for n in contacts_tab["Name"].astype(str) if NAME.fullmatch(n))
     for df in frames.values():
         for col in ("Survey_Contact / Contact", "Contact"):
             if col in df.columns:
@@ -114,8 +130,8 @@ def main(path):
 
     def scrub_names(text):
         return name_re.sub("[contact]", text) if name_re is not None else text
-    for name, (hdr, prefix, fname) in TABS.items():
-        df = frames[name]
+    for fname, (sheet, flt, prefix) in TABS.items():
+        df, name = frames[fname], sheet
         public = df.drop(columns=[c for c in PRIVATE_COLS if c in df.columns])
         # notes can quote email addresses; keep those out of the committed CSVs
         public = public.apply(lambda col: col.str.replace(EMAIL, "[email]", regex=True))

@@ -78,7 +78,7 @@ M97,Factory,Modular Building Systems of PA,Custom Building Systems / Modular Bui
 M98,Factory,"Modular Solutions, Ltd",,"P.O. Box 15507, 5439 S. 43rd Avenue",Phoenix,AZ,85060,https://www.modularsolutionsltd.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,MBI-Manufacturer
 M99,Factory,Modular Steel Systems,,11 Edwards Dr,Bloomsburg,PA,17815,http://www.steelmodularsystems.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ
 M100,Factory,Modular X,,4920 3rd Avenue,Brooklyn,NY,11220,https://www.modularx.us/,Volumetric,Multifamily,State code (IRC),Active,Eligible,MBI-Manufacturer
-M101,Factory,Module Design Inc d.b.a Module,,4933 Penn Avenue,Pittsburgh,PA,15224,https://www.modulehousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-VA
+M101,Factory,Module Design Inc d.b.a Module,"Module Manufacturing, LLC (factory entity)",730 Superior Street,Carnegie,PA,15106,https://www.modulehousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-VA
 M103,Factory,Movable Roots LLC,,3163 Skyway Cir,Melbourne,FL,32934,https://www.movableroots.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,MBI-Manufacturer
 M104,Factory,"Muncy Homes, Inc.","Plant 1, Muncy Homes Division",1567 PA Route 442,Muncy,PA,17756,https://muncyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,StateRegistry-ME; StateRegistry-PA
 M105,Factory,"Muncy Homes, Inc.","Plant 2, Superior Builders, Div. Muncy Homes, Inc.",1565 PA Route 442,Muncy,PA,17756,https://superiorbuilders.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,StateRegistry-ME
@@ -138,7 +138,7 @@ M174,Factory,"Beracah Homes, Inc",,9590 Nanticoke Business Park Dr.,Greenwood,DE
 M175,Factory,Blazer Modular Construction,,945 Olney St. SE,Aumsville,OR,97325,https://www.blazermodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-NJ; StateRegistry-CO; StateRegistry-MT
 M178,Factory,"Custom Touch Homes, Inc.",,411 South East 12th St.,Madison,SD,57042,https://www.customtouchhomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-NJ
 M179,Factory,Dakota Custom Homes,,1314 Sterling Dr,Washburn,ND,58577,https://www.dakotacustomhomesnd.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-NJ; StateRegistry-MT
-M180,Factory,Atelier7 Group LLC,"Atelier7 Design + Assembly, LLC (A7DA) / Atelier 7 Architects LLC","352 University Ave SW, Suite W128 / CC05",Atlanta,GA,30310,https://atelier7llc.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-MI
+M180,Factory,Atelier7 Group LLC,"Atelier7 Design + Assembly, LLC (A7DA) / Atelier 7 Architects LLC; office 352 University Ave., Suite CC05, Atlanta, GA 30310","1524 E. Taylor Ave., Building 1",East Point,GA,30344,https://atelier7llc.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-MI
 M181,Factory,"Champion Home Builders, Inc.",Champion Homes Lillington / formerly Carolina Building Solutions,4055 US 401,Lillington,NC,27546,www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,Other
 M182,Factory,Cavco Industries,Cavco - Moultrie / formerly Destiny Homes (Destiny Industries),,Moultrie,GA,,https://www.cavcohomes.com/moultrie,Volumetric,Single-family,IRC + HUD,Active,Eligible,StateRegistry-GA
 M183,Factory,Apexx Housing Corporation,"First Home Builders, LLC (dba Apexx Housing)",,Marion,MI,,https://apexxhousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-MI
@@ -183,3 +183,4 @@ M222,Factory,Desert Made Homes,,1105 Montezuma Canyon Rd.,Monticello,UT,,"No web
 M223,Factory,Family Built Homes,,982 Rundell Rd,Gering,NE,69341-3729,https://familybuilthomes.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-MT; StateRegistry-NJ
 M224,Factory,Wolf Industries,,607 Se Eaton Blvd,Battle Ground,WA,98604,https://wolfind.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-MT
 M225,Factory,"Heritage Homes Of Nebraska, Inc",,1320 E. 7th St,Wayne,NE,68787,http://www.heritagehomesofne.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,StateRegistry-CO; StateRegistry-MT; StateRegistry-NJ
+M226,Factory,"CSI Homes (CSI Manufacturing, Inc.)",,419 E Court St,Cambridge,IL,61238,https://csihomesonline.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,Other
