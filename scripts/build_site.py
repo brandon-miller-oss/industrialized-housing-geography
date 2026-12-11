@@ -70,6 +70,9 @@ def rows(fname, kind):
         name = r.get("Company Name", "")
         if not name or "(DUPLICATE" in name.upper():
             continue
+        # factory rows labeled NOT A FACTORY were moved to Builders_Deployers (12/11/2026); list them there only
+        if kind == "Factory" and "(NOT A FACTORY" in name.upper():
+            continue
         # candidates already moved to Factories or Builders_Deployers are listed there, not twice
         pm = r.get("Possible_Match_In_Database", "")
         if kind == "Candidate" and (pm.startswith(("Added to Factories", "Added to Manufacturers")) or "copied to Builders_Deployers" in pm):
