@@ -30,7 +30,7 @@ STATES = ROOT / "data" / "reference" / "us_states_albers.json"
 ABOUT_TEMPLATE = Path(__file__).resolve().parent / "about_template.html"
 CHRIS_TEMPLATE = Path(__file__).resolve().parent / "chris_map_template.html"
 PUBLIC_COLS = ["id", "kind", "name", "aka", "street", "city", "state", "zip", "web", "build", "seg", "code",
-               "active", "eligible", "source"]
+               "active", "eligible", "why", "source"]
 
 _CITY = None
 
@@ -88,6 +88,61 @@ FOOT = ('<footer><div class="wrap"><b>Geography of Industrialized Housing</b> ·
 def chrome(html, active):
     return html.replace("__HEAD__", HEAD).replace("__NAV__", nav(active)).replace("__FOOT__", FOOT)
 
+
+# ---- public "why not eligible" note (short, no contacts, no internal process details) ----
+_PH = re.compile(r"\(?\b\d{3}\)?[\s.-]?\d{3}[\s.-]\d{4}\b")
+_EM = re.compile(r"\S+@\S+")
+_INTERNAL = re.compile(r"email|bounc|phone|website|directory|listing|search|check whether|still on|registr|\blist\b|unverified|confirm|outdated", re.I)
+def _pub_ids(t):
+    t = re.sub(r"\b(?:Factories|Leads|Candidates_to_Verify|Builders_Deployers)\s+(?=[FCXB]-\d)", "record ", t)
+    t = re.sub(r"\bF-0*(\d+)", r"M\1", t)
+    return re.sub(r"\b([CXB])-0*(\d+)", r"\1\2", t)
+
+def clean_reason(t, name=""):
+    """Short public reason: first clause of the internal match note, minus process details."""
+    t = str(t or "")
+    if re.search(r"no plant found|no factory found", t, re.I):
+        return "No factory found under this name."
+    t = re.sub(r"[;,]?\s*(copied|moved) to Excluded [CX]-\d+(; not (a survey candidate|eligible))?", "", t, flags=re.I)
+    t = re.sub(r"\s*\((best guess|sources? unverified)[^)]*\)", "", t, flags=re.I)
+    t = re.sub(r"\s*\([^)]*\bcase\b[^)]*\)", "", t)
+    t = re.sub(r"\s+per [A-Z][\w]*( and [A-Z][\w]*)?( \([^)]*\))?", "", t)
+    t = re.sub(r"Google AI search:?\s*", "", t)
+    t = re.sub(r"\s*\(?\b\d{1,2}/\d{1,2}(/\d{4})?\)?:?", "", t)
+    t = re.sub(r"^(OUT OF SCOPE|CLOSED|NOT A FIT|NOT A FACTORY)\b\s*[-–:]?\s*", "", t, flags=re.I)
+    clauses = [c.strip(" .") for c in t.split(";") if c.strip(" .") and not _INTERNAL.search(c)]
+    if not clauses:
+        return ""
+    t = clauses[0]
+    # drop a leading "Company name –"
+    m = re.match(r"^([^–]{2,60}?)\s+–\s+(.+)$", t)
+    if m and name and m.group(1).split()[0].lower().strip(",.") in name.lower():
+        t = m.group(2)
+    t = _pub_ids(_EM.sub("", _PH.sub("", t)))
+    t = re.sub(r"\s{2,}", " ", t).strip(" ;,–-")
+    if len(t) > 110:
+        t = t[:110].rsplit(" ", 1)[0].rstrip(",;–-") + "…"
+    return (t[0].upper() + t[1:] + ("" if t.endswith((".", "…", ")")) else ".")) if t else ""
+
+def rule_reason(r, kind, closed):
+    seg, code, build = r.get("Residential_Type", ""), r.get("Regulatory_Basis", ""), r.get("Build_Method", "")
+    if kind == "Builder":
+        return "Builder or dealer – doesn't run its own factory."
+    if closed:
+        return "No longer operating."
+    if r.get("Outreach_Status", "") == "Declined – do not contact":
+        return "Not included in the survey list."
+    if build == "Panelized-Only":
+        return "Builds panels, not complete modules."
+    if code == "HUD-Code" or seg == "MH-Only":
+        return "HUD-code manufactured homes only."
+    if seg == "Commercial-Only":
+        return "Commercial or other non-housing buildings only."
+    if r.get("Row_Status", "") == "Non-US":
+        return "Outside the U.S."
+    return "Not residential modular homes (e.g., tiny homes on wheels, park models, kits)."
+
+
 # public labels (internal terms stay in the workbook)
 KIND_LABEL = {"Candidate": "Being verified", "Builder": "Builder (not a factory)"}
 ELIG_LABEL = {"Check": "Being verified"}
@@ -125,7 +180,7 @@ CODE = {"IRC-Modular": "State code (IRC)", "HUD-Code": "HUD code",
 
 def rows(fname, kind):
     df = pd.read_csv(DB / fname, dtype=str).fillna("")
-    out = []
+    out, src = [], []
     for _, r in df.iterrows():
         name = r.get("Company Name", "")
         if not name or "(DUPLICATE" in name.upper():
@@ -159,7 +214,22 @@ def rows(fname, kind):
             "source": r.get("Source", ""),
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
+        src.append(r)
+    for d, r in zip(out, src):
+        if d["eligible"] in ("Eligible",) and kind == "Factory":
+            d["why"] = ""
+        else:
+            why = clean_reason(r.get("Possible_Match_In_Database", ""), d["name"]) if kind == "Candidate" else ""
+            if d["kind"] == "Duplicate" and not why:
+                why = "Duplicate of another record."
+            if len(why) < 12 or (d["kind"] == "Duplicate" and "uplicate" not in why):
+                why = rule_reason(r, kind, d["active"] == "Closed")
+            d["why"] = why
+    ov_f = ROOT / "data" / "reference" / "public_reasons.csv"  # hand-written short reasons (override the automatic ones)
+    ov = dict(pd.read_csv(ov_f, dtype=str)[["id", "reason"]].values) if ov_f.exists() else {}
     for d in out:
+        if d["id"] in ov and d.get("why"):
+            d["why"] = ov[d["id"]]
         d["kind"] = KIND_LABEL.get(d["kind"], d["kind"])
         d["eligible"] = ELIG_LABEL.get(d["eligible"], d["eligible"])
         if kind == "Builder":

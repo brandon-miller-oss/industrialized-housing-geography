@@ -119,6 +119,7 @@ function render(){
       const web=r.web?`<a href="${esc(/^https?:/.test(r.web)?r.web:"https://"+r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\//,""))}</a>`:"—";
       h+=`<tr class="detail"><td colspan="${cols.length}"><dl>
       ${r.aka?`<dt>Also known as</dt><dd>${esc(r.aka)}</dd>`:""}
+      ${r.why?`<dt>${r.eligible==="Eligible"?"Note":"Why not eligible"}</dt><dd>${esc(r.why)}</dd>`:""}
       <dt>Address</dt><dd>${esc([r.street,r.city,[r.state,r.zip].filter(Boolean).join(" ")].filter(Boolean).join(", "))||"—"}</dd>
       <dt>Website</dt><dd>${web}</dd><dt>Record</dt><dd>${esc(r.kind)} · ${esc(r.eligible||"—")} · status ${esc(r.active||"—")}</dd>
       <dt>Sources</dt><dd>${esc(r.source)||"—"}</dd><dt>Record ID</dt><dd>${esc(r.id)}</dd></dl></td></tr>`}
@@ -138,7 +139,7 @@ $("#q").addEventListener("input",e=>{st.q=e.target.value;st.page=1;render()});
 [["#fst","state"],["#fb","b"],["#fs","s"],["#fc","c"],["#fk","k"]].forEach(([s,k])=>$(s).addEventListener("change",e=>{st[k]=e.target.value;st.page=1;st.open=null;render()}));
 $("#reset").onclick=()=>{Object.assign(st,{q:"",state:"",b:"",s:"",c:"",k:"",page:1,open:null});$("#q").value="";setE("Eligible")};
 $("#dl").onclick=()=>{
-  const cols=[["Record ID","id"],["Record","kind"],["Survey","eligible"],["Company","name"],["Also known as","aka"],["Street","street"],["City","city"],["State","state"],["Zip","zip"],["Website","web"],["Build method","build"],["Housing type","seg"],["Building code","code"],["Status","active"],["Sources","source"]];
+  const cols=[["Record ID","id"],["Record","kind"],["Survey","eligible"],["Company","name"],["Also known as","aka"],["Street","street"],["City","city"],["State","state"],["Zip","zip"],["Website","web"],["Build method","build"],["Housing type","seg"],["Building code","code"],["Status","active"],["Why not eligible","why"],["Sources","source"]];
   const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
   const csv="﻿"+[cols.map(c=>c[0]).join(",")].concat(filtered().map(r=>cols.map(c=>q(r[c[1]])).join(","))).join("\r\n");
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=(st.e==="Eligible"?"modular_factories_eligible":st.e?"modular_records_not_eligible":"modular_factory_database_all")+".csv";document.body.append(a);a.click();a.remove();
