@@ -89,7 +89,6 @@ M98,Factory,"Modular Solutions, Ltd",,"P.O. Box 15507, 5439 S. 43rd Avenue",Phoe
 M99,Factory,Modular Steel Systems,,11 Edwards Dr,Bloomsburg,PA,17815,http://www.steelmodularsystems.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-NJ
 M100,Factory,Modular X,,4920 3rd Avenue,Brooklyn,NY,11220,https://www.modularx.us/,Volumetric,Multifamily,State code (IRC),Active,Eligible,,MBI-Manufacturer
 M101,Factory,Module Design Inc d.b.a Module,"Module Manufacturing, LLC (factory entity)",730 Superior Street,Carnegie,PA,15106,https://www.modulehousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer; StateRegistry-PA; StateRegistry-VA
-M102,Factory,Morgan Buildings,,"1651 N Glenville Dr., Suite 214",Richardson,TX,75081,https://morganusa.com/,Volumetric,Single-family,Unknown,Active,Not eligible,"Not residential modular homes (e.g., tiny homes on wheels, park models, kits).",MBI-Manufacturer
 M103,Factory,Movable Roots LLC,,3163 Skyway Cir,Melbourne,FL,32934,https://www.movableroots.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MBI-Manufacturer
 M104,Factory,"Muncy Homes, Inc.","Plant 1, Muncy Homes Division",1567 PA Route 442,Muncy,PA,17756,https://muncyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-ME; StateRegistry-PA
 M105,Factory,"Muncy Homes, Inc.","Plant 2, Superior Builders, Div. Muncy Homes, Inc.",1565 PA Route 442,Muncy,PA,17756,https://superiorbuilders.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-ME
@@ -162,7 +161,7 @@ M181,Factory,"Champion Home Builders, Inc.",Champion Homes Lillington / formerly
 M182,Factory,Cavco Industries,Cavco - Moultrie / formerly Destiny Homes (Destiny Industries),,Moultrie,GA,,https://www.cavcohomes.com/moultrie,Volumetric,Single-family,IRC + HUD,Active,Eligible,,StateRegistry-GA
 M183,Factory,Apexx Housing Corporation,"First Home Builders, LLC (dba Apexx Housing)",,Marion,MI,,https://apexxhousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-MI
 M184,Factory,General Housing Corporation,General Housing - West Plant (MI approval #276),4644 Fraser Rd,Bay City,MI,48706,https://genhouse.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-MI
-M185,Factory,Mustard Seed Tiny Homes LLC,,,Buford,GA,,https://mustardseedtinyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Not eligible,"Not residential modular homes (e.g., tiny homes on wheels, park models, kits).",StateRegistry-MI; StateRegistry-GA
+M185,Factory,Mustard Seed Tiny Homes LLC,,,Buford,GA,,https://mustardseedtinyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-MI; StateRegistry-GA
 M186,Factory,Azure Printed Homes,Azure Printed Homes - Gardena (HQ/factory),18101 S Figueroa St,Gardena,CA,90248,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other
 M187,Factory,Azure Printed Homes,Azure Printed Homes - Denver (Montbello),,Denver,CO,,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other
 M188,Factory,Northstar Systembuilt LLC,Redwood Falls plant (corporate),203 Industrial Drive,Redwood Falls,MN,56283,https://northstarsb.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other; StateRegistry-CO; StateRegistry-MT; StateRegistry-NJ
@@ -416,3 +415,4 @@ B77,Builder (not a factory),Sunbelt Modular,,"3033 N Central Ave, Suite 300",Pho
 B78,Builder (not a factory),"Guaranteed Builders, Inc.",,14 West Street,East Douglas,MA,01516,,,,,Unknown,Not eligible,Builder or dealer – doesn't run its own factory.,Other
 B79,Builder (not a factory),VBC Manufacturing,,6128 Ridge Ave,Philadelphia,PA,19128,https://www.vbc.co/,,Multifamily,State code (IRC),Active,Not eligible,Builder or dealer – doesn't run its own factory.,StateRegistry-PA; MBI-Manufacturer
 B80,Builder (not a factory),"S&S Modulars, LLC",,1430 Millville/Bridgeton Pike,Millville,NJ,,,,,,Unknown,Not eligible,Builder or dealer – doesn't run its own factory.,StateRegistry-NJ
+B81,Builder (not a factory),Morgan Buildings,,"1651 N Glenville Dr., Suite 214",Richardson,TX,75081,https://morganusa.com/,,Single-family,Unknown,Active,Not eligible,Builder or dealer – doesn't run its own factory.,MBI-Manufacturer

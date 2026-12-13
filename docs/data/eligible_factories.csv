@@ -143,6 +143,7 @@ M181,Factory,"Champion Home Builders, Inc.",Champion Homes Lillington / formerly
 M182,Factory,Cavco Industries,Cavco - Moultrie / formerly Destiny Homes (Destiny Industries),,Moultrie,GA,,https://www.cavcohomes.com/moultrie,Volumetric,Single-family,IRC + HUD,Active,Eligible,,StateRegistry-GA
 M183,Factory,Apexx Housing Corporation,"First Home Builders, LLC (dba Apexx Housing)",,Marion,MI,,https://apexxhousing.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-MI
 M184,Factory,General Housing Corporation,General Housing - West Plant (MI approval #276),4644 Fraser Rd,Bay City,MI,48706,https://genhouse.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-MI
+M185,Factory,Mustard Seed Tiny Homes LLC,,,Buford,GA,,https://mustardseedtinyhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-MI; StateRegistry-GA
 M186,Factory,Azure Printed Homes,Azure Printed Homes - Gardena (HQ/factory),18101 S Figueroa St,Gardena,CA,90248,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other
 M187,Factory,Azure Printed Homes,Azure Printed Homes - Denver (Montbello),,Denver,CO,,https://www.azureprintedhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other
 M188,Factory,Northstar Systembuilt LLC,Redwood Falls plant (corporate),203 Industrial Drive,Redwood Falls,MN,56283,https://northstarsb.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other; StateRegistry-CO; StateRegistry-MT; StateRegistry-NJ
