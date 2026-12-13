@@ -1,6 +1,8 @@
 """Build the public, read-only factory database web page (for GitHub Pages).
 
-    python scripts/build_site.py            # -> output/site/index.html + map.html
+    python scripts/build_site.py   # -> output/site/index.html (map), database.html, about.html
+
+index.html is the CHRIS-styled map (chris-map.html is a copy for old links; map.html redirects to it).
 
 Reads the committed, contact-free CSVs in data/processed/factory_db/ and writes ONE
 self-contained HTML file with the data embedded. Nothing personal goes in: no emails,
@@ -21,7 +23,7 @@ from albers import project  # noqa: E402
 from common import OUTPUT, PROCESSED, ROOT  # noqa: E402
 
 DB = PROCESSED / "factory_db"
-TEMPLATE = Path(__file__).resolve().parent / "site_template.html"
+TEMPLATE = Path(__file__).resolve().parent / "database_template.html"
 MAP_TEMPLATE = Path(__file__).resolve().parent / "map_template.html"
 MAP = ROOT / "data" / "reference" / "us_map_albers.json"
 STATES = ROOT / "data" / "reference" / "us_states_albers.json"
@@ -31,6 +33,64 @@ PUBLIC_COLS = ["id", "kind", "name", "aka", "street", "city", "state", "zip", "w
                "active", "eligible", "source"]
 
 _CITY = None
+
+# ---- shared page chrome (CHRIS / du.edu styling) ----
+HEAD = """<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--crimson:#BA0C2F;--ink:#000;--text:#525252;--link:#375060;--gray:#F4F4F4;--dark:#18171E;--line:#D1D1D2;--bg:#FEFEFE}
+*{box-sizing:border-box}
+body{margin:0;font-family:"neue-haas-unica","Neue Haas Unica","Inter","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);font-size:18px;line-height:1.5}
+a{color:var(--link);font-weight:500}
+.wrap{max-width:1200px;margin:0 auto}
+main{padding:36px 22px 50px}
+.util{background:#000;color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:stretch}
+.util span{padding:14px 18px}.util .r{background:var(--crimson)}
+.sechead{border-bottom:1px solid var(--line);background:#fff}
+.sechead .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px 22px}
+.mark{display:flex;flex-direction:column;line-height:1.15;color:#000;text-decoration:none}.mark small{font-size:13px;font-weight:500}.mark b{font-size:18px;font-weight:700}
+nav.site{display:flex;flex-wrap:wrap;gap:4px}
+nav.site a{color:#000;font-size:15px;font-weight:700;text-decoration:none;padding:10px 14px;border-bottom:3px solid transparent}
+nav.site a:hover{color:var(--crimson)}nav.site a.on{border-bottom-color:var(--crimson);color:var(--crimson)}
+h1{color:#000;font-weight:800;font-size:38px;line-height:1.1;margin:0 0 22px}
+.rule{width:80px;height:8px;background:var(--crimson);margin:0 0 28px}
+h2{color:#000;font-weight:700;font-size:28px;line-height:1.2;margin:40px 0 18px}
+h3{color:#000;font-weight:700;font-size:17px;margin:0 0 10px;letter-spacing:.02em;text-transform:uppercase}
+p{margin:0 0 18px}.lead{max-width:860px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;margin:26px 0 30px;background:var(--line)}
+.stat{background:var(--gray);padding:22px 22px 18px}.stat b{display:block;color:#000;font-size:40px;font-weight:800;line-height:1}
+.stat span{display:block;margin-top:8px;font-size:15px}
+.controls label{display:block;font-size:13px;font-weight:700;color:#000;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+select{font:inherit;font-size:16px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:0;background:#fff;color:#000}
+.btn{font:inherit;font-size:16px;font-weight:700;border:0;border-radius:0;background:var(--crimson);color:#fff;padding:14px 20px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:#8E0A24}.btn.ghost{background:#000}.btn.ghost:hover{background:#333}
+a.btn{color:#fff}
+footer{background:var(--dark);color:#fff;margin-top:40px}footer .wrap{padding:26px 22px;font-size:14px;line-height:1.6}footer a{color:#fff}
+body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed main{padding:16px}
+@media (max-width:700px){h1{font-size:30px}.util{font-size:11px}.util span{padding:10px 12px}nav.site a{padding:8px 10px;font-size:14px}}
+</style>"""
+
+PAGES = [("index.html", "Map"), ("database.html", "Factory database"), ("about.html", "About the data")]
+
+
+def nav(active):
+    links = "".join(f'<a href="{h}"{" class=on aria-current=page" if h == active else ""}>{t}</a>' for h, t in PAGES)
+    return ('<div class="util"><span>University of Denver</span><span class="r">Center for Housing Research and Innovative Solutions</span></div>\n'
+            '<div class="sechead"><div class="wrap"><a class="mark" href="index.html"><small>Center for</small><b>Housing Research and Innovative Solutions</b></a>'
+            f'<nav class="site" aria-label="Site">{links}</nav></div></div>')
+
+
+FOOT = ('<footer><div class="wrap"><b>Geography of Industrialized Housing</b> · Center for Housing Research and Innovative Solutions (CHRIS), University of Denver<br>'
+        'Map and database created and maintained by Brandon Miller, Graduate Research Associate · <a href="mailto:Brandon.miller65@du.edu">Brandon.miller65@du.edu</a>'
+        ' · <a href="index.html">Map</a> · <a href="database.html">Factory database</a> · <a href="about.html">About the data</a></div></footer>')
+
+
+def chrome(html, active):
+    return html.replace("__HEAD__", HEAD).replace("__NAV__", nav(active)).replace("__FOOT__", FOOT)
+
+# public labels (internal terms stay in the workbook)
+KIND_LABEL = {"Candidate": "Being verified", "Builder": "Builder (not a factory)"}
+ELIG_LABEL = {"Check": "Being verified"}
 
 
 def locate(zip_code, city, state):
@@ -80,10 +140,11 @@ def rows(fname, kind):
         if r.get("US_Based", "") == "NO":
             continue
         closed = "(CLOSED)" in name.upper() or r.get("Active", "") == "NO"
+        dup = kind == "Candidate" and (r.get("Stage", "") == "Duplicate" or r.get("Outreach_Status", "") == "Duplicate")
         out.append({
             # closed candidates are not "to verify" any more: list them as Closed
             # verified candidates leave the "to verify" list: Closed, or Out of scope (panelized/commercial/not a fit)
-            "id": r["row_id"], "kind": ("Closed" if closed else "Out of scope" if (r.get("Row_Status", "") == "Out of Scope" or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only") else kind) if kind == "Candidate" else kind,
+            "id": r["row_id"], "kind": "Duplicate" if dup else ("Closed" if closed else "Out of scope" if (r.get("Row_Status", "") == "Out of Scope" or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only") else kind) if kind == "Candidate" else kind,
             "name": name.replace(" (CLOSED)", ""),
             "aka": r.get("Factory Name / Formerly Known As", ""),
             "street": r.get("Street Address", ""), "city": r.get("City", ""),
@@ -93,12 +154,15 @@ def rows(fname, kind):
             "seg": SEG.get(r.get("Residential_Type", ""), r.get("Residential_Type", "")),
             "code": CODE.get(r.get("Regulatory_Basis", ""), r.get("Regulatory_Basis", "")),
             "active": "Closed" if closed else {"YES": "Active", "UNKNOWN": "Unknown"}.get(r.get("Active", ""), "Unknown"),
-            "review": r.get("Row_Status", ""),
             # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
-            "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
+            "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if dup or closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
             "source": r.get("Source", ""),
             "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
+    for d in out:
+        d["kind"] = KIND_LABEL.get(d["kind"], d["kind"])
+        d["eligible"] = ELIG_LABEL.get(d["eligible"], d["eligible"])
+        d.pop("review", None)  # internal data-review flag: not published
     return out
 
 
@@ -106,55 +170,54 @@ def main():
     data = rows("manufacturers.csv", "Factory") + rows("candidates_to_verify.csv", "Candidate") \
         + rows("builders_deployers.csv", "Builder")
     log = pd.read_csv(DB / "change_log.csv", dtype=str)
-    meta = {"updated": pd.read_csv(PROCESSED / "plants_modular.csv", dtype=str)["export_date"].max(),
-            "edits": int(len(log))}
     dest = OUTPUT / "site"
     dest.mkdir(parents=True, exist_ok=True)
 
-    def embed(template, obj):
-        payload = json.dumps(obj, separators=(",", ":")).replace("</", "<\\/")
-        return template.read_text().replace("__DATA__", payload)
-
-    # index.html: the searchable database (no map)
-    table = [{k: v for k, v in d.items() if k != "xy"} for d in data]
-    (dest / "index.html").write_text(embed(TEMPLATE, {"rows": table, "meta": meta}))
-
-    # map.html: survey-eligible, active factories only, with SF / MF layers
     usmap = json.loads(MAP.read_text())
-    # rows held off the map (eligible, but no plant address yet); see data/reference/map_hold.csv
+    states = json.loads(STATES.read_text()) if STATES.exists() else {}
     hold_f = MAP.parent / "map_hold.csv"
     hold = set(pd.read_csv(hold_f, dtype=str)["row_id"]) if hold_f.exists() else set()
-    eligible = [d for d in data if d["kind"] == "Factory" and d["eligible"] == "Eligible"
-                and d["active"] != "Closed" and d["id"] not in hold]
-    states = json.loads(STATES.read_text()) if STATES.exists() else {}
-    (dest / "map.html").write_text(embed(MAP_TEMPLATE, {"rows": eligible, "meta": meta,
-                                                        "map": {"land": usmap["land"], "borders": usmap["borders"],
-                                                                "states": states}}))
-    # CHRIS-styled version of the map for the du.edu/center-for-housing site
-    if CHRIS_TEMPLATE.exists():
-        (dest / "chris-map.html").write_text(embed(CHRIS_TEMPLATE, {"rows": eligible, "meta": meta,
-                                                                  "map": {"land": usmap["land"], "borders": usmap["borders"],
-                                                                          "states": states}}))
-    # public downloads (no contacts): the full public database and the map's eligible list
+    all_eligible = [d for d in data if d["kind"] == "Factory" and d["eligible"] == "Eligible" and d["active"] != "Closed"]
+    mapped = [d for d in all_eligible if d["id"] not in hold]
+    # ONE set of headline numbers, shared by every page
+    meta = {"updated": pd.read_csv(PROCESSED / "plants_modular.csv", dtype=str)["export_date"].max(),
+            "edits": int(len(log)),
+            "eligible": len(all_eligible),
+            "states": len({d["state"] for d in all_eligible if d["state"]}),
+            "mf": sum(1 for d in all_eligible if d["seg"] in ("Multifamily", "SF + MF"))}
+
+    def embed(template, obj, active):
+        payload = json.dumps(obj, separators=(",", ":")).replace("</", "<\\/")
+        return chrome(template.read_text(), active).replace("__DATA__", payload)
+
+    # index.html: the map (home page); chris-map.html kept as a copy so old links and embeds work
+    mapobj = {"rows": mapped, "meta": meta, "map": {"land": usmap["land"], "borders": usmap["borders"], "states": states}}
+    home = embed(CHRIS_TEMPLATE, mapobj, "index.html")
+    (dest / "index.html").write_text(home)
+    (dest / "chris-map.html").write_text(home)
+    # map.html retired: forward old links (keeps ?embed=1)
+    (dest / "map.html").write_text('<!doctype html><meta charset="utf-8"><title>Moved</title>'
+                                   '<script>location.replace("index.html"+location.search+location.hash)</script>'
+                                   '<meta http-equiv="refresh" content="0; url=index.html"><a href="index.html">The map has moved here.</a>')
+    # database.html: searchable list (eligible factories by default; all records behind a switch)
+    table = [{k: v for k, v in d.items() if k != "xy"} for d in data]
+    names = {k: v.get("n", k) for k, v in states.items()}
+    (dest / "database.html").write_text(embed(TEMPLATE, {"rows": table, "meta": meta, "stateNames": names}, "database.html"))
+
+    # public downloads (no contacts)
     (dest / "data").mkdir(exist_ok=True)
     pd.DataFrame(table)[PUBLIC_COLS].to_csv(dest / "data" / "factory_database_public.csv", index=False)
-    pd.DataFrame([{k: d.get(k, "") for k in PUBLIC_COLS} for d in eligible]).to_csv(
+    pd.DataFrame([{k: d.get(k, "") for k in PUBLIC_COLS} for d in all_eligible]).to_csv(
         dest / "data" / "eligible_factories.csv", index=False)
-    # about / methodology page
     if ABOUT_TEMPLATE.exists():
-        stats = {"eligible": len(eligible), "rows": len(data),
-                 "factories": sum(1 for d in data if d["kind"] == "Factory"),
-                 "candidates": sum(1 for d in data if d["kind"] == "Candidate"),
-                 "builders": sum(1 for d in data if d["kind"] == "Builder"),
-                 "states": len({d["state"] for d in eligible if d["state"]}),
-                 "confirmed": 0,
+        stats = {"eligible": meta["eligible"], "rows": len(data), "states": meta["states"],
                  "updated": meta["updated"], "edits": meta["edits"]}
-        html = ABOUT_TEMPLATE.read_text()
+        html = chrome(ABOUT_TEMPLATE.read_text(), "about.html")
         for k, v in stats.items():
             html = html.replace("{{" + k + "}}", str(v))
         (dest / "about.html").write_text(html)
-    print(f"map.html: {len(eligible)} eligible factories ({sum(1 for d in eligible if d['xy'])} placed)")
-    print(f"index.html: {len(data)} rows -> {dest}")
+    print(f"eligible {meta['eligible']} in {meta['states']} states ({len(mapped)} on the map, {sum(1 for d in mapped if d['xy'])} placed); "
+          f"database.html {len(data)} records -> {dest}")
 
 
 if __name__ == "__main__":

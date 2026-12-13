@@ -151,11 +151,13 @@ python scripts/build_db.py --states-shp data/raw/cb_2023_us_state_20m.zip
    `docs/` automatically whenever `data/processed/` changes, runs the privacy check, and commits the pages,
    so uploading the new CSVs alone is enough.
 
-Pages: `docs/index.html` (searchable database), `docs/map.html` (eligible factories, with filters, state
-shading and a state summary), `docs/about.html` (sources, scope, verification levels, citation, embed code).
-Each record shows an evidence level (Confirmed by company / Website high-medium-low / State registry /
-Original list) and a last-verified date.
+Pages (all in the CHRIS / du.edu style, with one shared header and one set of headline numbers):
+`docs/index.html` (home: map of survey-eligible factories, with filters, state shading and a state summary),
+`docs/database.html` (searchable list; opens on eligible factories, with an "All records" switch for leads,
+builders, closed, out-of-scope and duplicate records; 50 rows per page) and `docs/about.html` (sources, scope,
+privacy, citation, embed code). `docs/chris-map.html` is a copy of the home page and `docs/map.html` forwards
+to it, so older links and embeds keep working.
 
-Embed the map: `<iframe src="https://brandon-miller-oss.github.io/industrialized-housing-geography/map.html?embed=1" width="100%" height="820" style="border:0"></iframe>`
+Embed the map: `<iframe src="https://brandon-miller-oss.github.io/industrialized-housing-geography/?embed=1" width="100%" height="820" style="border:0"></iframe>`
 
-CHRIS-styled map for du.edu/center-for-housing: `docs/chris-map.html` (embed with `chris-map.html?embed=1`).
+Local rebuild: `python scripts/build_site.py` then copy `output/site/*.html` and `output/site/data/*.csv` into `docs/`.

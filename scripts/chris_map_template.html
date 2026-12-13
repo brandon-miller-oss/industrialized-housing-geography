@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where Modular Homes Are Built | CHRIS</title>
+__HEAD__
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -71,8 +72,7 @@ body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed m
 </style>
 </head>
 <body>
-<div class="util"><span>University of Denver</span><span class="r">Center for Housing Research and Innovative Solutions</span></div>
-<div class="sechead"><div class="wrap"><div class="mark"><small>Center for</small><b>Housing Research and Innovative Solutions</b></div></div></div>
+__NAV__
 <main class="wrap">
 <h1>Where Modular Homes Are Built</h1>
 <div class="rule"></div>
@@ -97,7 +97,7 @@ body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed m
 <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset map" title="Reset">⟲</button></div>
 <div class="scale" id="scale"></div>
 </div>
-<p class="note">Each dot is a factory at its ZIP code; numbered dots hold several factories. Click a dot for details, or click a state to filter. Scroll or use + / − to zoom and drag to pan.</p>
+<p class="note">Each dot is a factory at its ZIP code; numbered dots hold several factories. Click a dot for details, or click a state to filter. Scroll or use + / − to zoom and drag to pan.<span id="offmap"></span></p>
 </div>
 <aside>
 <div class="panel" id="card" aria-live="polite"></div>
@@ -110,11 +110,10 @@ body.embed .util,body.embed .sechead,body.embed footer{display:none}body.embed m
 <div class="about">
 <div><h3>What is included</h3><p>U.S. factories that ship complete volumetric modules for homes built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Duplexes count as single-family.</p><p>Not included: HUD-code-only plants, RV and park models, tiny homes on wheels, kits, panelized-only and commercial-only plants, and factories outside the U.S.</p></div>
 <div><h3>Where it comes from</h3><p>State modular program lists, industry directories, company websites and news, and direct replies from the companies.</p></div>
-<div><h3>How to use it</h3><p>Filter by state, build method, building code or verification level, then download the map or the list. Dots sit at the factory's ZIP code, not its exact address.</p><p><a class="btn" href="about.html" style="color:#fff">Full methodology</a></p></div>
+<div><h3>How to use it</h3><p>Filter by state, build method or building code, then download the map or the list. Dots sit at the factory's ZIP code, not its exact address. To search every factory by name, use the <a href="database.html">factory database</a>.</p><p><a class="btn" href="about.html" style="color:#fff">Full methodology</a></p></div>
 </div>
 </main>
-<footer><div class="wrap"><b>Geography of Industrialized Housing</b> · Center for Housing Research and Innovative Solutions (CHRIS), University of Denver<br>
-Map and database created and maintained by Brandon Miller, Graduate Research Associate · <a href="mailto:Brandon.miller65@du.edu">Brandon.miller65@du.edu</a> · <a href="index.html">Searchable database</a></div></footer>
+__FOOT__
 <script>
 const D=__DATA__;
 const R=D.rows,$=s=>document.querySelector(s),NS="http://www.w3.org/2000/svg",W=975,H=610,svg=$("#map");
@@ -246,10 +245,10 @@ function shadeStates(rows){
   const zero=list.filter(x=>!x[1]).map(x=>x[0]);
   $("#none").textContent=zero.length?"No factories shown in: "+zero.join(", "):"";
 }
-(function(){const st=new Set(R.map(r=>r.state).filter(Boolean)),
-  mf=R.filter(r=>SEG(r).includes("mf")).length;
-  $("#stats").innerHTML=[[R.length,"factories building modular homes"],[st.size,"states with a factory"],[mf,"build apartments and other multifamily"]]
-   .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("")})();
+(function(){
+  $("#stats").innerHTML=[[D.meta.eligible,"survey-eligible factories"],[D.meta.states,"states with an eligible factory"],[D.meta.mf,"eligible factories that build multifamily"]]
+   .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+  const off=D.meta.eligible-R.length;if(off>0)$("#offmap").textContent=" "+off+(off===1?" eligible factory isn't":" eligible factories aren't")+" on the map yet because the plant address isn't known.";})();
 render();
 </script>
 </body>

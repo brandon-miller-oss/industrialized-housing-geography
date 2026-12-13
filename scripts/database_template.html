@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Factory Database | CHRIS</title>
+__HEAD__
+<style>
+.controls{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:14px;background:var(--gray);padding:18px;margin-bottom:2px}
+.controls input{font:inherit;font-size:16px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:0;background:#fff;color:#000}
+.viewbar{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;background:var(--gray);padding:0 18px 16px}
+.seg{display:inline-flex;border:1px solid #000}
+.seg button{font:inherit;font-size:15px;font-weight:700;border:0;background:#fff;color:#000;padding:9px 16px;cursor:pointer}
+.seg button.on{background:#000;color:#fff}
+.viewbar select{width:auto;min-width:220px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 10px;font-size:15px}
+.bar .acts{display:flex;gap:10px}
+.btn.sm{padding:9px 14px;font-size:15px}.btn.ghost{background:#000}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);background:#fff}
+table.db{border-collapse:collapse;width:100%;min-width:780px;font-size:15px}
+table.db th,table.db td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.db th{position:sticky;top:0;z-index:1;background:#000;color:#fff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;white-space:nowrap}
+table.db th:hover{background:var(--crimson)}
+table.db th .ar{opacity:.7;margin-left:4px}
+table.db tbody tr.r{cursor:pointer}table.db tbody tr.r:hover td{background:#FBF3F4}
+table.db td.nm{font-weight:700;color:#000}
+.tag{display:inline-block;padding:2px 9px;font-size:13px;font-weight:700;white-space:nowrap}
+.tag.ok{background:#E6F2EA;color:#1E6B3A}.tag.no{background:#F6E3E6;color:#9B0A27}.tag.mid{background:#F5EFDC;color:#7A6326}.tag.gr{background:var(--gray);color:var(--text)}
+tr.detail td{background:var(--gray);cursor:default}
+tr.detail dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:4px 0}
+tr.detail dt{font-weight:700;color:#000;font-size:14px}tr.detail dd{margin:0;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:16px 0 0}
+.pager button{font:inherit;font-size:15px;min-width:40px;padding:8px 10px;border:1px solid var(--line);background:#fff;color:#000;cursor:pointer}
+.pager button.on{background:var(--crimson);border-color:var(--crimson);color:#fff;font-weight:700}
+.pager button:disabled{opacity:.4;cursor:default}
+.empty{padding:30px;text-align:center}
+.defs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);margin-top:8px}
+.defs div{background:#fff;padding:22px}.defs p{font-size:16px}
+@media (max-width:1000px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.controls .q{grid-column:1/-1}.defs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.controls{grid-template-columns:minmax(0,1fr)}.viewbar select{width:100%}}
+</style>
+</head>
+<body>
+__NAV__
+<main class="wrap">
+<h1>Factory Database</h1>
+<div class="rule"></div>
+<p class="lead">Search the U.S. factories that build homes in volumetric modules to state building code. The list opens on the factories eligible for the Center's national survey of modular housing manufacturers; switch to <b>All records</b> to also see possible factories still being verified, builders that use modular construction but don't run a factory, and companies that are closed or out of scope. <span id="upd"></span></p>
+<div class="stats" id="stats"></div>
+<div class="controls">
+<div class="q"><label for="q">Search</label><input id="q" type="search" placeholder="Company, city or state"></div>
+<div><label for="fst">State</label><select id="fst"><option value="">All states</option></select></div>
+<div><label for="fb">Build method</label><select id="fb"><option value="">All build methods</option></select></div>
+<div><label for="fs">Housing type</label><select id="fs"><option value="">All housing types</option></select></div>
+<div><label for="fc">Building code</label><select id="fc"><option value="">All codes</option></select></div>
+</div>
+<div class="viewbar">
+<div class="seg" role="group" aria-label="Records shown"><button type="button" id="velig" class="on">Eligible factories</button><button type="button" id="vall">All records</button></div>
+<select id="fk" aria-label="Record type" hidden><option value="">All record types</option></select>
+</div>
+<div class="bar"><span id="count" aria-live="polite"></span><span class="acts"><button type="button" class="btn sm ghost" id="reset">Clear filters</button><button type="button" class="btn sm" id="dl">Download CSV</button></span></div>
+<div class="tablewrap"><table class="db"><thead><tr id="thr"></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="pager" id="pager"></div>
+<h2>Reading the table</h2>
+<div class="defs">
+<div><h3>Eligible factory</h3><p>A U.S. plant that ships complete volumetric modules for homes built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Duplexes count as single-family.</p></div>
+<div><h3>Other records</h3><p><b>Being verified</b>: a possible factory we haven't confirmed yet. <b>Builder (not a factory)</b>: a builder, dealer or developer that uses modular homes. <b>Closed</b>, <b>Out of scope</b> (HUD-only, panelized, commercial, RV/tiny homes, kits) and <b>Duplicate</b> records are kept so the list is complete. None of these are eligible.</p></div>
+<div><h3>Good to know</h3><p>Click a row for the address, website and sources. Research is ongoing and figures will change. Contact details are kept private and are not published.</p><p><a class="btn sm" href="about.html" style="color:#fff">Full methodology</a></p></div>
+</div>
+</main>
+__FOOT__
+<script>
+const D=__DATA__;
+const R=D.rows,$=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STN=D.stateNames||{};
+const PAGE=50;
+const isElig=r=>r.kind==="Factory"&&r.eligible==="Eligible";
+let st={q:"",state:"",b:"",s:"",c:"",k:"",all:false,sort:"name",dir:1,open:null,page:1};
+$("#upd").textContent="Updated "+(D.meta.updated||"")+".";
+const E=R.filter(isElig);
+// headline numbers: the same ones the map shows
+$("#stats").innerHTML=[[D.meta.eligible,"survey-eligible factories"],[D.meta.states,"states with an eligible factory"],[D.meta.mf,"eligible factories that build multifamily"],[R.length,"records in all, including builders and leads"]]
+  .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+function fill(sel,vals,label){sel.querySelectorAll("option:not(:first-child)").forEach(o=>o.remove());vals.forEach(([v,t])=>{const o=document.createElement("option");o.value=v;o.textContent=t||v;sel.append(o)})}
+function options(){
+  const base=st.all?R:E;
+  const cnt={};base.forEach(r=>{if(r.state)cnt[r.state]=(cnt[r.state]||0)+1});
+  fill($("#fst"),Object.keys(cnt).sort((a,b)=>(STN[a]||a).localeCompare(STN[b]||b)).map(k=>[k,(STN[k]||k)+" ("+cnt[k]+")"]));
+  [["#fb","build"],["#fs","seg"],["#fc","code"]].forEach(([s,k])=>fill($(s),[...new Set(base.map(r=>r[k]).filter(Boolean))].sort().map(v=>[v])));
+  fill($("#fk"),[...new Set(R.map(r=>r.kind))].map(v=>[v]));
+  [["#fst","state"],["#fb","b"],["#fs","s"],["#fc","c"],["#fk","k"]].forEach(([s,k])=>{if(![...$(s).options].some(o=>o.value===st[k]))st[k]="";$(s).value=st[k]});
+}
+const COLS=()=>[["name","Company"],["city","Location"],["build","Build"],["seg","Housing"],["code","Code"]].concat(st.all?[["kind","Record"],["eligible","Survey"]]:[]);
+function filtered(){
+  const q=st.q.toLowerCase();
+  return (st.all?R:E).filter(r=>(!st.state||r.state===st.state)&&(!st.b||r.build===st.b)&&(!st.s||r.seg===st.s)&&(!st.c||r.code===st.c)&&(!st.k||r.kind===st.k)
+    &&(!q||[r.name,r.aka,r.city,r.state,STN[r.state]].join(" ").toLowerCase().includes(q)))
+   .sort((a,b)=>{const k=st.sort==="city"?"state":st.sort;return String(a[k]||"~").localeCompare(String(b[k]||"~"))*st.dir||(st.sort==="city"?String(a.city).localeCompare(String(b.city)):0)||a.name.localeCompare(b.name)});
+}
+const tag=(v,m)=>v?`<span class="tag ${m[v]||"gr"}">${esc(v)}</span>`:"";
+const KT={"Factory":"ok","Being verified":"mid","Builder (not a factory)":"gr","Closed":"no","Out of scope":"no","Duplicate":"no"};
+const ET={"Eligible":"ok","Not eligible":"no","Being verified":"mid"};
+function render(){
+  const cols=COLS();
+  $("#thr").innerHTML=cols.map(([k,l])=>`<th data-k="${k}" scope="col">${l}${st.sort===k?`<span class="ar">${st.dir>0?"▲":"▼"}</span>`:""}</th>`).join("");
+  $("#thr").querySelectorAll("th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;st.dir=st.sort===k?-st.dir:1;st.sort=k;st.page=1;render()});
+  const rows=filtered(),pages=Math.max(1,Math.ceil(rows.length/PAGE));st.page=Math.min(st.page,pages);
+  const slice=rows.slice((st.page-1)*PAGE,st.page*PAGE);
+  const of=st.all?R.length:E.length;
+  $("#count").innerHTML=rows.length?`Showing <b>${(st.page-1)*PAGE+1}–${(st.page-1)*PAGE+slice.length}</b> of <b>${rows.length}</b> ${st.all?"records":"eligible factories"}${rows.length<of?` (filtered from ${of})`:""}`:"";
+  $("#tb").innerHTML=slice.length?slice.map(r=>{
+    const loc=[r.city,r.state].filter(Boolean).join(", ");
+    let h=`<tr class="r" data-id="${esc(r.id)}" tabindex="0" aria-expanded="${st.open===r.id}"><td class="nm">${esc(r.name)}</td><td>${esc(loc)||"—"}</td><td>${esc(r.build)||"—"}</td><td>${esc(r.seg)||"—"}</td><td>${esc(r.code)||"—"}</td>`
+      +(st.all?`<td>${tag(r.kind,KT)}</td><td>${tag(r.eligible,ET)||"—"}</td>`:"")+`</tr>`;
+    if(st.open===r.id){
+      const web=r.web?`<a href="${esc(/^https?:/.test(r.web)?r.web:"https://"+r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\//,""))}</a>`:"—";
+      h+=`<tr class="detail"><td colspan="${cols.length}"><dl>
+      ${r.aka?`<dt>Also known as</dt><dd>${esc(r.aka)}</dd>`:""}
+      <dt>Address</dt><dd>${esc([r.street,r.city,[r.state,r.zip].filter(Boolean).join(" ")].filter(Boolean).join(", "))||"—"}</dd>
+      <dt>Website</dt><dd>${web}</dd><dt>Record</dt><dd>${esc(r.kind)} · ${esc(r.eligible||"—")} · status ${esc(r.active||"—")}</dd>
+      <dt>Sources</dt><dd>${esc(r.source)||"—"}</dd><dt>Record ID</dt><dd>${esc(r.id)}</dd></dl></td></tr>`}
+    return h}).join(""):`<tr><td class="empty" colspan="${cols.length}">No records match these filters.</td></tr>`;
+  $("#tb").querySelectorAll("tr.r").forEach(tr=>{const t=()=>{st.open=st.open===tr.dataset.id?null:tr.dataset.id;render()};tr.onclick=t;tr.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}}});
+  const btn=(p,l,dis,on)=>`<button type="button" data-p="${p}"${dis?" disabled":""}${on?' class="on" aria-current="page"':""}>${l}</button>`;
+  let pg="";if(pages>1){pg+=btn(st.page-1,"‹ Prev",st.page===1);
+    const show=new Set([1,pages,st.page-1,st.page,st.page+1]);let last=0;
+    for(let p=1;p<=pages;p++){if(!show.has(p))continue;if(p-last>1)pg+="<span>…</span>";pg+=btn(p,p,false,p===st.page);last=p}
+    pg+=btn(st.page+1,"Next ›",st.page===pages)}
+  $("#pager").innerHTML=pg;
+  $("#pager").querySelectorAll("button[data-p]").forEach(b=>b.onclick=()=>{st.page=+b.dataset.p;st.open=null;render();document.querySelector(".tablewrap").scrollIntoView({behavior:"smooth",block:"start"})});
+}
+function view(all){st.all=all;st.k="";st.page=1;st.open=null;$("#velig").classList.toggle("on",!all);$("#vall").classList.toggle("on",all);$("#fk").hidden=!all;options();render()}
+$("#velig").onclick=()=>view(false);$("#vall").onclick=()=>view(true);
+$("#q").addEventListener("input",e=>{st.q=e.target.value;st.page=1;render()});
+[["#fst","state"],["#fb","b"],["#fs","s"],["#fc","c"],["#fk","k"]].forEach(([s,k])=>$(s).addEventListener("change",e=>{st[k]=e.target.value;st.page=1;st.open=null;render()}));
+$("#reset").onclick=()=>{Object.assign(st,{q:"",state:"",b:"",s:"",c:"",k:"",page:1,open:null});$("#q").value="";options();render()};
+$("#dl").onclick=()=>{
+  const cols=[["Record ID","id"],["Record","kind"],["Survey","eligible"],["Company","name"],["Also known as","aka"],["Street","street"],["City","city"],["State","state"],["Zip","zip"],["Website","web"],["Build method","build"],["Housing type","seg"],["Building code","code"],["Status","active"],["Sources","source"]];
+  const q=v=>{v=String(v??"");return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const csv="﻿"+[cols.map(c=>c[0]).join(",")].concat(filtered().map(r=>cols.map(c=>q(r[c[1]])).join(","))).join("\r\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=(st.all?"modular_factory_database_all":"modular_factories_eligible")+".csv";document.body.append(a);a.click();a.remove();
+};
+const p=new URLSearchParams(location.search);if(p.get("state"))st.state=p.get("state").toUpperCase();
+if(p.get("view")==="all")view(true);else{options();render()}
+</script>
+</body>
+</html>
