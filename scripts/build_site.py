@@ -144,7 +144,7 @@ def rule_reason(r, kind, closed):
 
 
 # public labels (internal terms stay in the workbook)
-KIND_LABEL = {"Candidate": "Being verified", "Builder": "Builder (not a factory)"}
+KIND_LABEL = {"Candidate": "Being verified", "Builder": "Builder", "Out of scope": "Other"}
 ELIG_LABEL = {"Check": "Being verified"}
 
 
@@ -196,6 +196,8 @@ def rows(fname, kind):
             continue
         closed = "(CLOSED)" in name.upper() or r.get("Active", "") == "NO"
         dup = kind == "Candidate" and (r.get("Stage", "") == "Duplicate" or r.get("Outreach_Status", "") == "Duplicate")
+        if dup:
+            continue  # duplicates of a listed factory are kept in the workbook only, not published
         out.append({
             # closed candidates are not "to verify" any more: list them as Closed
             # verified candidates leave the "to verify" list: Closed, or Out of scope (panelized/commercial/not a fit)

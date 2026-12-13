@@ -66,7 +66,7 @@ __NAV__
 <h2>Reading the table</h2>
 <div class="defs">
 <div><h3>Eligible factory</h3><p>A U.S. plant that ships complete volumetric modules for homes built to state modular code (IRC/IBC), including plants that also build HUD-code homes. Duplexes count as single-family.</p></div>
-<div><h3>Other records</h3><p><b>Being verified</b>: a possible factory we haven't confirmed yet. <b>Builder (not a factory)</b>: a builder, dealer or developer that uses modular homes. <b>Closed</b>, <b>Out of scope</b> (HUD-only, panelized, commercial, RV/tiny homes, kits) and <b>Duplicate</b> records are kept so the list is complete. None of these are eligible.</p></div>
+<div><h3>Other records</h3><p><b>Builder</b>: a builder, dealer or developer that uses modular homes but doesn't run its own factory. <b>Closed</b>: no longer operating. <b>Other</b>: outside the study's scope (HUD-only, panelized, commercial, RV or tiny homes on wheels, kits). <b>Being verified</b>: a possible factory not yet confirmed. None of these are eligible; expand a row to see why.</p></div>
 <div><h3>Good to know</h3><p>Click a row for the address, website and sources. Research is ongoing and figures will change. Contact details are kept private and are not published.</p><p><a class="btn sm" href="about.html" style="color:#fff">Full methodology</a></p></div>
 </div>
 </main>
@@ -101,7 +101,7 @@ function filtered(){
    .sort((a,b)=>{const k=st.sort==="city"?"state":st.sort;return String(a[k]||"~").localeCompare(String(b[k]||"~"))*st.dir||(st.sort==="city"?String(a.city).localeCompare(String(b.city)):0)||a.name.localeCompare(b.name)});
 }
 const tag=(v,m)=>v?`<span class="tag ${m[v]||"gr"}">${esc(v)}</span>`:"";
-const KT={"Factory":"ok","Being verified":"mid","Builder (not a factory)":"gr","Closed":"no","Out of scope":"no","Duplicate":"no"};
+const KT={"Factory":"ok","Being verified":"mid","Builder":"gr","Closed":"no","Other":"no","Duplicate":"no"};
 const ET={"Eligible":"ok","Not eligible":"no","Being verified":"mid"};
 function render(){
   const cols=COLS();
