@@ -162,6 +162,8 @@ def rows(fname, kind):
     for d in out:
         d["kind"] = KIND_LABEL.get(d["kind"], d["kind"])
         d["eligible"] = ELIG_LABEL.get(d["eligible"], d["eligible"])
+        if kind == "Builder":
+            d["eligible"] = "Not eligible"  # builders/deployers are not factories, so never survey-eligible
         d.pop("review", None)  # internal data-review flag: not published
     return out
 
