@@ -146,6 +146,22 @@ EXTRA_PRIVATE_NAMES = [
     "William Carpenter",
     "William Rykard",
     "Wim De Jager",
+
+    "Ben Shaw",
+    "Ben Shaw Sr.",
+    "Brad DeHays",
+    "Chance Mitchell",
+    "Cole Storm",
+    "Fedja Jovanovic",
+    "James Gregory",
+    "Mark Rosen",
+    "Mark Turnbull",
+    "Matt Schuenke",
+    "Nicole Wales",
+    "Paul Klimek",
+    "Stephen Matic",
+    "Timothy Schrock",
+    "Tom Duberowski",
 ]
 PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact", "Excluded_Record_Notes"]
 OUTREACH_COLS = ["Outreach_Status", "Outreach_Date", "Survey_Contact / Contact", "Outreach_Notes (latest)"]
