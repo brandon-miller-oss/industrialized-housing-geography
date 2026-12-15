@@ -9,6 +9,7 @@ self-contained HTML file with the data embedded. Nothing personal goes in: no em
 phone numbers, contact names, verification notes or outreach status.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -218,6 +219,9 @@ def rows(fname, kind):
         })
         src.append(r)
     for d, r in zip(out, src):
+        # after the survey (public-only build): a declined survey no longer matters – list the factory as included
+        if os.environ.get("NO_SURVEY") and kind == "Factory" and r.get("Outreach_Status", "") == "Declined – do not contact":
+            d["eligible"] = "Eligible"
         if d["eligible"] in ("Eligible",) and kind == "Factory":
             d["why"] = ""
         else:
@@ -244,7 +248,7 @@ def main():
     data = rows("manufacturers.csv", "Factory") + rows("candidates_to_verify.csv", "Candidate") \
         + rows("builders_deployers.csv", "Builder")
     log = pd.read_csv(DB / "change_log.csv", dtype=str)
-    dest = OUTPUT / "site"
+    dest = OUTPUT / ("site_public" if os.environ.get("NO_SURVEY") else "site")
     dest.mkdir(parents=True, exist_ok=True)
 
     usmap = json.loads(MAP.read_text())
