@@ -71,7 +71,7 @@ M78,Factory,Impact Housing,Impact Housing Group LLC (New Baxley dba Impact Housi
 M79,Factory,Irontown Modular,,1947 N. Chappel Drive,Spanish Fork,UT,84660,https://irontownmodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MBI-Manufacturer; StateRegistry-MT; StateRegistry-CO; StateRegistry-UT
 M81,Factory,JACK Development Group LLC d/b/a Bill Lake Modular Homes,,188 Flanders Road,Sprakers,NY,12166,https://www.billlakehomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer
 M82,Factory,Jupiter Building Dynamics,,"2355 Westwood Blvd, Suite 863",Los Angeles,CA,90064,https://jupiterbuildingdynamics.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,,MBI-Manufacturer
-M83,Factory,KBS Builders Inc.,,"300 Park Street, PO Box 290",South Paris,ME,04281,https://www.kbsbuildersinc.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer; StateRegistry-ME; StateRegistry-NJ
+M83,Factory,KBS Builders Inc.,,"300 Park Street, PO Box 290",South Paris,ME,04281,https://www.kbsbuildersinc.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer; StateRegistry-ME; StateRegistry-NJ
 M84,Factory,Knickerbocker Group Inc,,518 Gardiner Rd,Wiscasset,ME,04578,https://www.knickerbockergroup.com/solutions/predesigned-homes/,Volumetric + panels,Single-family,State code (IRC),Closed,Not eligible,No longer operating.,StateRegistry-ME
 M86,Factory,Lakeside Cabins,,7389 State Route 13 N,Shiloh,OH,44878,https://mylakesidecabins.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-OH
 M87,Factory,Leland's Modular,Factory 1 / Rolling Acres Cabins,166 John Logsdon Cemetery Rd,Munfordville,KY,42765,https://lelandsmodular.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT
@@ -227,6 +227,7 @@ M250,Factory,Connect Housing Blocks,subsidiary of Connect Realty,3251 Westervill
 M251,Factory,Crave Alaska Cabin Company,,38083 Sterling Hwy,Sterling,AK,99672,https://www.cravealaska.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MBI-Manufacturer
 M252,Factory,Scenic View Woodworking,,2327 Carneal Ln,Oak Grove,KY,42262,https://scenicviewwoodworkingky.com,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-GA
 M253,Factory,"Showcase Homes, Inc.",,11757 State Hwy 29 S,Parkers Prairie,MN,56361,https://showcasehomesmn.com,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-NJ
+M254,Factory,Zero Energy Homes (ZEH),Former Knickerbocker Group modular facility,518 Gardiner Rd,Wiscasset,ME,04578,https://zeroenergyhomes.coop,Volumetric + panels,Single-family,State code (IRC),Active,Eligible,,"Company reply (Knickerbocker, 12/15/2026)"
 C4,Closed,"CRATE Modular, Inc.",,3025 E Dominguez St,Carson,CA,90810,,Volumetric,SF + MF,State code (IRC),Closed,Not eligible,"Closed (Carson, CA plant).",Other
 C7,Other,Mighty Buildings,,610 85th Avenue,Oakland,CA,94621,https://www.mightybuildings.com/,Panelized only,,,Unknown,Not eligible,"Builds panels, not complete modules.",Other
 C8,Closed,"Shelter Dynamics, Inc.",,1126 W Ward Ave,Ridgecrest,CA,93555,https://www.shelterdynamics.com,,,,Closed,Not eligible,No longer operating.,Other
@@ -333,7 +334,7 @@ C205,Other,Steelhart Fabrications LLC,,,Elkhart,IN,,http://steelhartfab.com/,,Co
 C206,Other,Compu Dynamics Modular (CDM),,,Chantilly,VA,,http://compu-dynamics.com/,,Commercial only,,Unknown,Not eligible,Modular data centers (commercial only).,MBI-Manufacturer
 C207,Other,Southern Energy Homes of Texas (Clayton),,8701 Harmon Rd,Fort Worth,TX,76177,https://www.sehomestexas.com/,,HUD only,HUD code,Active,Not eligible,Mainly HUD-code manufactured homes.,Other
 C209,Closed,Villavo,,3309 Laurens Rd,Greenville,SC,,,Volumetric,Multifamily,,Closed,Not eligible,Closed – temporary plant for a single project.,Other
-C211,Being verified,Zero Energy Homes (ZEH),Former Knickerbocker Group modular facility,518 Gardiner Rd,Wiscasset,ME,04578,https://zeroenergyhomes.coop,,,,Active,Being verified,Took over Knickerbocker facility (M84),"Company reply (Knickerbocker, 12/15/2026)"
+C212,Other,KBS Builders Inc.,"KBS Builders – Oxford, ME plant",56 Mechanics Falls Rd,Oxford,ME,04270,https://www.kbs-homes.com,,,,Active,Not eligible,Support and overflow plant for KBS Builders in South Paris; covered by the KBS survey.,"Company reply (KBS Builders, 12/16/2026)"
 B5,Builder,Adam Berger Development LLC,,60 S Dahlia Street,Denver,CO,80246,https://www.adamberger.com/,,SF + MF,State code (IRC),Active,Not eligible,Builder or dealer – doesn't run its own factory.,MHBA-Builder
 B6,Builder,Apex Modular Solutions LLC.,,167 N Grand Ave,Poughkeepsie,NY,12603,https://www.apexmodulars.com/,,SF (modular + HUD),IRC + HUD,Unknown,Not eligible,Builder or dealer – doesn't run its own factory.,MHBA-Builder
 B7,Builder,Atlantic Building Company,,75 Taylor Ave.,Manasquan,NJ,08736,https://www.ambmodular.com/,,Single-family,State code (IRC),Unknown,Not eligible,Builder or dealer – doesn't run its own factory.,MHBA-Builder
