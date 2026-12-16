@@ -8,10 +8,10 @@ The factory database lists U.S. factories that build residential volumetric modu
 
 | Path | What it is | In git? |
 |---|---|---|
-| `data/processed/factory_db/manufacturers.csv` | Confirmed factory rows, one row per factory | Yes |
-| `data/processed/factory_db/candidates_to_verify.csv` | Possible factories still being verified (ZeeMap, RFP list, Colorado registry, replies) | Yes |
+| `data/processed/factory_db/manufacturers.csv` | Factories tab: one row per plant (including not-eligible rows, marked by Survey_Eligible and Record_Status) | Yes |
+| `data/processed/factory_db/candidates_to_verify.csv` | Leads tab, `C-` rows: possible factories and their decision (Stage: Open, Promoted, Out of scope, Closed, Duplicate, Builder…) | Yes |
 | `data/processed/factory_db/builders_deployers.csv` | Builders and developers that use modular but don't run factories (low priority) | Yes |
-| `data/processed/factory_db/excluded.csv` | Rows removed from scope (non-U.S., commercial-only, closed, duplicates) | Yes |
+| `data/processed/factory_db/excluded.csv` | Leads tab, `X-` rows: records from the old Excluded tab (non-U.S., commercial-only, closed, duplicates) | Yes |
 | `data/processed/factory_db/state_registry_co.csv` | Colorado DOLA factory-built registry (FB Manufacturers + Multi-Family Factory), pulled 11/08/2026 | Yes |
 | `data/processed/factory_db/state_registry_mt.csv` | Montana DLI approved factory-built manufacturers (9/02/2026), reviewed 11/13/2026 | Yes |
 | `data/processed/factory_db/state_registry_mi.csv` | Michigan LARA approved manufacturers (Rev 09/26), reviewed 11/13/2026 | Yes |
@@ -21,6 +21,7 @@ The factory database lists U.S. factories that build residential volumetric modu
 | `data/processed/factory_db/state_registry_pa.csv` | Pennsylvania DCED approved manufacturer list with approval type (received 11/16/2026) | Yes |
 | `data/processed/factory_db/state_registry_me.csv` | Maine Manufactured Housing Board active manufacturer licenses (received 11/16/2026) | Yes |
 | `data/processed/factory_db/state_registry_wi.csv` | Wisconsin DSPS manufactured home manufacturer credentials (7/15/2026) | Yes |
+| `data/processed/factory_db/state_registry_*.csv` (UT, NJ, PA, ME, WI, IIBC…) | Other state and IIBC lists, from the workbook's State_Registries tab | Yes |
 | `data/processed/factory_db/change_log.csv` | Every edit made to the workbook, with old value, new value and reason | Yes |
 | `data/processed/plants_modular.csv` | Master plant table (Manufacturers + Candidates) in the `plants` schema used by `build_db.py` and `export_survey_frame.py` | Yes |
 | `data/private/ResidentialModular_Factory_Database_<date>.xlsx` | The workbook itself | No (has contacts) |
@@ -29,9 +30,18 @@ The factory database lists U.S. factories that build residential volumetric modu
 
 Email addresses are removed from the committed CSVs; notes that quoted an address show `[email]`.
 
-## Row IDs
+## Record IDs
 
-Each row keeps the ID used in the outreach tracker: a tab prefix plus the workbook row number (`M162` = Manufacturers row 162, `C96` = Candidates row 96, `B6` = Builders row 6). Rows are never deleted from the workbook, so IDs stay stable; closed and duplicate rows are renamed (for example "Heibar (CLOSED)") and copied to Excluded.
+The workbook was reorganized on 12/09/2026 (v2 layout). Every record has a permanent ID in column A that never changes, so tabs can be sorted freely and notes refer to IDs, never row numbers:
+
+| Prefix | Tab | Public ID in the CSVs |
+|---|---|---|
+| `F-` | Factories | `M` + number (e.g. `F-0213` → `M213`) |
+| `C-` / `X-` | Leads (C = from the candidate list, X = from the old Excluded tab) | `C` / `X` + number |
+| `B-` | Builders_Deployers | `B` + number |
+| `P-`, `O-`, `E-` | Contacts, Outreach_Log, Email_Copies | private, not exported |
+
+Rows are never deleted. Records that are not plants – offices, dealers moved to Builders_Deployers, and duplicates – keep their row and are marked in the `Record_Status` column (12/15/2026; before that the label was part of the company name, e.g. "(NOT A FACTORY – …)"). Any value in `Record_Status` makes a row Not eligible, and the website leaves those rows off the factory list.
 
 ## Scope and classification
 
@@ -45,7 +55,7 @@ A factory is in scope for the survey when it is in the U.S., builds **volumetric
 | Active | YES · NO · UNKNOWN | `status`: active · closed · unknown |
 | Survey_Eligible (formula) | Eligible · Check · Not eligible | `in_survey_frame` = 1 when Eligible |
 
-**Scope decisions (11/10/2026, Solomon Greene):** RV and park-model units (ANSI 119.5 / NFPA 1192), tiny homes on wheels, and unfinished kits, shells or chassis are **out of scope**. Only complete dwelling units built to the state program (IRC modular / state factory-built code) count. Shops that build both, such as Fading West, stay in for their state-code modular production only. **Duplexes count as single-family.**
+**Scope decisions (11/10/2026 and 12/13/2026, with Solomon Greene):** RV and park-model units (ANSI 119.5 / NFPA 1192), tiny homes on wheels, and unfinished kits, shells or chassis are **out of scope**. Only complete dwelling units built to the state program (IRC modular / state factory-built code) count. Shops that build both, such as Fading West, stay in for their state-code modular production only. **Duplexes count as single-family.** Container-based builders with a state modular approval are in (tagged container-based). Cabin and shed shops are in only if they hold a state modular approval for dwellings or sell finished code-certified homes. Builders and dealers that do not run a factory are always out.
 
 ## Updating the export
 
@@ -61,12 +71,14 @@ A factory is in scope for the survey when it is in the U.S., builds **volumetric
 
 ## Public web page (GitHub Pages)
 
-`docs/index.html` is a read-only, searchable view of the database, and `docs/map.html` is a map of the survey-eligible factories with single-family and multifamily layers that turn on and off (blue = SF, red = MF, purple = both). Both pages are published with GitHub Pages from the `docs/` folder and contain only the fields in the committed CSVs (no emails, phones, contact names, notes or outreach status). Rebuild it after each export:
+The site is published from `docs/`: `index.html` (map of survey-eligible factories), `database.html` (searchable list of all records) and `about.html` (scope, sources, field glossary, citation). The pages contain only the public fields in the committed CSVs – no emails, phones, contact names, notes, outreach status or verification details. Map dots use the plant coordinates in the workbook (`Latitude`, `Longitude`, `Location_Precision`; U.S. Census geocoder, street level where the address matches, otherwise ZIP or city center).
+
+Rebuild after each export:
 
 ```bash
 python scripts/export_factory_db.py data/private/ResidentialModular_Factory_Database_<date>.xlsx
-python scripts/build_site.py
-cp output/site/index.html output/site/map.html docs/
+python scripts/build_site.py && python scripts/privacy_check.py
+cp output/site/*.html docs/ && cp output/site/data/*.csv docs/data/
 ```
 
 Anyone with the Pages link can open the page, and the `docs/` folder's other files are published too, so keep anything private out of `docs/`.

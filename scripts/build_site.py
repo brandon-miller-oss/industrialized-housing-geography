@@ -149,6 +149,16 @@ KIND_LABEL = {"Candidate": "Being verified", "Builder": "Builder", "Out of scope
 ELIG_LABEL = {"Check": "Being verified"}
 
 
+def locate_ll(r):
+    """Map position from the workbook's Latitude/Longitude (Census street geocode or ZIP/city center), if present."""
+    try:
+        lat, lon = float(r.get("Latitude", "")), float(r.get("Longitude", ""))
+    except (TypeError, ValueError):
+        return None
+    xy = project(lat, lon)
+    return [round(xy[0], 1), round(xy[1], 1)] if xy else None
+
+
 def locate(zip_code, city, state):
     """Map position (x, y on the 975x610 Albers USA map) from the ZIP, else the city's ZIP centroid."""
     global _CITY
@@ -186,8 +196,8 @@ def rows(fname, kind):
         name = r.get("Company Name", "")
         if not name or "(DUPLICATE" in name.upper():
             continue
-        # factory rows labeled NOT A FACTORY were moved to Builders_Deployers (12/11/2026); list them there only
-        if kind == "Factory" and "(NOT A FACTORY" in name.upper():
+        # factory rows that are not plant records (offices, dealers moved to Builders_Deployers, duplicates) – 12/15/2026: Record_Status column
+        if kind == "Factory" and ("(NOT A FACTORY" in name.upper() or r.get("Record_Status", "").strip()):
             continue
         # candidates already moved to Factories or Builders_Deployers are listed there, not twice
         pm = r.get("Possible_Match_In_Database", "")
@@ -215,7 +225,7 @@ def rows(fname, kind):
             # candidates have no Survey_Eligible formula; show out-of-scope / closed ones as Not eligible
             "eligible": r.get("Survey_Eligible", "") or ("Not eligible" if dup or closed or r.get("Row_Status", "") in ("Out of Scope", "Non-US") or r.get("Outreach_Status", "") == "Not a fit" or r.get("Residential_Type", "") == "Commercial-Only" else "Check" if kind == "Candidate" else ""),
             "source": r.get("Source", ""),
-            "xy": locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
+            "xy": locate_ll(r) or locate(r.get("Zip", ""), r.get("City", ""), r.get("State", "")),
         })
         src.append(r)
     for d, r in zip(out, src):

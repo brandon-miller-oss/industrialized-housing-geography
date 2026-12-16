@@ -63,7 +63,6 @@ M79,Factory,Irontown Modular,,1947 N. Chappel Drive,Spanish Fork,UT,84660,https:
 M81,Factory,JACK Development Group LLC d/b/a Bill Lake Modular Homes,,188 Flanders Road,Sprakers,NY,12166,https://www.billlakehomes.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer
 M82,Factory,Jupiter Building Dynamics,,"2355 Westwood Blvd, Suite 863",Los Angeles,CA,90064,https://jupiterbuildingdynamics.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,,MBI-Manufacturer
 M83,Factory,KBS Builders Inc.,,"300 Park Street, PO Box 290",South Paris,ME,04281,https://www.kbsbuildersinc.com/,Volumetric + panels,SF + MF,State code (IRC),Active,Eligible,,MHBA-Manufacturer; StateRegistry-ME; StateRegistry-NJ
-M84,Factory,Knickerbocker Group Inc,,518 Gardiner Rd,Wicasset,ME,04578,https://www.knickerbockergroup.com/solutions/predesigned-homes/,Volumetric + panels,Single-family,State code (IRC),Active,Eligible,,StateRegistry-ME
 M86,Factory,Lakeside Cabins,,7389 State Route 13 N,Shiloh,OH,44878,https://mylakesidecabins.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-OH
 M87,Factory,Leland's Modular,Factory 1 / Rolling Acres Cabins,166 John Logsdon Cemetery Rd,Munfordville,KY,42765,https://lelandsmodular.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-PA; StateRegistry-ME; StateRegistry-VA; StateRegistry-MI; StateRegistry-GA; StateRegistry-UT
 M88,Factory,Leland's Modular,Factory 2,109 Gillum St,Grandview,TX,76050,https://lelandsmodular.com/factory/texas,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-PA; StateRegistry-CO; StateRegistry-UT
@@ -161,7 +160,6 @@ M202,Factory,Champion-Skyline Lancaster,,,Lancaster,WI,,https://www.championhome
 M203,Factory,Champion Home Builders - Lake City FL,,,Lake City,FL,,https://www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,,StateRegistry-GA
 M204,Factory,Champion Home Builders #70,,,Laurinburg,NC,,https://www.championhomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,,StateRegistry-GA
 M205,Factory,Marlette Homes (Clayton) - Hermiston plant,,400 W Elm Ave,Hermiston,OR,97838,https://www.marlettehomes.com,Volumetric,SF (modular + HUD),IRC + HUD,Active,Eligible,,StateRegistry-MT
-M206,Factory,Z- Modular,,3944 Valley East Industrial Drive,Birmingham,AL,35217,https://www.z-modular.com/,Volumetric,Multifamily,State code (IRC),Active,Eligible,,Other
 M208,Factory,Nashua Builders,,,Boise,ID,83717,https://www.nashuabuilders.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other; StateRegistry-CO; StateRegistry-MT
 M209,Factory,Dickinson Homes,,1500 W Breitung Ave,Kingsford,MI,49802,https://www.DickinsonHomes.com,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other; StateRegistry-MI
 M210,Factory,MODSpdx,Nathan D Young Construction Inc,9125 N Time Oil Road,Portland,OR,97203,http://www.modspdx.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other
@@ -169,8 +167,8 @@ M211,Factory,Polaris,,,West Jordan,UT,,https://polarismodular.com/,Volumetric,SF
 M212,Factory,"Kituwah Manufacturing, LLC d/b/a Cardinal Homes®",,525 Barnesville Hwy,Wylliesburg,VA,23976,https://cardinalhomes.com/,Volumetric,Single-family,State code (IRC),Active,Eligible,,Other; StateRegistry-GA
 M213,Factory,Method Homes,,6840 Northgate Way,Ferndale,WA,98248,https://methodhomes.net/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other; StateRegistry-CO; StateRegistry-MT
 M214,Factory,"Full Stack Modular, LLC",,3025 East Dominguez,Carson,CA,90810,www.fullstackmodular.com,Volumetric,Multifamily,State code (IRC),Active,Eligible,,Other
-M215,Factory,"Southern Structures, Inc.",,334 Cypress Road,Ocala,FL,34472,www.southernstructuresinc.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other
-M216,Factory,Dreamwood Cabin Company,,155 Shoop Dr,Penrose,CO,81240,https://dreamwood.co/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-CO
+M215,Factory,"Southern Structures, Inc.",,334 Cypress Rd,Ocala,FL,34472,www.southernstructuresinc.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other
+M216,Factory,Dreamwood Cabin Company,Dreamwood Homes,155 Shoop Dr,Penrose,CO,81240,https://dreamwood.co/,Volumetric,Single-family,State code (IRC),Active,Eligible,,StateRegistry-CO
 M217,Factory,Ecomod LLC,,22303 I-76 Frontage Road,Hudson,CO,80642,https://ecomodbuild.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-CO
 M218,Factory,S2a Modular LLC,"MegaFactory (Patterson, CA)",300 Park Center Drive,Patterson,CA,95363,https://s2amodular.com/,Volumetric,SF + MF,State code (IRC),Active,Eligible,,StateRegistry-CO
 M219,Factory,Stratford Building Corporation,,,Rathdrum,ID,83858,https://www.stratfordhomes.com,Volumetric,SF + MF,State code (IRC),Active,Eligible,,Other; StateRegistry-MT

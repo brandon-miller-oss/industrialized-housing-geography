@@ -52,11 +52,11 @@ code,pre{background:var(--gray);font-size:14px;padding:2px 6px}pre{padding:14px;
 <main class="wrap">
 <h1>About the Data</h1>
 <div class="rule"></div>
-<p class="lead">How the Residential Modular Factory Database is built, who is included, and how to use it. Updated 2026-12-14.</p>
+<p class="lead">How the Residential Modular Factory Database is built, who is included, and how to use it. Updated 2026-12-15.</p>
 <div class="stats">
-<div class="stat"><b>209</b><span>survey-eligible factories</span></div>
+<div class="stat"><b>207</b><span>survey-eligible factories</span></div>
 <div class="stat"><b>38</b><span>states with an eligible factory</span></div>
-<div class="stat"><b>408</b><span>records in all, including builders and leads</span></div>
+<div class="stat"><b>409</b><span>records in all, including builders and leads</span></div>
 </div>
 <div class="dl"><a class="btn" href="data/eligible_factories.csv" download>Download eligible factories (CSV)</a><a class="btn ghost" href="data/factory_database_public.csv" download>Download all records (CSV)</a></div>
 <h2>What this is</h2>
@@ -75,7 +75,7 @@ code,pre{background:var(--gray);font-size:14px;padding:2px 6px}pre{padding:14px;
 <li>Company websites, news reports, and direct replies and phone calls from the companies.</li>
 </ul>
 
-<p>Map dots are placed at the factory's ZIP code, not its exact address. Counts change as companies reply.</p>
+<p>Map dots are placed at each plant's street address (matched with the U.S. Census geocoder) where possible; plants whose address could not be matched are placed at the center of their ZIP code or city. Counts change as companies reply.</p>
 
 <h2>Privacy</h2>
 <p>No personal contact information is published. Names, emails and phone numbers of company staff are kept in a private working file used only to send the survey. Survey responses are confidential and will be reported only in aggregate.</p>
@@ -87,8 +87,21 @@ code,pre{background:var(--gray);font-size:14px;padding:2px 6px}pre{padding:14px;
 <p>Adjust the address if the site is hosted elsewhere.</p>
 <p>Older links to <code>map.html</code> and <code>chris-map.html</code> still work and open this same map.</p>
 
+<h2>Fields in the downloads</h2>
+<table class="info">
+<tr><th>kind</th><td>Factory, Builder (uses modular homes but runs no factory), Closed, or Other (out of scope).</td></tr>
+<tr><th>name / aka</th><td>Company and plant name, with former names or dba.</td></tr>
+<tr><th>street … zip</th><td>Location of the production plant (not the sales office).</td></tr>
+<tr><th>build</th><td>Volumetric = complete 3-D modules leave the plant; Volumetric + Panelized = both.</td></tr>
+<tr><th>seg</th><td>Housing built: single-family (duplexes count as single-family), multifamily, or both.</td></tr>
+<tr><th>code</th><td>State code (IRC) = state modular program; HUD = federal manufactured-home code.</td></tr>
+<tr><th>active</th><td>Plant currently producing.</td></tr>
+<tr><th>eligible / why</th><td>Survey eligibility, and a short reason when a record is not eligible.</td></tr>
+<tr><th>source</th><td>Lists or registries the record was found in.</td></tr>
+</table>
+
 <h2>Cite</h2>
-<p>Miller, B. (2026-12-14). <i>Residential Modular Factory Database</i>. Geography of Industrialized Housing project, Center for Housing Research and Innovative Solutions, University of Denver.</p>
+<p>Miller, B. (2026-12-15). <i>Residential Modular Factory Database</i>. Geography of Industrialized Housing project, Center for Housing Research and Innovative Solutions, University of Denver. https://brandon-miller-oss.github.io/industrialized-housing-geography/</p>
 
 </main>
 <footer><div class="wrap"><b>Geography of Industrialized Housing</b> · Center for Housing Research and Innovative Solutions (CHRIS), University of Denver<br>Map and database created and maintained by Brandon Miller, Graduate Research Associate · <a href="mailto:Brandon.miller65@du.edu">Brandon.miller65@du.edu</a> · <a href="index.html">Map</a> · <a href="database.html">Factory database</a> · <a href="about.html">About the data</a></div></footer>

@@ -41,7 +41,7 @@ __NAV__
 <li>Company websites, news reports, and direct replies and phone calls from the companies.</li>
 </ul>
 
-<p>Map dots are placed at the factory's ZIP code, not its exact address. Counts change as companies reply.</p>
+<p>Map dots are placed at each plant's street address (matched with the U.S. Census geocoder) where possible; plants whose address could not be matched are placed at the center of their ZIP code or city. Counts change as companies reply.</p>
 
 <h2>Privacy</h2>
 <p>No personal contact information is published. Names, emails and phone numbers of company staff are kept in a private working file used only to send the survey. Survey responses are confidential and will be reported only in aggregate.</p>
@@ -53,8 +53,21 @@ __NAV__
 <p>Adjust the address if the site is hosted elsewhere.</p>
 <p>Older links to <code>map.html</code> and <code>chris-map.html</code> still work and open this same map.</p>
 
+<h2>Fields in the downloads</h2>
+<table class="info">
+<tr><th>kind</th><td>Factory, Builder (uses modular homes but runs no factory), Closed, or Other (out of scope).</td></tr>
+<tr><th>name / aka</th><td>Company and plant name, with former names or dba.</td></tr>
+<tr><th>street … zip</th><td>Location of the production plant (not the sales office).</td></tr>
+<tr><th>build</th><td>Volumetric = complete 3-D modules leave the plant; Volumetric + Panelized = both.</td></tr>
+<tr><th>seg</th><td>Housing built: single-family (duplexes count as single-family), multifamily, or both.</td></tr>
+<tr><th>code</th><td>State code (IRC) = state modular program; HUD = federal manufactured-home code.</td></tr>
+<tr><th>active</th><td>Plant currently producing.</td></tr>
+<tr><th>eligible / why</th><td>Survey eligibility, and a short reason when a record is not eligible.</td></tr>
+<tr><th>source</th><td>Lists or registries the record was found in.</td></tr>
+</table>
+
 <h2>Cite</h2>
-<p>Miller, B. ({{updated}}). <i>Residential Modular Factory Database</i>. Geography of Industrialized Housing project, Center for Housing Research and Innovative Solutions, University of Denver.</p>
+<p>Miller, B. ({{updated}}). <i>Residential Modular Factory Database</i>. Geography of Industrialized Housing project, Center for Housing Research and Innovative Solutions, University of Denver. https://brandon-miller-oss.github.io/industrialized-housing-geography/</p>
 
 </main>
 __FOOT__
